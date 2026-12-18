@@ -1,0 +1,2022 @@
+[
+    {
+        "id":  "sys-001",
+        "title":  "Chasing Favours Wastes Real Wealth",
+        "body":  "When governments hand out valuable privileges, such as import licences, monopolies or protective rules, people compete to get them. Economist Anne Krueger studied countries like India and Turkey, where import licences were worth a great deal, and estimated that the resources spent chasing them, on lobbying, bribes, paperwork and connections, amounted to a significant share of national income. Gordon Tullock had made a related point: the cost of a monopoly is not just higher prices, but all the effort spent competing to win it. Economists call this rent-seeking. It produces nothing new; it only shifts who gets the prize. When you see talented people pouring energy into winning favours rather than creating value, ask what rule made that the most profitable game in town.",
+        "thinker":  "Anne O. Krueger",
+        "source":  "The Political Economy of the Rent-Seeking Society",
+        "sourceDetail":  "Anne O. Krueger, 1974, American Economic Review",
+        "tags":  [
+                     "economics",
+                     "politics",
+                     "power"
+                 ]
+    },
+    {
+        "id":  "sys-002",
+        "title":  "Safer Cars, Bolder Drivers",
+        "body":  "In 1975 economist Sam Peltzman asked an awkward question about new US car safety rules. If seatbelts and padded dashboards make crashes less dangerous for drivers, might drivers respond by taking more risks? His data suggested that some of the gains were offset, with more crashes and more harm to pedestrians and cyclists. Later research has argued about how large this \u0027risk compensation\u0027 really is, and safety rules clearly save many lives on balance. But the core idea is worth keeping: people adjust their behaviour to the safety they feel. Think of the skier who goes faster in a helmet. When you add a safety net to your life, notice whether you quietly start leaning on it.",
+        "thinker":  "Sam Peltzman",
+        "source":  "The Effects of Automobile Safety Regulation",
+        "sourceDetail":  "Sam Peltzman, 1975, Journal of Political Economy",
+        "tags":  [
+                     "risk",
+                     "economics",
+                     "decision-making"
+                 ]
+    },
+    {
+        "id":  "sys-003",
+        "title":  "People Rewrite the Rules You Rely On",
+        "body":  "In the 1960s, economists noticed that inflation and unemployment tended to move in opposite directions, and some policymakers treated this as a lever: accept a bit more inflation, get fewer people out of work. In the 1970s the lever broke, and many countries got high inflation and high unemployment together. Robert Lucas explained why. Patterns measured under one policy reflect how people expected that policy to behave. Change the policy and people change their expectations, so the old pattern dissolves. A shop that discovers customers buy more during sales may find that permanent sales just teach customers to wait. Whenever you exploit a pattern in human behaviour, assume the humans will notice and adapt.",
+        "thinker":  "Robert Lucas",
+        "source":  "Econometric Policy Evaluation: A Critique",
+        "sourceDetail":  "Robert E. Lucas Jr., 1976, Carnegie-Rochester Conference Series on Public Policy",
+        "tags":  [
+                     "economics",
+                     "systems-thinking",
+                     "decision-making"
+                 ]
+    },
+    {
+        "id":  "sys-004",
+        "title":  "Insurance Changes What You Use",
+        "body":  "\u0027Moral hazard\u0027 sounds like an accusation of bad character. Economist Mark Pauly argued it is nothing of the sort. If insurance makes a doctor\u0027s visit cost you nothing, it is perfectly reasonable to visit more often, even for minor things you would otherwise have waited out. That is not cheating; it is responding to a price of zero. The catch is that someone still pays the real cost, through premiums or taxes. This is why insurers use co-payments and excesses, and why \u0027all-you-can-eat\u0027 deals change how people eat. When something becomes free at the point of use for you, ask how much of it you would still choose if you saw the true price.",
+        "thinker":  "Mark Pauly",
+        "source":  "The Economics of Moral Hazard: Comment",
+        "sourceDetail":  "Mark V. Pauly, 1968, American Economic Review",
+        "tags":  [
+                     "economics",
+                     "risk",
+                     "health"
+                 ]
+    },
+    {
+        "id":  "sys-005",
+        "title":  "Rewarding A While Hoping for B",
+        "body":  "In a classic management paper, Steven Kerr collected cases of organisations rewarding one behaviour while hoping for another. Universities say they value teaching but promote people for research. Companies praise teamwork but pay for individual results. Governments hope for long-term planning but reward whatever pays off before the next election. Kerr\u0027s point was not that people are cynical, but that they are sensible: they do what is actually rewarded, not what is said in speeches. If you are frustrated that someone keeps doing the \u0027wrong\u0027 thing, look at what the system around them pays out in money, praise, promotion or simple relief. Then ask whether your own incentives at work or home tell the same story as your words.",
+        "thinker":  "Steven Kerr",
+        "source":  "On the Folly of Rewarding A, While Hoping for B",
+        "sourceDetail":  "Steven Kerr, 1975, Academy of Management Journal",
+        "tags":  [
+                     "work",
+                     "leadership",
+                     "economics",
+                     "motivation"
+                 ]
+    },
+    {
+        "id":  "sys-006",
+        "title":  "Pay for One Task, Lose the Others",
+        "body":  "Most jobs involve several tasks, and only some of them are easy to measure. Economists Bengt Holmström and Paul Milgrom showed that strong rewards for the measurable tasks pull effort away from the unmeasured ones. Pay teachers by test scores and they may teach to the test while curiosity and character get squeezed. Pay builders by speed and quality may suffer. Their surprising conclusion: when important parts of a job cannot be measured, weak incentives or a plain salary can be the smarter design. Before attaching a bonus to one number, list everything else the job requires. If those other things matter and cannot be counted, a big bonus may quietly buy you worse work.",
+        "thinker":  "Bengt Holmström and Paul Milgrom",
+        "source":  "Multitask Principal-Agent Analyses: Incentive Contracts, Asset Ownership, and Job Design",
+        "sourceDetail":  "Bengt Holmström and Paul Milgrom, 1991, Journal of Law, Economics, and Organization",
+        "tags":  [
+                     "economics",
+                     "work",
+                     "motivation",
+                     "systems-thinking"
+                 ]
+    },
+    {
+        "id":  "sys-007",
+        "title":  "The Fine That Made Lateness Worse",
+        "body":  "Some day-care centres in Haifa, Israel, had a problem: parents kept arriving late to collect their children. Economists Uri Gneezy and Aldo Rustichini helped run an experiment in which some centres introduced a small fine for lateness. Late pick-ups went up, not down. Before, parents had felt guilty about imposing on the teachers. The fine turned that moral obligation into a price, and the price was cheap. Even after the fine was removed, lateness stayed high, as if the old sense of obligation had been permanently replaced. Before you put a price on something people do out of decency, consider whether you are buying compliance or selling them permission.",
+        "thinker":  "Uri Gneezy and Aldo Rustichini",
+        "source":  "A Fine Is a Price",
+        "sourceDetail":  "Uri Gneezy and Aldo Rustichini, 2000, Journal of Legal Studies",
+        "tags":  [
+                     "economics",
+                     "morality",
+                     "parenting",
+                     "motivation"
+                 ]
+    },
+    {
+        "id":  "sys-008",
+        "title":  "Pay Enough or Don\u0027t Pay at All",
+        "body":  "In another study, Uri Gneezy and Aldo Rustichini paid some students a tiny amount per correct answer on an IQ-style test and others nothing. The students paid a token amount did worse than those paid nothing; only a larger payment improved performance. In a second study, schoolchildren collecting charity donations collected less when offered a small commission than when simply asked to help. A small payment seems to switch people from a \u0027doing good\u0027 frame to a \u0027doing a job\u0027 frame, and then the job looks badly paid. If you want to reward effort, from volunteers or from your own children, either make the reward meaningful or rely on purpose and recognition instead. The awkward middle can be worse than both.",
+        "thinker":  "Uri Gneezy and Aldo Rustichini",
+        "source":  "Pay Enough or Don\u0027t Pay at All",
+        "sourceDetail":  "Uri Gneezy and Aldo Rustichini, 2000, Quarterly Journal of Economics",
+        "tags":  [
+                     "economics",
+                     "motivation",
+                     "work"
+                 ]
+    },
+    {
+        "id":  "sys-009",
+        "title":  "Can Paying for Blood Reduce Giving?",
+        "body":  "In 1970, British social researcher Richard Titmuss compared the UK\u0027s entirely voluntary blood donation system with the partly commercial American one. He argued the paid system produced more contaminated blood, because sellers had reasons to hide illness, and that markets could erode the spirit of giving to strangers. His book helped shape blood policy in many countries. Later research complicated the picture: some studies find small non-cash incentives can increase donations without harming quality, and plasma markets now supply much of the world. The lasting question Titmuss raised is a good one. Some systems run on gifts, and adding money changes who shows up and why. Ask which kind of system you are designing before you add a price.",
+        "thinker":  "Richard Titmuss",
+        "source":  "The Gift Relationship: From Human Blood to Social Policy",
+        "sourceDetail":  "Richard M. Titmuss, 1970, George Allen and Unwin",
+        "tags":  [
+                     "economics",
+                     "ethics",
+                     "health",
+                     "society"
+                 ]
+    },
+    {
+        "id":  "sys-010",
+        "title":  "When Targets Become the Job",
+        "body":  "In the early 2000s, England\u0027s health service ran on targets: ambulances should reach urgent calls within eight minutes, and patients should not wait too long in emergency departments. Researchers Gwyn Bevan and Christopher Hood found that performance improved on paper, but also documented gaming. Response times clustered suspiciously just under the threshold, and there were reports of patients being held in ambulances outside hospitals so the waiting clock would not start. Their point was not that targets are useless, but that they work like a game in which the people being measured also make moves. When you set a target, imagine you are a clever, tired person trying to hit it with minimum effort. Then patch the loopholes you find.",
+        "thinker":  "Gwyn Bevan and Christopher Hood",
+        "source":  "What\u0027s Measured Is What Matters: Targets and Gaming in the English Public Health Care System",
+        "sourceDetail":  "Gwyn Bevan and Christopher Hood, 2006, Public Administration",
+        "tags":  [
+                     "systems-thinking",
+                     "health",
+                     "politics",
+                     "work"
+                 ]
+    },
+    {
+        "id":  "sys-011",
+        "title":  "Two Rational Players, One Bad Outcome",
+        "body":  "In 1950, two researchers at the RAND Corporation, Merrill Flood and Melvin Dresher, ran a small experiment on a puzzling game. Mathematician Albert Tucker later dressed it in a story: two prisoners, held separately, each tempted to betray the other for a lighter sentence. Whatever the other does, betraying looks better for you. Yet if both betray, both end up worse than if both had stayed silent. William Poundstone\u0027s history shows how this \u0027prisoner\u0027s dilemma\u0027 shaped Cold War thinking about arms races. It appears everywhere: price wars, doping in sport, overfishing. When everyone acting sensibly produces a bad result, the fix is rarely better individuals. It is changing the game with contracts, trust, repetition or rules.",
+        "thinker":  "William Poundstone",
+        "source":  "Prisoner\u0027s Dilemma",
+        "sourceDetail":  "William Poundstone, 1992, Doubleday",
+        "tags":  [
+                     "game-theory",
+                     "history",
+                     "decision-making"
+                 ]
+    },
+    {
+        "id":  "sys-012",
+        "title":  "Stable Isn\u0027t the Same as Good",
+        "body":  "In a one-page paper written as a graduate student, John Nash defined a kind of balance point in strategic situations: a set of choices where no player can do better by changing their own move alone. This \u0027Nash equilibrium\u0027 explains why some situations persist even when everyone dislikes them. Two shops locked in a price war may both lose money, but neither can raise prices alone without losing customers. A team where nobody speaks up in meetings is stuck the same way. The lesson is that stability tells you nothing about quality. If you find yourself in a bad pattern that nobody can escape alone, look for a coordinated move: an agreement, a new rule, or someone willing to go first together with others.",
+        "thinker":  "John Nash",
+        "source":  "Equilibrium Points in N-Person Games",
+        "sourceDetail":  "John F. Nash Jr., 1950, Proceedings of the National Academy of Sciences",
+        "tags":  [
+                     "game-theory",
+                     "mathematics",
+                     "decision-making"
+                 ]
+    },
+    {
+        "id":  "sys-013",
+        "title":  "Where Would You Meet a Stranger?",
+        "body":  "Thomas Schelling asked people a strange question: you must meet someone in New York tomorrow, but you cannot contact them and have not agreed a time or place. Where do you go? A remarkable number of his respondents chose the same answer: Grand Central Station, at noon. Schelling called these shared, obvious-seeming answers \u0027focal points\u0027. They let people coordinate without talking, which is why round numbers anchor negotiations, why rivers become borders, and why traditions settle arguments. Focal points work because they are salient, not because they are best. When you need a group to coordinate, propose the option that is most obvious to everyone, and when you negotiate, notice which numbers are quietly acting as focal points.",
+        "thinker":  "Thomas Schelling",
+        "source":  "The Strategy of Conflict",
+        "sourceDetail":  "Thomas C. Schelling, 1960, Harvard University Press",
+        "tags":  [
+                     "game-theory",
+                     "communication",
+                     "decision-making"
+                 ]
+    },
+    {
+        "id":  "sys-014",
+        "title":  "Weakness Can Be Bargaining Strength",
+        "body":  "One of Thomas Schelling\u0027s most counterintuitive insights is that limiting your own options can make you stronger. In a game of chicken, the driver who visibly throws the steering wheel out of the window wins, because the other driver knows he cannot swerve. A negotiator who truly lacks authority to go lower gets a better deal than one who can be talked down. Armies have burned bridges behind them to show they will not retreat. The key is that the commitment must be credible and visible. You can use this in your own life: tell friends about a goal publicly, set up automatic savings, or agree a rule in advance, so that your future self cannot be bargained down.",
+        "thinker":  "Thomas Schelling",
+        "source":  "The Strategy of Conflict",
+        "sourceDetail":  "Thomas C. Schelling, 1960, Harvard University Press",
+        "tags":  [
+                     "game-theory",
+                     "persuasion",
+                     "decision-making",
+                     "power"
+                 ]
+    },
+    {
+        "id":  "sys-015",
+        "title":  "Ten Workers, Forty-Eight Thousand Pins",
+        "body":  "Adam Smith opened The Wealth of Nations with a pin factory. A single untrained worker, he wrote, could perhaps make one pin a day, certainly not twenty. But in a small workshop where ten people split the job into separate steps, drawing wire, straightening, cutting, pointing, they made about forty-eight thousand pins a day. Specialisation multiplies output. Smith added a crucial point: the division of labour is limited by the size of the market. A village cannot support a specialist pin maker; a trading city can. That is part of why trade and cities make people richer. Look at your own work and ask which tasks you should specialise in, and which you should hand to someone who does them all day.",
+        "thinker":  "Adam Smith",
+        "source":  "An Inquiry into the Nature and Causes of the Wealth of Nations",
+        "sourceDetail":  "Adam Smith, 1776, W. Strahan and T. Cadell",
+        "tags":  [
+                     "economics",
+                     "work",
+                     "productivity",
+                     "history"
+                 ]
+    },
+    {
+        "id":  "sys-016",
+        "title":  "People Pay to Punish Unfairness",
+        "body":  "In the ultimatum game, one person is given a sum of money and proposes how to split it with a second person. If the second person accepts, both get their shares. If they reject, both get nothing. A purely self-interested responder should accept any offer above zero. When Werner Güth and colleagues ran the experiment in 1982, people often rejected low offers, sacrificing real money to punish unfairness, and many proposers offered close to half. Countless replications since show the same pattern. Humans care about fairness enough to pay for it. When you negotiate, remember that a deal that is technically acceptable but feels insulting may be rejected, and that the other side\u0027s sense of fairness is part of the economics.",
+        "thinker":  "Werner Güth",
+        "source":  "An Experimental Analysis of Ultimatum Bargaining",
+        "sourceDetail":  "Werner Güth, Rolf Schmittberger and Bernd Schwarze, 1982, Journal of Economic Behavior and Organization",
+        "tags":  [
+                     "game-theory",
+                     "justice",
+                     "economics",
+                     "emotions"
+                 ]
+    },
+    {
+        "id":  "sys-017",
+        "title":  "Fairness Has a Local Accent",
+        "body":  "Joseph Henrich and a team of anthropologists took economic games to fifteen small-scale societies, from Amazonian horticulturalists to Indonesian whale hunters. The results varied widely. The Machiguenga of Peru often made low offers in the ultimatum game, and low offers were accepted. The Lamalera whalers, who hunt cooperatively and share catches, often offered more than half. In some Papua New Guinea groups, people even rejected overly generous offers, perhaps because gifts there create obligations. Groups more integrated into markets and more reliant on cooperation tended to make fairer offers. The lesson is that \u0027human nature\u0027 in economics is partly cultural. When dealing with people from different backgrounds, do not assume your instinct for a fair deal is universal.",
+        "thinker":  "Joseph Henrich",
+        "source":  "In Search of Homo Economicus: Behavioral Experiments in 15 Small-Scale Societies",
+        "sourceDetail":  "Joseph Henrich, Robert Boyd, Samuel Bowles, Colin Camerer, Ernst Fehr, Herbert Gintis and Richard McElreath, 2001, American Economic Review",
+        "tags":  [
+                     "anthropology",
+                     "culture",
+                     "game-theory",
+                     "economics"
+                 ]
+    },
+    {
+        "id":  "sys-018",
+        "title":  "Why Cooperation Needs Costly Punishers",
+        "body":  "In a public goods game, players can put money into a shared pot that gets multiplied and split equally. Everyone gains if all contribute, but each person does better by holding back. Ernst Fehr and Simon Gächter found that cooperation in such games usually starts decently and then decays, as contributors notice free riders and give up. But when players could pay a small cost to fine free riders, contributions rose and stayed high. Many people were willing to punish even when it cost them and gained them nothing. Cooperation in groups is fragile without enforcement. In your workplace, club or household, the generous people need backup, or they will eventually stop being generous.",
+        "thinker":  "Ernst Fehr and Simon Gächter",
+        "source":  "Cooperation and Punishment in Public Goods Experiments",
+        "sourceDetail":  "Ernst Fehr and Simon Gächter, 2000, American Economic Review",
+        "tags":  [
+                     "game-theory",
+                     "society",
+                     "justice"
+                 ]
+    },
+    {
+        "id":  "sys-019",
+        "title":  "Some People Punish the Generous",
+        "body":  "When researchers ran public goods games with punishment in sixteen cities around the world, they found something unsettling. In some places, players used punishment not only against free riders but against the most generous contributors. This \u0027antisocial punishment\u0027 was rare in cities like Boston and Copenhagen but common in others, and so harmful that cooperation collapsed there. The researchers found it was more common where norms of civic cooperation and the rule of law were weaker. Punishment, it seems, is only a cooperative tool when a society agrees on what deserves punishing. If you see good contributors being resented in a group, treat it as a warning sign that the group\u0027s shared norms need repair.",
+        "thinker":  "Benedikt Herrmann, Christian Thöni and Simon Gächter",
+        "source":  "Antisocial Punishment Across Societies",
+        "sourceDetail":  "Benedikt Herrmann, Christian Thöni and Simon Gächter, 2008, Science",
+        "tags":  [
+                     "game-theory",
+                     "culture",
+                     "society",
+                     "social-psychology"
+                 ]
+    },
+    {
+        "id":  "sys-020",
+        "title":  "The Truce That Ran Through the Trenches",
+        "body":  "In the trenches of the First World War, opposing units sometimes faced each other for months. Robert Axelrod, drawing on historian Tony Ashworth\u0027s research, described how a \u0027live and let live\u0027 system emerged without any orders. Artillery fired at predictable times and places, snipers aimed high, and each side returned restraint with restraint. The key was repetition: the same units would meet again tomorrow, so cooperation paid. High command eventually broke these truces by ordering raids and rotating units, destroying the long shadow of the future. The lesson applies far beyond war. People cooperate when they expect to keep dealing with each other. If you want cooperation, make relationships long and visible.",
+        "thinker":  "Robert Axelrod",
+        "source":  "The Evolution of Cooperation",
+        "sourceDetail":  "Robert Axelrod, 1984, Basic Books",
+        "tags":  [
+                     "game-theory",
+                     "history",
+                     "relationships"
+                 ]
+    },
+    {
+        "id":  "sys-021",
+        "title":  "Bidding $3 for a Dollar",
+        "body":  "Economist Martin Shubik devised a cruel little auction. A dollar bill goes to the highest bidder, but the second-highest bidder must also pay their bid and gets nothing. Bidding starts innocently at a few cents. But once two people are near the top, each reasons that raising the bid a little is better than losing what they have already offered. Bids often climb past a dollar, and players end up paying several dollars for one. The dollar auction is a model of escalation: wars of attrition, legal battles, bidding wars for staff. Before you enter any contest where losers still pay, set your exit point in advance, and remember that what you have already spent is not a reason to spend more.",
+        "thinker":  "Martin Shubik",
+        "source":  "The Dollar Auction Game: A Paradox in Noncooperative Behavior and Escalation",
+        "sourceDetail":  "Martin Shubik, 1971, Journal of Conflict Resolution",
+        "tags":  [
+                     "game-theory",
+                     "decision-making",
+                     "cognitive-bias"
+                 ]
+    },
+    {
+        "id":  "sys-022",
+        "title":  "Winning the Auction Can Mean Losing",
+        "body":  "In 1971, three engineers at an oil company noticed that firms winning offshore drilling leases were often disappointed. The reason was statistical. When many bidders estimate the value of the same thing and the highest bid wins, the winner is likely to be whoever overestimated most. Richard Thaler collected evidence of this \u0027winner\u0027s curse\u0027, including classroom auctions for a jar of coins in which the average bid was below the true value but the winning bid was above it. It shows up in corporate takeovers, star player signings and house auctions. When you win a competitive bidding process, ask what everyone else knew that you did not, and shade your bid down before you start.",
+        "thinker":  "Richard Thaler",
+        "source":  "The Winner\u0027s Curse: Paradoxes and Anomalies of Economic Life",
+        "sourceDetail":  "Richard H. Thaler, 1992, Free Press",
+        "tags":  [
+                     "economics",
+                     "game-theory",
+                     "decision-making"
+                 ]
+    },
+    {
+        "id":  "sys-023",
+        "title":  "Guessing What Others Will Guess",
+        "body":  "John Maynard Keynes compared professional investing to a newspaper competition in which readers pick the six prettiest faces from a hundred photos, and the prize goes to whoever picks the faces most popular with all entrants. The winning strategy is not to choose the faces you find prettiest, but those you think others will choose, or even those you think others think others will choose. Keynes worried that markets work this way, with investors betting on average opinion rather than on real long-term value. The idea explains fads, bubbles and viral trends. When you follow a crowd, ask whether you are judging the thing itself or just guessing what everyone else will guess.",
+        "thinker":  "John Maynard Keynes",
+        "source":  "The General Theory of Employment, Interest and Money",
+        "sourceDetail":  "John Maynard Keynes, 1936, Macmillan",
+        "tags":  [
+                     "economics",
+                     "game-theory",
+                     "money",
+                     "social-psychology"
+                 ]
+    },
+    {
+        "id":  "sys-024",
+        "title":  "The Hunt That Needs Trust, Not Saints",
+        "body":  "Rousseau told a story about hunters who can work together to catch a stag, a big prize that needs everyone, or each wander off to catch a hare alone, a smaller but safe meal. Philosopher Brian Skyrms argued this \u0027stag hunt\u0027 is a better model of many social problems than the prisoner\u0027s dilemma. Nobody is tempted to betray; everyone would prefer the stag. The problem is trust. If you doubt others will stay, the hare is safer. So societies can get stuck in low-reward, low-risk habits simply because no one is sure others will commit. When a team settles for small safe projects, the fix may not be incentives but reassurance: visible commitments that make the big shared bet feel safe.",
+        "thinker":  "Brian Skyrms",
+        "source":  "The Stag Hunt and the Evolution of Social Structure",
+        "sourceDetail":  "Brian Skyrms, 2004, Cambridge University Press",
+        "tags":  [
+                     "game-theory",
+                     "society",
+                     "relationships"
+                 ]
+    },
+    {
+        "id":  "sys-025",
+        "title":  "Auctions Where Honesty Is the Best Strategy",
+        "body":  "In a normal sealed-bid auction, you bid less than what the item is truly worth to you, trying to guess how low you can go and still win. William Vickrey showed a neat fix. Let the highest bidder win, but charge them the second-highest bid. Now shading your bid gains you nothing, since your bid only decides whether you win, not what you pay. Bidding your true value becomes the best strategy. Versions of this idea underpin eBay\u0027s proxy bidding and online advertising auctions, and it helped win Vickrey a Nobel prize. It is a lesson in design: rather than begging people to be honest, build rules under which honesty is the smart move.",
+        "thinker":  "William Vickrey",
+        "source":  "Counterspeculation, Auctions, and Competitive Sealed Tenders",
+        "sourceDetail":  "William Vickrey, 1961, Journal of Finance",
+        "tags":  [
+                     "game-theory",
+                     "economics",
+                     "design"
+                 ]
+    },
+    {
+        "id":  "sys-026",
+        "title":  "Markets Without Money Can Save Lives",
+        "body":  "Many people need a kidney and have a willing relative who cannot donate because their blood or tissue does not match. Economist Alvin Roth helped design exchanges where incompatible pairs swap: your sister gives to a stranger, and that stranger\u0027s husband gives to you. Longer chains, sometimes started by a single altruistic donor, can link dozens of transplants. Buying and selling kidneys is banned almost everywhere, so this is a market with no prices at all, yet it still needs careful design to match people well. Roth\u0027s lesson is that markets are human-made tools for matching, not just for trading money. When something is not for sale, ask whether a clever exchange could still bring the right people together.",
+        "thinker":  "Alvin E. Roth",
+        "source":  "Who Gets What and Why: The New Economics of Matchmaking and Market Design",
+        "sourceDetail":  "Alvin E. Roth, 2015, Houghton Mifflin Harcourt",
+        "tags":  [
+                     "economics",
+                     "medicine",
+                     "design",
+                     "game-theory"
+                 ]
+    },
+    {
+        "id":  "sys-027",
+        "title":  "When Everyone Moves Early, Everyone Loses",
+        "body":  "In the 1940s, American hospitals competed for medical graduates by making job offers earlier and earlier, until students were being hired as much as two years before graduation, before anyone knew who was good. Alvin Roth calls this \u0027unravelling\u0027. Each employer gains by moving slightly before rivals, but together they ruin the market. The fix was a centralised clearing house that matched students and hospitals at a single time, using an algorithm designed so that nobody could gain by gaming it. Unravelling still happens in university admissions, law clerkships and even college football recruiting. If you feel pressure to commit before you have the facts, ask whether the whole market needs a shared start date.",
+        "thinker":  "Alvin E. Roth",
+        "source":  "Who Gets What and Why: The New Economics of Matchmaking and Market Design",
+        "sourceDetail":  "Alvin E. Roth, 2015, Houghton Mifflin Harcourt",
+        "tags":  [
+                     "economics",
+                     "game-theory",
+                     "work",
+                     "education"
+                 ]
+    },
+    {
+        "id":  "sys-028",
+        "title":  "Why Public Rituals Matter",
+        "body":  "Political scientist Michael Chwe noticed something about Super Bowl advertising: it is disproportionately used for products where buying depends on what others buy, like new phones, credit cards or computers. His explanation is \u0027common knowledge\u0027. It is not enough for everyone to know something; to act together, people need to know that everyone else knows it too. A huge shared broadcast creates that. So do rituals, public ceremonies and town squares, which is why authoritarian regimes fear public gatherings. A memo read privately by each employee does less than the same message announced in a meeting. When you need people to act together, make the message public and shared, so everyone can see that everyone else heard it.",
+        "thinker":  "Michael Suk-Young Chwe",
+        "source":  "Rational Ritual: Culture, Coordination, and Common Knowledge",
+        "sourceDetail":  "Michael Suk-Young Chwe, 2001, Princeton University Press",
+        "tags":  [
+                     "game-theory",
+                     "culture",
+                     "communication",
+                     "society"
+                 ]
+    },
+    {
+        "id":  "sys-029",
+        "title":  "Why Rivals End Up Side by Side",
+        "body":  "In 1929, economist Harold Hotelling imagined two sellers on a long main street, or, as later textbooks put it, two ice-cream vendors on a beach. Customers walk to the nearest one. Each vendor gains by edging toward the middle to capture more of the beach, until both stand back to back at the centre, even though customers at the ends would be better served if they spread out. The model helps explain why petrol stations cluster, why competing products look alike, and why rival political parties often sound similar. When you notice competitors converging, ask whether the market really wants sameness, or whether there is an underserved end of the beach waiting for someone.",
+        "thinker":  "Harold Hotelling",
+        "source":  "Stability in Competition",
+        "sourceDetail":  "Harold Hotelling, 1929, The Economic Journal",
+        "tags":  [
+                     "economics",
+                     "game-theory",
+                     "politics"
+                 ]
+    },
+    {
+        "id":  "sys-030",
+        "title":  "Bootleggers and Baptists Make Strange Allies",
+        "body":  "Economist Bruce Yandle noticed that laws banning Sunday alcohol sales in parts of the American South were backed by two groups. Baptists supported them on moral grounds. Bootleggers supported them quietly because a day without legal competition was good for business. The Baptists provided the public argument; the bootleggers often provided the money and lobbying. Yandle found the same pattern across regulation: firms backing environmental or safety rules that happen to burden smaller rivals, alongside sincere campaigners. This applies whatever your politics. When you see a rule with a noble public case, ask who else benefits commercially. Both motives can exist at once, and the coalition is often stronger because of it.",
+        "thinker":  "Bruce Yandle",
+        "source":  "Bootleggers and Baptists: The Education of a Regulatory Economist",
+        "sourceDetail":  "Bruce Yandle, 1983, Regulation",
+        "tags":  [
+                     "politics",
+                     "economics",
+                     "power",
+                     "influence"
+                 ]
+    },
+    {
+        "id":  "sys-031",
+        "title":  "Small Groups Beat Big Ones in Politics",
+        "body":  "You might expect large groups to get their way in a democracy. Mancur Olson explained why the opposite often happens. Consider a trade protection that costs each consumer a few dollars a year while handing a small group of producers millions. The producers have every reason to organise, fund lobbyists and show up at hearings. Consumers barely notice and would gain little from fighting, so they do not. Big groups suffer from free riding: everyone hopes someone else will do the work. Olson\u0027s logic explains many policies that seem to benefit few at the expense of many. When a policy seems puzzling, ask who gains a lot from it and who loses only a little each.",
+        "thinker":  "Mancur Olson",
+        "source":  "The Logic of Collective Action: Public Goods and the Theory of Groups",
+        "sourceDetail":  "Mancur Olson, 1965, Harvard University Press",
+        "tags":  [
+                     "politics",
+                     "economics",
+                     "power",
+                     "game-theory"
+                 ]
+    },
+    {
+        "id":  "sys-032",
+        "title":  "Competition Reveals What No One Knew",
+        "body":  "Textbook models often assume everyone already knows the best products, prices and methods. Friedrich Hayek argued this misses the whole point of competition. If we knew in advance who made the best bread or the cheapest steel, we would not need competition at all; we could just appoint them. Competition is valuable precisely because it is a discovery process, like a scientific experiment, that reveals facts nobody could know beforehand: what customers want, which methods work, who is good. Hayek\u0027s argument applies beyond markets. Sports leagues, school debates and open job searches all discover talent. When you are tempted to pick the winner in advance, consider running a fair contest that might surprise you.",
+        "thinker":  "Friedrich Hayek",
+        "source":  "Competition as a Discovery Procedure",
+        "sourceDetail":  "Friedrich A. Hayek, 1968 lecture; English translation in New Studies in Philosophy, Politics, Economics and the History of Ideas, 1978, Routledge and Kegan Paul",
+        "tags":  [
+                     "economics",
+                     "knowledge",
+                     "systems-thinking"
+                 ]
+    },
+    {
+        "id":  "sys-033",
+        "title":  "Leave or Speak Up?",
+        "body":  "When a product, organisation or country declines, Albert Hirschman said, people have two basic responses. They can exit, by switching brands, quitting or emigrating. Or they can use voice, by complaining, organising or voting. Exit sends a signal through lost customers; voice tells you what is actually wrong. Hirschman noticed a trap. When exit is easy, the most quality-conscious people leave first, and the ones who might have pushed for improvement are gone. He saw this with Nigerian railways losing their most demanding customers to trucks. Loyalty, the third element, delays exit and gives voice time to work. Before you quit something that is failing, ask whether your voice would do more good than your absence.",
+        "thinker":  "Albert O. Hirschman",
+        "source":  "Exit, Voice, and Loyalty: Responses to Decline in Firms, Organizations, and States",
+        "sourceDetail":  "Albert O. Hirschman, 1970, Harvard University Press",
+        "tags":  [
+                     "economics",
+                     "politics",
+                     "decision-making",
+                     "work"
+                 ]
+    },
+    {
+        "id":  "sys-034",
+        "title":  "Think in Bathtubs, Not Taps",
+        "body":  "Donella Meadows taught systems thinking with a bathtub. The water level is a \u0027stock\u0027; the tap and the drain are \u0027flows\u0027. The level only changes through flows, and it keeps rising as long as more comes in than goes out, even if you have turned the tap down. This simple picture clears up many confusions. Carbon dioxide in the atmosphere keeps rising even when emissions fall, because emissions still exceed what nature absorbs. Debt grows while a deficit shrinks. A team stays overloaded while new requests slow. Stocks also change slowly, which buys time and also creates lag. When you want to change something, identify the stock, then ask honestly whether inflow is now lower than outflow.",
+        "thinker":  "Donella Meadows",
+        "source":  "Thinking in Systems: A Primer",
+        "sourceDetail":  "Donella H. Meadows, edited by Diana Wright, 2008, Chelsea Green Publishing",
+        "tags":  [
+                     "systems-thinking",
+                     "ecology",
+                     "decision-making"
+                 ]
+    },
+    {
+        "id":  "sys-035",
+        "title":  "Every System Has a Thermostat",
+        "body":  "A thermostat senses the room temperature, compares it with a goal, and switches the heater on or off to close the gap. Donella Meadows called this a balancing feedback loop, and it is everywhere: body temperature, a cup of coffee cooling toward room temperature, a shop restocking shelves, even your weight hovering around a set point. Balancing loops explain why systems resist change. Push hard on one variable and some loop often pushes back toward the old goal. That is why crash diets rebound and why reorganisations drift back to old habits. When change keeps failing, look for the hidden thermostat, and change the goal it is aiming at, not just the current reading.",
+        "thinker":  "Donella Meadows",
+        "source":  "Thinking in Systems: A Primer",
+        "sourceDetail":  "Donella H. Meadows, edited by Diana Wright, 2008, Chelsea Green Publishing",
+        "tags":  [
+                     "systems-thinking",
+                     "habits",
+                     "biology"
+                 ]
+    },
+    {
+        "id":  "sys-036",
+        "title":  "Growth Feeds on Itself, Until It Can\u0027t",
+        "body":  "Money in a savings account earns interest, which earns more interest. A rumour spreads to people who spread it further. Rabbits produce rabbits that produce rabbits. Donella Meadows called these reinforcing feedback loops: the more you have, the more you get. They drive both virtuous circles, like a skill that brings opportunities that build more skill, and vicious ones, like debt that grows faster than you can pay it. Reinforcing loops create exponential curves that look flat for a long time and then explode. But no reinforcing loop runs forever; eventually it hits a limit set by some balancing loop. In your own life, find the small loops worth starting early, and the ones worth stopping now.",
+        "thinker":  "Donella Meadows",
+        "source":  "Thinking in Systems: A Primer",
+        "sourceDetail":  "Donella H. Meadows, edited by Diana Wright, 2008, Chelsea Green Publishing",
+        "tags":  [
+                     "systems-thinking",
+                     "money",
+                     "habits"
+                 ]
+    },
+    {
+        "id":  "sys-037",
+        "title":  "Delays Turn Small Ripples Into Waves",
+        "body":  "In the \u0027beer game\u0027, players manage a retailer, wholesaler, distributor and brewery. Customer demand steps up once, modestly, and then stays flat. Yet John Sterman found that players almost always created wild swings: shortages, panicked over-ordering, then huge piles of unwanted stock. The cause was delay. Orders take weeks to arrive, and players forgot about what was already in the pipeline, so they kept ordering. Afterwards, most blamed customers or other players, not the structure. Supply chains showed the same pattern during the pandemic. When you act on a system with delays, such as hiring, dieting or monetary policy, count what is already on its way before adding more, and expect overshoot if you react to every wobble.",
+        "thinker":  "John Sterman",
+        "source":  "Modeling Managerial Behavior: Misperceptions of Feedback in a Dynamic Decision Making Experiment",
+        "sourceDetail":  "John D. Sterman, 1989, Management Science",
+        "tags":  [
+                     "systems-thinking",
+                     "decision-making",
+                     "economics"
+                 ]
+    },
+    {
+        "id":  "sys-038",
+        "title":  "When Everyone Pulls, Nothing Moves",
+        "body":  "Donella Meadows described a common trap she called policy resistance. Different actors in a system want different things, and each pulls toward their own goal. When one side pulls harder, the others pull harder too, so the system barely moves while everyone exhausts themselves. Her example was drug enforcement: crack down on supply, prices rise, selling becomes more profitable, and more suppliers enter. Rent and price controls, tax avoidance and family arguments can follow the same pattern. Meadows suggested that instead of pulling harder, you let go, or find a goal larger than everyone\u0027s separate goals that all sides can share. When your efforts keep getting cancelled out, ask who is pulling the other way, and why.",
+        "thinker":  "Donella Meadows",
+        "source":  "Thinking in Systems: A Primer",
+        "sourceDetail":  "Donella H. Meadows, edited by Diana Wright, 2008, Chelsea Green Publishing",
+        "tags":  [
+                     "systems-thinking",
+                     "politics",
+                     "relationships"
+                 ]
+    },
+    {
+        "id":  "sys-039",
+        "title":  "Quick Fixes Can Steal the Real Cure",
+        "body":  "Peter Senge described a pattern he called \u0027shifting the burden\u0027. A problem appears, and there are two ways to respond: a fast fix that relieves the symptom, or a slower fundamental solution. The quick fix works, so you use it again. Over time it weakens the ability to do the real work, and you become dependent on it. A company that hires consultants every time it faces a hard problem never builds its own skills. A parent who solves every conflict for their children prevents them learning to resolve it themselves. Painkillers, overtime and caffeine follow the same shape. When you reach for the same fix repeatedly, ask what capability it is quietly replacing.",
+        "thinker":  "Peter Senge",
+        "source":  "The Fifth Discipline: The Art and Practice of the Learning Organization",
+        "sourceDetail":  "Peter M. Senge, 1990, Doubleday",
+        "tags":  [
+                     "systems-thinking",
+                     "habits",
+                     "leadership",
+                     "parenting"
+                 ]
+    },
+    {
+        "id":  "sys-040",
+        "title":  "Only Variety Can Tame Variety",
+        "body":  "Cybernetics pioneer W. Ross Ashby proposed a law: to control a system, a regulator needs at least as many possible responses as there are disturbances it must handle. \u0027Only variety can destroy variety.\u0027 A thermostat with only \u0027on\u0027 works for a heater but cannot cool a room. A call centre with a rigid script handles common questions well and fails every unusual one. A government trying to manage a whole economy from the centre needs nearly infinite responses. The law gives you two options when you are overwhelmed: increase your own variety, by learning skills or delegating decisions to people closer to the problem, or reduce the variety coming at you, by simplifying what you take on.",
+        "thinker":  "W. Ross Ashby",
+        "source":  "An Introduction to Cybernetics",
+        "sourceDetail":  "W. Ross Ashby, 1956, Chapman and Hall",
+        "tags":  [
+                     "systems-thinking",
+                     "leadership",
+                     "decision-making"
+                 ]
+    },
+    {
+        "id":  "sys-041",
+        "title":  "The Most Misread Computer Model",
+        "body":  "In 1972, a team at MIT used a computer model called World3 to explore how population, industry, food and pollution might interact over the next century. The Limits to Growth showed several scenarios, some ending in overshoot and collapse if growth continued unchecked. It became a bestseller and was widely mischaracterised as predicting the world would run out of resources by a certain date, which it did not. Critics argued, with some justice, that it underplayed prices, substitution and innovation. Defenders note later checks found some real-world data tracking the \u0027business as usual\u0027 scenario for decades. Its real lesson is structural: exponential growth inside finite limits, with delays, tends to overshoot. Read scenarios as warnings about dynamics, not prophecies.",
+        "thinker":  "Donella Meadows",
+        "source":  "The Limits to Growth",
+        "sourceDetail":  "Donella H. Meadows, Dennis L. Meadows, Jørgen Randers and William W. Behrens III, 1972, Universe Books",
+        "tags":  [
+                     "systems-thinking",
+                     "ecology",
+                     "economics"
+                 ]
+    },
+    {
+        "id":  "sys-042",
+        "title":  "The Bet on Five Metals",
+        "body":  "In 1980, biologist Paul Ehrlich, who warned of overpopulation and scarcity, accepted a bet from economist Julian Simon, who argued human ingenuity makes resources more abundant. Ehrlich picked five metals; if their inflation-adjusted prices rose by 1990, he would win. All five fell, and Ehrlich paid up. Historian Paul Sabin tells the story carefully: over many other ten-year windows, Ehrlich would have won, and the bet settled less than either side claimed. Both men had a point. Scarcity raises prices, which drive substitution and innovation, but that response is not automatic or free, and some things, like a stable climate, have no market price. Beware anyone who claims a single bet proves their whole worldview.",
+        "thinker":  "Paul Sabin",
+        "source":  "The Bet: Paul Ehrlich, Julian Simon, and Our Gamble over Earth\u0027s Future",
+        "sourceDetail":  "Paul Sabin, 2013, Yale University Press",
+        "tags":  [
+                     "economics",
+                     "ecology",
+                     "history",
+                     "risk"
+                 ]
+    },
+    {
+        "id":  "sys-043",
+        "title":  "Working Complex Systems Start Simple",
+        "body":  "John Gall wrote a tongue-in-cheek book about why systems misbehave, but one line has become a serious rule for designers. \u0027A complex system that works is invariably found to have evolved from a simple system that worked.\u0027 A complex system designed from scratch, he warned, never works and cannot be patched up to make it work; you have to start over with a simple working system. The internet grew from a small network; successful companies usually began with one product. Many grand government IT projects designed in full upfront have failed expensively. If you are building something ambitious, a business, a habit, a family routine, start with the smallest version that actually works, and grow it.",
+        "thinker":  "John Gall",
+        "source":  "Systemantics: How Systems Work and Especially How They Fail",
+        "sourceDetail":  "John Gall, 1975 (first published as General Systemantics)",
+        "tags":  [
+                     "systems-thinking",
+                     "design",
+                     "technology"
+                 ]
+    },
+    {
+        "id":  "sys-044",
+        "title":  "Move the Meter Where People Can See It",
+        "body":  "Donella Meadows told a story about a Dutch housing development where identical houses had their electricity meters in different places. In some, the meter was in the basement; in others, it was in the front hall, where residents walked past it every day. The households with visible meters, she reported, used about a third less electricity. Meadows did not cite a study in detail and the exact figure is hard to verify, so treat the number cautiously. But her point stands and has support from later research on energy feedback: one of the cheapest levers in any system is putting information where decision-makers can see it. Put your spending, sleep or screen time somewhere you cannot avoid noticing it.",
+        "thinker":  "Donella Meadows",
+        "source":  "Thinking in Systems: A Primer",
+        "sourceDetail":  "Donella H. Meadows, edited by Diana Wright, 2008, Chelsea Green Publishing",
+        "tags":  [
+                     "systems-thinking",
+                     "habits",
+                     "design"
+                 ]
+    },
+    {
+        "id":  "sys-045",
+        "title":  "Coal, Colonies and the Great Divergence",
+        "body":  "Around 1750, the richest parts of China, such as the Yangzi delta, seem to have been broadly comparable to England in living standards and commercial sophistication. So why did Europe pull ahead? Historian Kenneth Pomeranz argued that two strokes of fortune mattered greatly. Britain had large coal deposits close to where they were needed, which relieved pressure on wood and land. And the Americas supplied vast quantities of land-intensive goods, like cotton, sugar and timber, often produced by enslaved people. Other historians stress culture, institutions or high wages instead, and the debate remains lively. Pomeranz\u0027s argument is a useful check on tidy stories of destiny. When one group pulls ahead, look for the luck and resources involved, not just the virtues.",
+        "thinker":  "Kenneth Pomeranz",
+        "source":  "The Great Divergence: China, Europe, and the Making of the Modern World Economy",
+        "sourceDetail":  "Kenneth Pomeranz, 2000, Princeton University Press",
+        "tags":  [
+                     "history",
+                     "economics",
+                     "civilization"
+                 ]
+    },
+    {
+        "id":  "sys-046",
+        "title":  "Build in Stable Pieces",
+        "body":  "Herbert Simon told a parable of two watchmakers, Hora and Tempus, each making watches of a thousand parts. Tempus assembled each watch in one go; whenever the phone rang and he put it down, it fell apart and he had to start again. Hora built stable subassemblies of ten parts, then combined those. Interruptions cost him only a few steps. Hora prospered; Tempus went broke. Simon argued that complex systems in nature, from cells to organisations, tend to be built this way, from stable intermediate parts, because that is the only way complexity can survive disruption. Break big projects into pieces that are finished and useful on their own, so interruptions cannot destroy everything.",
+        "thinker":  "Herbert A. Simon",
+        "source":  "The Architecture of Complexity",
+        "sourceDetail":  "Herbert A. Simon, 1962, Proceedings of the American Philosophical Society",
+        "tags":  [
+                     "systems-thinking",
+                     "productivity",
+                     "design"
+                 ]
+    },
+    {
+        "id":  "sys-047",
+        "title":  "Why Henry Ford Doubled Wages",
+        "body":  "In 1914, Henry Ford announced a five-dollar day, roughly doubling pay for many workers. It looked like generosity or madness. Economists Daniel Raff and Lawrence Summers examined the records and concluded it was largely good business. Ford\u0027s assembly lines were monotonous, and staff turnover and absenteeism had been enormous. After the raise, queues of applicants formed, turnover and absences fell sharply, and productivity rose, so the higher wage partly paid for itself. Economists call this an \u0027efficiency wage\u0027: paying above the market rate to attract, keep and motivate good workers. It does not work in every setting. But if you manage people, consider what high turnover and disengagement are really costing you, compared with paying more.",
+        "thinker":  "Daniel Raff and Lawrence Summers",
+        "source":  "Did Henry Ford Pay Efficiency Wages?",
+        "sourceDetail":  "Daniel M. G. Raff and Lawrence H. Summers, 1987, Journal of Labor Economics",
+        "tags":  [
+                     "economics",
+                     "work",
+                     "history",
+                     "leadership"
+                 ]
+    },
+    {
+        "id":  "sys-048",
+        "title":  "Panic Can Be a Rational Equilibrium",
+        "body":  "Banks take deposits you can withdraw any day and lend them out for years. This is useful, but Douglas Diamond and Philip Dybvig showed it creates two possible outcomes. If everyone trusts the bank, it works. If people fear others will withdraw, it is rational to rush to withdraw first, and the run itself makes the bank fail, even if it was healthy. No one needs to be irrational for this to happen. Deposit insurance works because it removes the reason to run. The 2023 collapse of Silicon Valley Bank, with withdrawals spreading through group chats, followed the classic pattern at digital speed. Any system built on confidence can be toppled by the fear that others will lose it.",
+        "thinker":  "Douglas Diamond and Philip Dybvig",
+        "source":  "Bank Runs, Deposit Insurance, and Liquidity",
+        "sourceDetail":  "Douglas W. Diamond and Philip H. Dybvig, 1983, Journal of Political Economy",
+        "tags":  [
+                     "economics",
+                     "money",
+                     "risk",
+                     "game-theory"
+                 ]
+    },
+    {
+        "id":  "sys-049",
+        "title":  "How Warning Signs Become Normal",
+        "body":  "Before the space shuttle Challenger exploded in 1986, engineers had seen damage to the rubber O-ring seals on earlier flights. Sociologist Diane Vaughan spent years studying how NASA came to fly anyway. She found no simple villain. Instead, each time an anomaly occurred without disaster, it was reviewed and accepted as within acceptable risk, and the boundary of \u0027normal\u0027 quietly shifted. She called it the normalisation of deviance. It happens in hospitals, factories, and households: the warning light you have learned to ignore, the shortcut that has worked so far. Make a list of the small deviations you now treat as normal, and ask whether they are actually safe or just haven\u0027t failed yet.",
+        "thinker":  "Diane Vaughan",
+        "source":  "The Challenger Launch Decision: Risky Technology, Culture, and Deviance at NASA",
+        "sourceDetail":  "Diane Vaughan, 1996, University of Chicago Press",
+        "tags":  [
+                     "risk",
+                     "systems-thinking",
+                     "technology",
+                     "work"
+                 ]
+    },
+    {
+        "id":  "sys-050",
+        "title":  "Automation Makes the Human\u0027s Job Harder",
+        "body":  "In 1983, psychologist Lisanne Bainbridge described the \u0027ironies of automation\u0027. When machines take over routine tasks, humans are left to monitor them and step in when something goes wrong. But watching a system that almost never fails is something humans are bad at, and because they rarely practise the manual task, their skills fade. So automation gives people the hardest, rarest jobs while making them less prepared for them. Aviation accidents where pilots struggled after autopilot disengaged have been read through this lens. As AI and automation spread, the question matters for everyone. If a tool does your work for you, practise doing it yourself sometimes, so you can still take over when it fails.",
+        "thinker":  "Lisanne Bainbridge",
+        "source":  "Ironies of Automation",
+        "sourceDetail":  "Lisanne Bainbridge, 1983, Automatica",
+        "tags":  [
+                     "technology",
+                     "risk",
+                     "work"
+                 ]
+    },
+    {
+        "id":  "sys-051",
+        "title":  "The Grain That Starts the Avalanche",
+        "body":  "Physicist Per Bak studied a pile of sand built up grain by grain. Most new grains do nothing. Some cause small slides. Occasionally one identical grain triggers a huge avalanche. The pile organises itself into a critical state where avalanches of all sizes happen, following a power law. Bak argued earthquakes, forest fires, extinctions and market crashes may work similarly. The unsettling implication: you cannot find the \u0027cause\u0027 of a big event by looking at the trigger, because the trigger was ordinary. The cause is the state of the whole system. When a small event causes a huge crisis, look less at the spark and more at how much stress had quietly built up beforehand.",
+        "thinker":  "Per Bak",
+        "source":  "How Nature Works: The Science of Self-Organized Criticality",
+        "sourceDetail":  "Per Bak, 1996, Copernicus",
+        "tags":  [
+                     "systems-thinking",
+                     "physics",
+                     "risk"
+                 ]
+    },
+    {
+        "id":  "sys-052",
+        "title":  "Be Very Safe and a Little Wild",
+        "body":  "Nassim Taleb recommends a \u0027barbell\u0027 approach to uncertainty. Instead of putting everything into medium-risk options, put most of your resources somewhere extremely safe, and a small portion into bets with large possible upside and limited downside. In investing, that might mean mostly very safe holdings plus a small slice of speculative ones. In careers, it might mean a stable job alongside a side project that could take off. The logic is that you cannot be wiped out, but you can still benefit from luck. The middle, which feels prudent, can hide risks you cannot see. Look at where your eggs are and ask whether you have protected against ruin while still leaving room for surprise.",
+        "thinker":  "Nassim Nicholas Taleb",
+        "source":  "Antifragile: Things That Gain from Disorder",
+        "sourceDetail":  "Nassim Nicholas Taleb, 2012, Random House",
+        "tags":  [
+                     "risk",
+                     "decision-making",
+                     "money"
+                 ]
+    },
+    {
+        "id":  "sys-053",
+        "title":  "When the Cure Does the Harm",
+        "body":  "Iatrogenics means harm caused by the healer. Nassim Taleb uses the term broadly for damage done by intervention itself. In medicine it was once enormous: George Washington was bled heavily by his doctors in his final illness in 1799, a standard treatment that likely hastened his death. Taleb argues we systematically overvalue doing something, because the benefits of action are visible while its harms are delayed or hidden, and the benefits of restraint are invisible. Over-medicating, over-managing, over-parenting and constant policy tinkering can all fall into this trap. Before intervening in a system that is not clearly broken, weigh the possible harm of the intervention itself, and treat \u0027wait and watch\u0027 as a real option.",
+        "thinker":  "Nassim Nicholas Taleb",
+        "source":  "Antifragile: Things That Gain from Disorder",
+        "sourceDetail":  "Nassim Nicholas Taleb, 2012, Random House",
+        "tags":  [
+                     "risk",
+                     "medicine",
+                     "decision-making"
+                 ]
+    },
+    {
+        "id":  "sys-054",
+        "title":  "Keynes Predicted a 15-Hour Week",
+        "body":  "In 1930, in the depths of the Depression, John Maynard Keynes looked a century ahead. He predicted living standards in rich countries would be four to eight times higher by 2030, and that people would work perhaps fifteen hours a week, facing the \u0027real\u0027 problem of how to use their leisure well. The first prediction has roughly come true. The second has not. Why? Possibilities include rising wants, status competition, the pleasures and identity of work, and unequal gains. Keynes\u0027s essay is a useful mirror. If you are richer than your grandparents but working as hard, ask which of your wants are genuine and which are about keeping up, and what \u0027enough\u0027 would look like for you.",
+        "thinker":  "John Maynard Keynes",
+        "source":  "Economic Possibilities for our Grandchildren",
+        "sourceDetail":  "John Maynard Keynes, 1930; reprinted in Essays in Persuasion, 1931, Macmillan",
+        "tags":  [
+                     "economics",
+                     "work",
+                     "happiness",
+                     "technology"
+                 ]
+    },
+    {
+        "id":  "sys-055",
+        "title":  "How Much to Bet When You Have an Edge",
+        "body":  "In 1956, Bell Labs scientist John Kelly worked out how much a gambler with an advantage should bet to grow wealth fastest over time. The answer, now called the Kelly criterion, is to bet a fraction of your bankroll that depends on your edge and the odds. William Poundstone\u0027s book traces how it spread to blackjack tables and investment funds. A striking implication: betting too much on a favourable bet can still ruin you, because one bad run wipes you out and you cannot recover. Many professionals bet only half of the Kelly amount to allow for mistakes in their estimates. Even when you are confident, size your commitments so a run of bad luck cannot knock you out of the game.",
+        "thinker":  "William Poundstone",
+        "source":  "Fortune\u0027s Formula: The Untold Story of the Scientific Betting System That Beat the Casinos and Wall Street",
+        "sourceDetail":  "William Poundstone, 2005, Hill and Wang",
+        "tags":  [
+                     "risk",
+                     "mathematics",
+                     "money",
+                     "decision-making"
+                 ]
+    },
+    {
+        "id":  "sys-056",
+        "title":  "Why We Buy Insurance and Lottery Tickets",
+        "body":  "Insurance means paying to avoid risk. A lottery ticket means paying to take one. Yet many people buy both. Milton Friedman and Leonard Savage proposed an explanation: how much extra money is worth to you depends on where it would take you. Protecting against a loss that would wreck your life is worth more than its average cost. A small chance of a win that would transform your life might also feel worth more than its average value. Whether or not their exact model is right, the puzzle is illuminating. Expected value is not the whole story; what matters is how outcomes change your life. Insure against ruin, and be honest about what your small bets are really buying.",
+        "thinker":  "Milton Friedman and Leonard J. Savage",
+        "source":  "The Utility Analysis of Choices Involving Risk",
+        "sourceDetail":  "Milton Friedman and Leonard J. Savage, 1948, Journal of Political Economy",
+        "tags":  [
+                     "risk",
+                     "economics",
+                     "money",
+                     "decision-making"
+                 ]
+    },
+    {
+        "id":  "sys-057",
+        "title":  "A Game Worth Infinity That No One Wants",
+        "body":  "Flip a coin until it lands heads. If heads comes on the first flip you win 2 coins, on the second 4, on the third 8, and so on. The expected payout is infinite, yet almost nobody would pay more than a modest sum to play. This \u0027St Petersburg paradox\u0027 puzzled mathematicians until Daniel Bernoulli proposed in 1738 that what matters is not money but its usefulness to you, and each extra coin is worth less when you already have many. This idea, diminishing marginal utility, still underpins economics. It means that a gamble can have a high average payoff and still be a bad deal for you. Judge bets by how outcomes affect your life, not only by their average.",
+        "thinker":  "Daniel Bernoulli",
+        "source":  "Exposition of a New Theory on the Measurement of Risk",
+        "sourceDetail":  "Daniel Bernoulli, 1738; English translation by Louise Sommer, 1954, Econometrica",
+        "tags":  [
+                     "mathematics",
+                     "risk",
+                     "economics"
+                 ]
+    },
+    {
+        "id":  "sys-058",
+        "title":  "The Iron Law of Big Projects",
+        "body":  "Bent Flyvbjerg and his team built a database of thousands of large projects, from bridges and dams to IT systems and Olympic Games. Their finding was blunt: big projects usually go over budget, over time, and deliver less than promised, over and over. Only a small fraction hit their budget, schedule and benefits all at once. IT projects were especially prone to catastrophic overruns. The fix he recommends is \u0027reference class forecasting\u0027: instead of estimating your project from the inside, look at how similar projects actually turned out, and start from that. Before your next renovation, wedding or software project, ask how long and how much similar ones really took, and plan from there rather than from hope.",
+        "thinker":  "Bent Flyvbjerg",
+        "source":  "How Big Things Get Done",
+        "sourceDetail":  "Bent Flyvbjerg and Dan Gardner, 2023, Currency",
+        "tags":  [
+                     "decision-making",
+                     "risk",
+                     "productivity",
+                     "cognitive-bias"
+                 ]
+    },
+    {
+        "id":  "sys-059",
+        "title":  "People Are Not Chess Pieces",
+        "body":  "Long before he wrote about markets, Adam Smith warned about the \u0027man of system\u0027. Such a person, wise in his own conceit and in love with his ideal plan, imagines he can arrange members of a society as easily as a hand arranges pieces on a chessboard. But on the great chessboard of human society, Smith wrote, every single piece has a principle of motion of its own, which may differ from what the legislator chooses to impress on it. When the plans align, society runs smoothly; when they clash, it falls into disorder. The lesson applies to reformers of every stripe, and to managers and parents. People have their own plans. Design with them, not over them.",
+        "thinker":  "Adam Smith",
+        "source":  "The Theory of Moral Sentiments",
+        "sourceDetail":  "Adam Smith, 1759; passage added in the 6th edition, 1790",
+        "tags":  [
+                     "politics",
+                     "systems-thinking",
+                     "humility",
+                     "leadership"
+                 ]
+    },
+    {
+        "id":  "sys-060",
+        "title":  "Fear of Flying Killed People on Roads",
+        "body":  "After the September 11 attacks, many Americans avoided flying and drove instead. Psychologist Gerd Gigerenzer analysed traffic data and estimated that the extra driving led to hundreds of additional road deaths in the following months, and he later estimated around 1,500 over the following year. He called it a \u0027dread risk\u0027 effect: we fear rare events that kill many people at once far more than ordinary risks that kill steadily, even when the ordinary risk is bigger. The terrorists caused a second wave of deaths through fear. When a scary event changes your behaviour, compare the actual risks of your alternatives. The option that feels safer is not always the one that is.",
+        "thinker":  "Gerd Gigerenzer",
+        "source":  "Dread Risk, September 11, and Fatal Traffic Accidents",
+        "sourceDetail":  "Gerd Gigerenzer, 2004, Psychological Science",
+        "tags":  [
+                     "risk",
+                     "cognitive-bias",
+                     "decision-making"
+                 ]
+    },
+    {
+        "id":  "sys-061",
+        "title":  "Doubled Risk, From One to Two",
+        "body":  "In 1995, British women were warned that certain contraceptive pills doubled the risk of dangerous blood clots. Many stopped taking them. Gerd Gigerenzer points out what the headline left out: the risk rose from about one in seven thousand women to about two in seven thousand. A 100 percent increase in relative risk was a tiny increase in absolute risk. The scare was followed by an estimated thirteen thousand additional abortions in England and Wales the next year, a far bigger health consequence than the clot risk itself. Whenever you hear that something \u0027doubles\u0027 or \u0027halves\u0027 a risk, ask the simple question: from what to what? Absolute numbers protect you from both scaremongering and overhyped cures.",
+        "thinker":  "Gerd Gigerenzer",
+        "source":  "Risk Savvy: How to Make Good Decisions",
+        "sourceDetail":  "Gerd Gigerenzer, 2014, Viking",
+        "tags":  [
+                     "risk",
+                     "health",
+                     "mathematics",
+                     "cognitive-bias"
+                 ]
+    },
+    {
+        "id":  "sys-062",
+        "title":  "Antlers, Arms Races and Bigger Houses",
+        "body":  "A bull elk with larger antlers wins more fights and mates, so antlers have grown huge over generations. But huge antlers make every elk slower and easier prey for wolves. Each elk benefits from bigger antlers; the herd as a whole would be better off if all were smaller. Economist Robert Frank argues much human spending works the same way. When the value of something depends on how it compares with others, such as a house in a \u0027good\u0027 school district or a more impressive suit for interviews, everyone spends more and nobody gets ahead. Frank suggests policies like a progressive consumption tax to dampen these races. In your own life, notice which spending only matters relative to others, and consider stepping off.",
+        "thinker":  "Robert H. Frank",
+        "source":  "The Darwin Economy: Liberty, Competition, and the Common Good",
+        "sourceDetail":  "Robert H. Frank, 2011, Princeton University Press",
+        "tags":  [
+                     "economics",
+                     "evolution",
+                     "money",
+                     "game-theory"
+                 ]
+    },
+    {
+        "id":  "sys-063",
+        "title":  "The ATM Didn\u0027t Kill the Bank Teller",
+        "body":  "When cash machines spread through the United States, many expected bank tellers to vanish. Economist David Autor, drawing on work by James Bessen, notes that the number of tellers actually grew for decades. ATMs reduced the tellers needed per branch, which made branches cheaper to run, so banks opened more of them, and tellers shifted toward sales and customer relationships. Autor\u0027s broader point is that automation replaces specific tasks, not whole jobs, and often complements the human tasks that remain. That does not mean no one loses: some workers and regions are hit hard. When you worry about technology taking your job, list your tasks, and ask which ones a machine would make more valuable.",
+        "thinker":  "David Autor",
+        "source":  "Why Are There Still So Many Jobs? The History and Future of Workplace Automation",
+        "sourceDetail":  "David H. Autor, 2015, Journal of Economic Perspectives",
+        "tags":  [
+                     "technology",
+                     "work",
+                     "economics"
+                 ]
+    },
+    {
+        "id":  "sys-064",
+        "title":  "Calm Markets Breed Their Own Storms",
+        "body":  "Economist Hyman Minsky argued that financial stability is itself destabilising. After a long calm, lenders and borrowers grow confident. They move from \u0027hedge\u0027 finance, where income covers both interest and repayment, to \u0027speculative\u0027 finance, where income covers only interest, to \u0027Ponzi\u0027 finance, where borrowers rely on rising asset prices just to pay interest. When prices stop rising, the structure collapses. Largely ignored during his life, Minsky was widely rediscovered after 2008, when commentators spoke of a \u0027Minsky moment\u0027. The pattern applies to personal finances too. A long stretch of good times is precisely when risk is quietly building. When everything has felt safe for years, that is the moment to check how much you depend on it continuing.",
+        "thinker":  "Hyman Minsky",
+        "source":  "Stabilizing an Unstable Economy",
+        "sourceDetail":  "Hyman P. Minsky, 1986, Yale University Press",
+        "tags":  [
+                     "economics",
+                     "money",
+                     "risk",
+                     "systems-thinking"
+                 ]
+    },
+    {
+        "id":  "sys-065",
+        "title":  "Beliefs That Change the Facts",
+        "body":  "Investor George Soros built a philosophy around \u0027reflexivity\u0027: in markets, what people believe can change the reality they are trying to predict. If investors believe a company is great, its share price rises. A high share price lets it raise money cheaply and buy other firms, which really does improve its results, seeming to confirm the original belief, until the loop reverses. Soros applied this to the 1960s conglomerate boom and to currency crises. Standard economics often treats prices as reflecting fundamentals; Soros argued prices also shape them. You can see reflexivity in reputations, startups and housing markets. When a belief is helping to create its own evidence, ask what happens when the belief stops.",
+        "thinker":  "George Soros",
+        "source":  "The Alchemy of Finance",
+        "sourceDetail":  "George Soros, 1987, Simon and Schuster",
+        "tags":  [
+                     "economics",
+                     "money",
+                     "systems-thinking"
+                 ]
+    },
+    {
+        "id":  "sys-066",
+        "title":  "One Person Can Change a Crowd\u0027s Fate",
+        "body":  "Mark Granovetter imagined a hundred people in a square, each with a \u0027threshold\u0027: the number of others who must riot before they join. Suppose one person will riot with nobody else, one needs one other, one needs two, and so on up to ninety-nine. The first acts, triggering the second, and a chain reaction draws in everyone. Now change just one person, so nobody has a threshold of one. Only one person riots, and the crowd goes home. The two crowds look almost identical in their attitudes, yet behave completely differently. This explains why fashions, protests and adoption of technologies are so hard to predict. Don\u0027t infer what people believe from what crowds do, and don\u0027t underestimate one early mover.",
+        "thinker":  "Mark Granovetter",
+        "source":  "Threshold Models of Collective Behavior",
+        "sourceDetail":  "Mark Granovetter, 1978, American Journal of Sociology",
+        "tags":  [
+                     "social-psychology",
+                     "systems-thinking",
+                     "society"
+                 ]
+    },
+    {
+        "id":  "sys-067",
+        "title":  "The Four Most Expensive Words",
+        "body":  "Carmen Reinhart and Kenneth Rogoff gathered data on financial crises across eight centuries and dozens of countries. They found striking regularities: debt booms, surging capital inflows and housing bubbles before banking crises; long, painful recoveries after them. They also found that before each crisis, people explained why the old rules no longer applied: better regulation, new technology, smarter policy. Their title names this: \u0027this time is different\u0027. (A separate 2010 paper of theirs on debt and growth was later found to contain a spreadsheet error, a reminder that even good economists need checking.) When you hear that a boom is justified because the world has fundamentally changed, look for the old warning signs, because they usually still apply.",
+        "thinker":  "Carmen Reinhart and Kenneth Rogoff",
+        "source":  "This Time Is Different: Eight Centuries of Financial Folly",
+        "sourceDetail":  "Carmen M. Reinhart and Kenneth S. Rogoff, 2009, Princeton University Press",
+        "tags":  [
+                     "economics",
+                     "history",
+                     "money",
+                     "risk"
+                 ]
+    },
+    {
+        "id":  "sys-068",
+        "title":  "Stories Spread Like Viruses Through Markets",
+        "body":  "Nobel economist Robert Shiller argues that economics ignores one of its biggest drivers: popular stories. Narratives like \u0027house prices always go up\u0027, \u0027robots will take all the jobs\u0027 or the tale of the Laffer curve sketched on a napkin spread from person to person like epidemics, rise, peak and fade. They change how people spend, save and invest, and so can move whole economies. Shiller suggests studying them with tools borrowed from epidemiology, tracking their contagion over time. The lesson for individuals is to notice when your financial decisions are being driven by a story everyone is telling. Ask where it came from, why it is spreading now, and whether the data supports it.",
+        "thinker":  "Robert J. Shiller",
+        "source":  "Narrative Economics: How Stories Go Viral and Drive Major Economic Events",
+        "sourceDetail":  "Robert J. Shiller, 2019, Princeton University Press",
+        "tags":  [
+                     "economics",
+                     "storytelling",
+                     "money",
+                     "social-psychology"
+                 ]
+    },
+    {
+        "id":  "sys-069",
+        "title":  "The Blindfolded Monkey and the Experts",
+        "body":  "Burton Malkiel famously suggested that a blindfolded monkey throwing darts at the stock pages could pick a portfolio about as well as professional experts. His underlying argument is that share prices quickly reflect available information, so beating the market consistently is very hard, and most actively managed funds underperform a simple index fund over long periods once fees are counted. Critics point to bubbles, anomalies and some investors with long records of success, and Malkiel himself acknowledges markets are not perfectly efficient. But the practical lesson has proved robust and has made low-cost index funds enormously popular. Before paying someone to beat the average, ask for evidence they can, after fees, over many years.",
+        "thinker":  "Burton Malkiel",
+        "source":  "A Random Walk Down Wall Street",
+        "sourceDetail":  "Burton G. Malkiel, 1973, W. W. Norton",
+        "tags":  [
+                     "money",
+                     "economics",
+                     "risk",
+                     "decision-making"
+                 ]
+    },
+    {
+        "id":  "sys-070",
+        "title":  "Perfect Markets Would Destroy Themselves",
+        "body":  "If market prices already contained all available information, nobody would bother paying to research companies, because they could never profit from it. But if nobody researched, prices would stop reflecting information. Economists Sanford Grossman and Joseph Stiglitz pointed out this paradox: a perfectly efficient market is impossible. Markets must be inefficient enough to reward the people who make them efficient. The insight reaches beyond finance. Reviews, journalism and scientific replication all involve someone paying a cost to find out what is true, while everyone else benefits for free. If everyone free rides, the information dries up. Notice which sources of knowledge you rely on, and consider whether you are helping to pay for them.",
+        "thinker":  "Sanford Grossman and Joseph Stiglitz",
+        "source":  "On the Impossibility of Informationally Efficient Markets",
+        "sourceDetail":  "Sanford J. Grossman and Joseph E. Stiglitz, 1980, American Economic Review",
+        "tags":  [
+                     "economics",
+                     "knowledge",
+                     "game-theory"
+                 ]
+    },
+    {
+        "id":  "sys-071",
+        "title":  "Who Won and Lost From Globalisation",
+        "body":  "Economist Branko Milanovic plotted how incomes grew between 1988 and 2008 for people at every level of the global income distribution. The resulting chart became known as the \u0027elephant curve\u0027. The middle classes of emerging economies, especially in China and other parts of Asia, saw big gains, forming the elephant\u0027s back. The global top 1 percent also gained a great deal, forming the raised trunk. But people around the 80th percentile, many of them working and lower-middle classes in rich countries, saw little growth. Economists still debate the details. But it helps explain both falling global poverty and political discontent in wealthy nations. When judging whether globalisation \u0027worked\u0027, always ask: for whom?",
+        "thinker":  "Branko Milanovic",
+        "source":  "Global Inequality: A New Approach for the Age of Globalization",
+        "sourceDetail":  "Branko Milanovic, 2016, Belknap Press of Harvard University Press",
+        "tags":  [
+                     "economics",
+                     "politics",
+                     "society"
+                 ]
+    },
+    {
+        "id":  "sys-072",
+        "title":  "Why Price Hikes After a Storm Feel Wrong",
+        "body":  "Daniel Kahneman, Jack Knetsch and Richard Thaler asked people about a hardware store that raised the price of snow shovels from 15 to 20 dollars the morning after a big snowstorm. Most said that was unfair. Economists often see it differently: higher prices ration scarce shovels to those who need them most and draw in extra supply from elsewhere. The researchers found people judge prices against a \u0027reference transaction\u0027. Raising prices to cover rising costs feels fair; raising them to exploit a sudden surge in need does not. Businesses that ignore this lose goodwill. Whichever side you take on price gouging laws, recognise that fairness is a real constraint on markets, and that both efficiency and trust have value.",
+        "thinker":  "Daniel Kahneman, Jack Knetsch and Richard Thaler",
+        "source":  "Fairness as a Constraint on Profit Seeking: Entitlements in the Market",
+        "sourceDetail":  "Daniel Kahneman, Jack L. Knetsch and Richard H. Thaler, 1986, American Economic Review",
+        "tags":  [
+                     "economics",
+                     "justice",
+                     "ethics"
+                 ]
+    },
+    {
+        "id":  "sys-073",
+        "title":  "Too Much Money, Too Few Goods",
+        "body":  "Milton Friedman summed up his view of inflation in one sentence: it is \u0027always and everywhere a monetary phenomenon\u0027. In his popular book Money Mischief, he walked through historical episodes to argue that sustained rises in prices happen when the quantity of money grows faster than the quantity of goods and services. Governments are tempted to print money because it is an invisible tax. Many economists now emphasise other factors too, such as supply shocks, expectations and energy prices, and the link between money measures and inflation has been looser in recent decades. Still, Friedman\u0027s warning remains useful. When you see money being created rapidly without more being produced, expect each unit of money to buy less.",
+        "thinker":  "Milton Friedman",
+        "source":  "Money Mischief: Episodes in Monetary History",
+        "sourceDetail":  "Milton Friedman, 1992, Harcourt Brace Jovanovich",
+        "tags":  [
+                     "economics",
+                     "money",
+                     "history"
+                 ]
+    },
+    {
+        "id":  "sys-074",
+        "title":  "The Real Limit Is Inflation, Not Money",
+        "body":  "Stephanie Kelton, a prominent voice of Modern Monetary Theory, argues that a government which issues its own currency cannot run out of money the way a household can. The real constraint on its spending, she says, is the economy\u0027s capacity to produce: spend beyond what workers and factories can supply, and you get inflation. On this view, deficits are not automatically bad, and the question is whether resources are sitting idle. Critics, including many mainstream economists, warn that this underestimates inflation risk and the difficulty of raising taxes in time, a debate sharpened by the inflation of the early 2020s. Whatever your view, the useful question is the same: what real resources does a plan use?",
+        "thinker":  "Stephanie Kelton",
+        "source":  "The Deficit Myth: Modern Monetary Theory and the Birth of the People\u0027s Economy",
+        "sourceDetail":  "Stephanie Kelton, 2020, PublicAffairs",
+        "tags":  [
+                     "economics",
+                     "money",
+                     "politics"
+                 ]
+    },
+    {
+        "id":  "sys-075",
+        "title":  "A Raise That Is Really a Pay Cut",
+        "body":  "Eldar Shafir, Peter Diamond and Amos Tversky asked people to compare two workers. One got a 2 percent raise during 4 percent inflation. The other took a 2 percent pay cut with no inflation. Economically, the first is worse off, yet most people judged the first as happier and less likely to quit. This is \u0027money illusion\u0027: we instinctively think in nominal amounts, the number on the paycheck, rather than real purchasing power. It helps explain why wage cuts cause anger while inflation quietly erodes pay, and why people feel richer when house prices rise in line with everything else. When you compare money across time, adjust for inflation before you feel good or bad about the number.",
+        "thinker":  "Eldar Shafir, Peter Diamond and Amos Tversky",
+        "source":  "Money Illusion",
+        "sourceDetail":  "Eldar Shafir, Peter Diamond and Amos Tversky, 1997, Quarterly Journal of Economics",
+        "tags":  [
+                     "economics",
+                     "money",
+                     "cognitive-bias"
+                 ]
+    },
+    {
+        "id":  "sys-076",
+        "title":  "When Money Dies, Trust Goes With It",
+        "body":  "In 1923, Germany\u0027s currency collapsed. By November, a single US dollar was worth over four trillion marks. Workers were paid twice a day and rushed to spend wages before prices rose again. Adam Fergusson\u0027s history, drawn heavily from diaries and diplomatic reports, shows the human cost: lifetime savings wiped out, pensioners destitute, a sense that hard work and thrift had been made fools of, while speculators and debtors prospered. Many historians argue the bitterness this left helped create conditions for later extremism. Fergusson\u0027s book reminds us that money is a social institution built on trust. Protecting the value of money is not just a technical matter; when it fails, the moral order of a society can fail with it.",
+        "thinker":  "Adam Fergusson",
+        "source":  "When Money Dies: The Nightmare of the Weimar Collapse",
+        "sourceDetail":  "Adam Fergusson, 1975, William Kimber",
+        "tags":  [
+                     "history",
+                     "economics",
+                     "money",
+                     "society"
+                 ]
+    },
+    {
+        "id":  "sys-077",
+        "title":  "The Stone Money at the Bottom of the Sea",
+        "body":  "On the Pacific island of Yap, people used huge carved limestone discs as money. They were often too heavy to move, so ownership simply changed hands by agreement while the stone stayed put. Felix Martin retells an account of one family whose stone sank to the seabed during transport. Everyone agreed it still existed, so it went on being counted as their wealth. Martin argues this reveals what money really is: not a physical thing, but a system of credit and record-keeping, a shared ledger of who owes what. Coins and notes are just tokens of that ledger. When you think about money, including digital and crypto money, ask what makes people trust the ledger behind it.",
+        "thinker":  "Felix Martin",
+        "source":  "Money: The Unauthorised Biography",
+        "sourceDetail":  "Felix Martin, 2013, Bodley Head",
+        "tags":  [
+                     "money",
+                     "anthropology",
+                     "economics"
+                 ]
+    },
+    {
+        "id":  "sys-078",
+        "title":  "The More They Paid, the More They Owed",
+        "body":  "Economist Irving Fisher, ruined personally by the 1929 crash, offered a grim explanation of the Great Depression. When heavily indebted people and firms all try to pay down debt at once, they sell assets and cut spending. That pushes prices down. But debts are fixed in money terms, so falling prices make each debt heavier in real terms. As Fisher put it, the more the debtors pay, the more they owe. This \u0027debt deflation\u0027 spiral helps explain why central banks fear falling prices and act aggressively in crises. It also applies to individuals: in a downturn, your debt does not shrink with your income. Keep borrowing at a level you could still carry if wages and prices fell.",
+        "thinker":  "Irving Fisher",
+        "source":  "The Debt-Deflation Theory of Great Depressions",
+        "sourceDetail":  "Irving Fisher, 1933, Econometrica",
+        "tags":  [
+                     "economics",
+                     "money",
+                     "risk",
+                     "history"
+                 ]
+    },
+    {
+        "id":  "sys-079",
+        "title":  "When Saving Becomes a Trap",
+        "body":  "For a single family, saving more in hard times is prudent. Keynes pointed out that if everyone does it at once in a slump, the result can be self-defeating. One person\u0027s spending is another\u0027s income. If all households cut back, businesses sell less, lay off workers, and incomes fall, so total saving may not even rise. This \u0027paradox of thrift\u0027 is why governments often try to boost spending during recessions. Critics argue that in the long run, saving funds the investment that builds prosperity, and that the paradox only holds in particular conditions. Both points can be true. It is a classic example of a fallacy of composition: what is wise for one person may not be wise for everyone together.",
+        "thinker":  "John Maynard Keynes",
+        "source":  "The General Theory of Employment, Interest and Money",
+        "sourceDetail":  "John Maynard Keynes, 1936, Macmillan",
+        "tags":  [
+                     "economics",
+                     "money",
+                     "systems-thinking"
+                 ]
+    },
+    {
+        "id":  "sys-080",
+        "title":  "Who Holds the Debt Shapes the Crash",
+        "body":  "Atif Mian and Amir Sufi studied US neighbourhoods during the 2008 crisis and argue the Great Recession was driven largely by household debt. When house prices fell, homeowners with big mortgages lost much of their wealth, while lenders\u0027 claims stayed intact. Those indebted households tended to be the ones who spend most of each extra dollar, so their cutbacks hit demand hard, especially in their own neighbourhoods. Mian and Sufi propose mortgages that share losses between borrower and lender when prices fall. Others emphasise the banking panic more. Either way, the insight is useful: debt shifts risk onto the borrower. Before borrowing heavily, imagine the price of the asset falling, and ask who absorbs the loss.",
+        "thinker":  "Atif Mian and Amir Sufi",
+        "source":  "House of Debt: How They (and You) Caused the Great Recession, and How We Can Prevent It from Happening Again",
+        "sourceDetail":  "Atif Mian and Amir Sufi, 2014, University of Chicago Press",
+        "tags":  [
+                     "economics",
+                     "money",
+                     "risk"
+                 ]
+    },
+    {
+        "id":  "sys-081",
+        "title":  "Ideas Don\u0027t Get Used Up",
+        "body":  "If I eat an apple, you cannot eat it too. But if I use a recipe, an equation or a software design, you can use it at the same time without diminishing it. Economist Paul Romer built a theory of growth around this property, which economists call non-rivalry. Physical resources are limited, but ideas can be reused endlessly and combined into new ones, so growth driven by ideas need not run out. Romer also stressed that incentives, like patents, and institutions, like universities, shape how many ideas get produced. The insight helps explain why wealth has exploded in the last two centuries. In your own life, the most valuable things you can build are often ideas and skills, because they can be shared without loss.",
+        "thinker":  "Paul Romer",
+        "source":  "Endogenous Technological Change",
+        "sourceDetail":  "Paul M. Romer, 1990, Journal of Political Economy",
+        "tags":  [
+                     "economics",
+                     "knowledge",
+                     "technology",
+                     "creativity"
+                 ]
+    },
+    {
+        "id":  "sys-082",
+        "title":  "Wealth Is Order That Solves Problems",
+        "body":  "Eric Beinhocker compared the Yanomamö people of the Amazon, whose economy might contain a few hundred different kinds of goods, with New York City, where the number of distinct products and services runs into the billions. What happened in between? Beinhocker argues that wealth is not just stuff. It is \u0027fit order\u0027: arrangements of matter, energy and information that are useful to people, created by an evolutionary process in which businesses and technologies experiment, get selected and get copied. On this view an economy is a giant learning system. To create value, in a job or a business, look for ways to arrange things that solve someone\u0027s problem better than before.",
+        "thinker":  "Eric Beinhocker",
+        "source":  "The Origin of Wealth: Evolution, Complexity, and the Radical Remaking of Economics",
+        "sourceDetail":  "Eric D. Beinhocker, 2006, Harvard Business School Press",
+        "tags":  [
+                     "economics",
+                     "evolution",
+                     "systems-thinking"
+                 ]
+    },
+    {
+        "id":  "sys-083",
+        "title":  "Some Products Need a Whole Society",
+        "body":  "Physicist César Hidalgo proposes a unit he calls the \u0027personbyte\u0027: the maximum amount of know-how a single person can hold. A loaf of bread can be made by one skilled baker. A jet engine or a smartphone requires far more knowledge than any one person has, so it can only be made by large networks of people, firms and institutions working together. This, Hidalgo argues, is why complex products are made in a few places, and why rich and poor countries differ so much: it is hard to grow the networks that hold the knowledge. It also means your value often depends on the team around you. Build skills that combine well with others, not just ones you can use alone.",
+        "thinker":  "César Hidalgo",
+        "source":  "Why Information Grows: The Evolution of Order, from Atoms to Economies",
+        "sourceDetail":  "César Hidalgo, 2015, Basic Books",
+        "tags":  [
+                     "economics",
+                     "knowledge",
+                     "technology",
+                     "society"
+                 ]
+    },
+    {
+        "id":  "sys-084",
+        "title":  "Too Many Owners Leave Things Empty",
+        "body":  "In early post-Soviet Moscow, law professor Michael Heller noticed that shop buildings on main streets stood empty while flimsy metal kiosks in front of them sold goods. The reason: rights to each storefront were split among many parties, any of whom could block its use. He called this the tragedy of the anticommons, the mirror image of the tragedy of the commons. Where too many people can use a resource, it gets overused; where too many can veto its use, it gets wasted. Heller sees it in patent thickets that block drug research, and in land assembly for housing. When a project is stalled, count how many separate parties can say no, and look for ways to bundle their rights.",
+        "thinker":  "Michael Heller",
+        "source":  "The Tragedy of the Anticommons: Property in the Transition from Marx to Markets",
+        "sourceDetail":  "Michael A. Heller, 1998, Harvard Law Review",
+        "tags":  [
+                     "economics",
+                     "systems-thinking",
+                     "cities"
+                 ]
+    },
+    {
+        "id":  "sys-085",
+        "title":  "One Town, Two Countries, Two Fates",
+        "body":  "The city of Nogales is split by the US-Mexico border. Daron Acemoglu and James Robinson open their book by comparing the two halves. Same geography, same climate, many shared ancestors and culture. Yet on the Arizona side, incomes, health and public services were far better. Their explanation: institutions. One side had more secure property rights, more accountable government and broader access to opportunity. They argue nations prosper when institutions are \u0027inclusive\u0027 and fail when elites extract wealth for themselves. Critics say the story is too tidy and underplays geography, culture and history. Still, the comparison invites a useful habit. When two similar places differ sharply, look at the rules each lives under.",
+        "thinker":  "Daron Acemoglu and James A. Robinson",
+        "source":  "Why Nations Fail: The Origins of Power, Prosperity, and Poverty",
+        "sourceDetail":  "Daron Acemoglu and James A. Robinson, 2012, Crown",
+        "tags":  [
+                     "economics",
+                     "politics",
+                     "power",
+                     "history"
+                 ]
+    },
+    {
+        "id":  "sys-086",
+        "title":  "Institutions Are the Rules of the Game",
+        "body":  "Economic historian Douglass North described institutions as \u0027the rules of the game in a society\u0027. They include formal rules like laws and contracts, informal ones like customs and codes of conduct, and the ways they are enforced. Organisations, such as firms, parties and clubs, are the players. North argued that rules shape what players find worth doing: where rules reward piracy, people invest in becoming better pirates; where they reward production, they invest in producing. Informal norms change slowly, which is why copying another country\u0027s laws often fails. In your workplace or family, look past the formal policies to the unwritten rules everyone actually follows. Those determine behaviour far more than the official version.",
+        "thinker":  "Douglass C. North",
+        "source":  "Institutions, Institutional Change and Economic Performance",
+        "sourceDetail":  "Douglass C. North, 1990, Cambridge University Press",
+        "tags":  [
+                     "economics",
+                     "society",
+                     "history"
+                 ]
+    },
+    {
+        "id":  "sys-087",
+        "title":  "The Capital That Can\u0027t Be Used",
+        "body":  "Peruvian economist Hernando de Soto noticed that many poor people in developing countries own houses, land and businesses, but often without legal title. Without recorded, enforceable ownership, a home cannot be used as collateral for a loan, easily sold, or protected in court. He called this \u0027dead capital\u0027 and estimated its total value in the trillions of dollars. His argument inspired large land-titling programmes. Results have been mixed: titles sometimes raised investment and security, but did not always unlock credit as hoped. The idea still offers a lens. Assets are only as useful as the systems that recognise them. Make sure what you own, including contracts and records, is documented in a way others can trust.",
+        "thinker":  "Hernando de Soto",
+        "source":  "The Mystery of Capital: Why Capitalism Triumphs in the West and Fails Everywhere Else",
+        "sourceDetail":  "Hernando de Soto, 2000, Basic Books",
+        "tags":  [
+                     "economics",
+                     "society",
+                     "money"
+                 ]
+    },
+    {
+        "id":  "sys-088",
+        "title":  "Why Haircuts and Healthcare Get Pricier",
+        "body":  "A string quartet playing Beethoven needs four players and about the same time it did in 1800. Its productivity has barely changed. Yet musicians\u0027 wages have risen, because they could earn more in other jobs whose productivity has soared. William Baumol called this the \u0027cost disease\u0027. Services where human time is the product, such as teaching, nursing, live performance and haircuts, tend to get relatively more expensive, while manufactured goods get cheaper. This is not necessarily waste; it is a side effect of progress elsewhere. Baumol argued that because the economy as a whole grows richer, we can still afford them. When you see education or healthcare costs rising, separate inefficiency from this deeper structural cause.",
+        "thinker":  "William J. Baumol",
+        "source":  "The Cost Disease: Why Computers Get Cheaper and Health Care Doesn\u0027t",
+        "sourceDetail":  "William J. Baumol, 2012, Yale University Press",
+        "tags":  [
+                     "economics",
+                     "health",
+                     "education",
+                     "work"
+                 ]
+    },
+    {
+        "id":  "sys-089",
+        "title":  "One Weak Link Ruins the Whole Chain",
+        "body":  "Economist Michael Kremer named a theory after the O-ring seal whose failure destroyed the Challenger space shuttle. In many kinds of production, one mistake ruins the entire product, no matter how good everything else is. In such work, skills multiply rather than add, so a team of excellent people is worth far more than a mix of excellent and mediocre. This explains why highly skilled workers cluster in the same firms and countries, and why small differences in skill can produce huge differences in income. If your project is O-ring shaped, such as surgery, a wedding or a product launch, put your effort into making sure no single part fails, rather than polishing the parts already strong.",
+        "thinker":  "Michael Kremer",
+        "source":  "The O-Ring Theory of Economic Development",
+        "sourceDetail":  "Michael Kremer, 1993, Quarterly Journal of Economics",
+        "tags":  [
+                     "economics",
+                     "work",
+                     "risk",
+                     "systems-thinking"
+                 ]
+    },
+    {
+        "id":  "sys-090",
+        "title":  "Progress Means Something Gets Destroyed",
+        "body":  "Joseph Schumpeter described capitalism as a process of \u0027creative destruction\u0027. New products, methods and organisations constantly replace old ones: cars replaced horse-drawn carriages, streaming replaced video rental shops. This churn, he argued, is not a flaw but the essential engine of growth, and it brings real pain to the people and places on the losing side. Schumpeter also made a provocative prediction: capitalism might eventually undermine itself, not through failure but through success, as bureaucracy and hostile intellectuals eroded the entrepreneurial spirit. Whether you cheer or fear disruption, the lesson is to expect it. Ask which parts of your own skills and industry could be replaced, and start building what comes next.",
+        "thinker":  "Joseph Schumpeter",
+        "source":  "Capitalism, Socialism and Democracy",
+        "sourceDetail":  "Joseph A. Schumpeter, 1942, Harper and Brothers",
+        "tags":  [
+                     "economics",
+                     "technology",
+                     "work",
+                     "history"
+                 ]
+    },
+    {
+        "id":  "sys-091",
+        "title":  "Europe\u0027s Fragmentation Fed Its Ideas",
+        "body":  "Why did sustained technological growth begin in Europe rather than in larger, sophisticated empires like China? Economic historian Joel Mokyr points to a \u0027market for ideas\u0027. Europe was split into many competing states, so a thinker persecuted in one could move to another, and rulers competed to attract talent. Meanwhile scholars across borders formed a \u0027Republic of Letters\u0027, sharing findings by letter and print, building reputations by publishing. Thinkers like Francis Bacon promoted the idea that useful knowledge could improve life. Mokyr argues this culture, as much as coal or colonies, set the stage for the Industrial Revolution. The lesson: ideas thrive where people can exit, compete and share. Seek out communities where that is true.",
+        "thinker":  "Joel Mokyr",
+        "source":  "A Culture of Growth: The Origins of the Modern Economy",
+        "sourceDetail":  "Joel Mokyr, 2016, Princeton University Press",
+        "tags":  [
+                     "history",
+                     "economics",
+                     "knowledge",
+                     "civilization"
+                 ]
+    },
+    {
+        "id":  "sys-092",
+        "title":  "The Special Century May Not Repeat",
+        "body":  "Robert Gordon argues that the century from 1870 to 1970 was unique. In those decades, ordinary American homes gained electricity, running water, indoor toilets, central heating, cars, telephones and antibiotics. Life was transformed in nearly every dimension. Since 1970, he contends, innovation has been dazzling but narrower, concentrated in entertainment, communication and information, and productivity growth has been slower. Techno-optimists strongly disagree, pointing to computing and AI. The debate is unresolved, but Gordon offers a valuable exercise. Compare your life with your grandparents\u0027 and their grandparents\u0027. Which changes made the biggest difference? It is often the unglamorous ones, like clean water, that matter most.",
+        "thinker":  "Robert J. Gordon",
+        "source":  "The Rise and Fall of American Growth: The U.S. Standard of Living since the Civil War",
+        "sourceDetail":  "Robert J. Gordon, 2016, Princeton University Press",
+        "tags":  [
+                     "economics",
+                     "technology",
+                     "history"
+                 ]
+    },
+    {
+        "id":  "sys-093",
+        "title":  "Why Electricity Took Decades to Pay Off",
+        "body":  "In 1987, Robert Solow quipped that you could see the computer age everywhere but in the productivity statistics. Economic historian Paul David found a precedent. When electric motors arrived, factories first just swapped them for the steam engine driving a central shaft. Productivity barely moved. The real gains came decades later, when a new generation of factories was redesigned around small motors on each machine, with single-storey layouts and new workflows. The technology was not enough; the organisation had to change. This \u0027productivity paradox\u0027 recurs with each big technology. If a new tool isn\u0027t helping you or your workplace much, the problem may be that you are using it to do the old job, rather than redesigning the job.",
+        "thinker":  "Paul A. David",
+        "source":  "The Dynamo and the Computer: An Historical Perspective on the Modern Productivity Paradox",
+        "sourceDetail":  "Paul A. David, 1990, American Economic Review",
+        "tags":  [
+                     "technology",
+                     "economics",
+                     "history",
+                     "productivity"
+                 ]
+    },
+    {
+        "id":  "sys-094",
+        "title":  "Overhyped Now, Underrated Later",
+        "body":  "Futurist Roy Amara is credited with the saying that we tend to overestimate the effect of a technology in the short run and underestimate it in the long run. Economists Erik Brynjolfsson, Daniel Rock and Chad Syverson offer a mechanism. When a powerful general-purpose technology arrives, firms must invest heavily in intangible things: training, new processes, reorganisation. Those investments are mostly not counted as output, so measured productivity can dip before it rises, tracing a \u0027J-curve\u0027. Early disappointment then gives way to large gains. The pattern may apply to AI today. When a new technology seems to underdeliver, ask whether the complementary changes have happened yet, and be patient with the long tail of its effects.",
+        "thinker":  "Erik Brynjolfsson, Daniel Rock and Chad Syverson",
+        "source":  "The Productivity J-Curve: How Intangibles Complement General Purpose Technologies",
+        "sourceDetail":  "Erik Brynjolfsson, Daniel Rock and Chad Syverson, 2021, American Economic Journal: Macroeconomics",
+        "tags":  [
+                     "technology",
+                     "economics",
+                     "productivity"
+                 ]
+    },
+    {
+        "id":  "sys-095",
+        "title":  "Bubbles Can Build the Future",
+        "body":  "Carlota Perez studied five technological revolutions, from the first factories to railways, electricity, cars and computing. She found a recurring rhythm. First comes an \u0027installation\u0027 period: excited investors pour money into the new technology, building infrastructure far ahead of demand, often in a speculative frenzy. Then comes a crash, as with Britain\u0027s railway mania or the dot-com bust. Finally, a \u0027deployment\u0027 period follows, in which the technology spreads through the whole economy, often called a golden age, built on infrastructure the bubble paid for. The fibre-optic cables laid in the 1990s later carried the streaming age. When a technology bubble bursts, don\u0027t assume the technology was fake. The real payoff may just be beginning.",
+        "thinker":  "Carlota Perez",
+        "source":  "Technological Revolutions and Financial Capital: The Dynamics of Bubbles and Golden Ages",
+        "sourceDetail":  "Carlota Perez, 2002, Edward Elgar",
+        "tags":  [
+                     "technology",
+                     "economics",
+                     "history",
+                     "money"
+                 ]
+    },
+    {
+        "id":  "sys-096",
+        "title":  "Small Accidents Can Lock In Big Choices",
+        "body":  "Economist W. Brian Arthur studied technologies that get better or more valuable the more people adopt them. In such markets, he showed, small chance events early on, such as a lucky contract or an early adopter, can tip the balance, and the leader then pulls further ahead until it is locked in. The winner need not be the best option. Arthur\u0027s examples included video recording formats and nuclear reactor designs. This \u0027path dependence\u0027 challenges the comfortable idea that markets always select the best. It also applies to careers, cities and habits, where early choices compound. Pay extra attention to choices made early, when things are still fluid, because later they may be very hard to reverse.",
+        "thinker":  "W. Brian Arthur",
+        "source":  "Competing Technologies, Increasing Returns, and Lock-In by Historical Events",
+        "sourceDetail":  "W. Brian Arthur, 1989, The Economic Journal",
+        "tags":  [
+                     "technology",
+                     "economics",
+                     "systems-thinking"
+                 ]
+    },
+    {
+        "id":  "sys-097",
+        "title":  "Was QWERTY Really a Trap?",
+        "body":  "Economist Paul David popularised the story of the QWERTY keyboard as a classic case of lock-in: a layout designed for clunky early typewriters, preserved because everyone learned it, even though the Dvorak layout was supposedly much faster. Stan Liebowitz and Stephen Margolis went back to the evidence and argued the story was a fable. Key studies favouring Dvorak were weak, some conducted by Dvorak himself, and later tests showed little advantage. Markets, they argued, are better at escaping inferior standards than the story suggests. Both sides agree lock-in can happen; they disagree about how often it matters. The lesson is double: be wary of being stuck with a bad standard, and of tidy stories that \u0027prove\u0027 it.",
+        "thinker":  "Stan Liebowitz and Stephen Margolis",
+        "source":  "The Fable of the Keys",
+        "sourceDetail":  "S. J. Liebowitz and Stephen E. Margolis, 1990, Journal of Law and Economics",
+        "tags":  [
+                     "technology",
+                     "economics",
+                     "truth",
+                     "history"
+                 ]
+    },
+    {
+        "id":  "sys-098",
+        "title":  "The Bar Too Crowded to Predict",
+        "body":  "W. Brian Arthur posed a puzzle based on El Farol, a bar in Santa Fe. A hundred people want to go on Thursday night, but it is only fun if fewer than sixty show up. Each decides independently, based on past attendance. If everyone uses the same forecast, it defeats itself: if all predict a quiet night, all go and it is packed. So no single prediction method can work for everyone, and people must keep adapting different rules of thumb. Arthur used this to argue that economies are complex systems of agents constantly learning, not static equilibria. It explains traffic, holiday bookings and stock markets. When everyone uses the same clever strategy, it usually stops working.",
+        "thinker":  "W. Brian Arthur",
+        "source":  "Inductive Reasoning and Bounded Rationality",
+        "sourceDetail":  "W. Brian Arthur, 1994, American Economic Review",
+        "tags":  [
+                     "game-theory",
+                     "systems-thinking",
+                     "economics"
+                 ]
+    },
+    {
+        "id":  "sys-099",
+        "title":  "Count the Cost of Leaving Before You Join",
+        "body":  "Economists Carl Shapiro and Hal Varian wrote a guide to the economics of the information age. Among its central ideas is lock-in through switching costs. Once you have built your photo library in one ecosystem, trained staff on one software system, or accumulated reviews on one platform, leaving gets expensive. Firms know this, so they may offer generous terms to attract you, and recover the money later when you are less likely to leave. Network effects make this stronger: the more people on a platform, the costlier it is to be elsewhere. Before committing to any system, from a phone to a business tool, estimate what it would cost to leave in five years, and favour options you can export from.",
+        "thinker":  "Carl Shapiro and Hal R. Varian",
+        "source":  "Information Rules: A Strategic Guide to the Network Economy",
+        "sourceDetail":  "Carl Shapiro and Hal R. Varian, 1998, Harvard Business School Press",
+        "tags":  [
+                     "technology",
+                     "economics",
+                     "decision-making"
+                 ]
+    },
+    {
+        "id":  "sys-100",
+        "title":  "Win a Small Network First",
+        "body":  "Network products, like messaging apps or marketplaces, face a chicken-and-egg problem: they are useless until enough people use them. Andrew Chen calls it the cold start problem. His advice is to aim for an \u0027atomic network\u0027, the smallest group that can sustain itself, rather than trying to reach everyone at once. Facebook began at a single university before spreading campus by campus; many marketplaces start in one city. A dense small network delivers real value, which then helps it spread to the next. The same logic applies to building a community, a club or a new habit with friends. Don\u0027t try to attract everyone. Find the smallest group for whom it works brilliantly, then expand.",
+        "thinker":  "Andrew Chen",
+        "source":  "The Cold Start Problem: How to Start and Scale Network Effects",
+        "sourceDetail":  "Andrew Chen, 2021, Harper Business",
+        "tags":  [
+                     "technology",
+                     "economics",
+                     "relationships"
+                 ]
+    },
+    {
+        "id":  "sys-101",
+        "title":  "Costs Fall Each Time Output Doubles",
+        "body":  "In 1936, aeronautical engineer Theodore Wright noticed a pattern in aircraft production: each time the cumulative number of planes built doubled, the labour needed per plane fell by a roughly constant percentage, about 20 percent in his data. Workers learned, processes improved, suppliers adapted. \u0027Wright\u0027s law\u0027 has since been found in many technologies. Solar panels and lithium-ion batteries have become dramatically cheaper as production has scaled up, in a way that many forecasters badly underestimated. The insight is that cost often depends on how much has been made, not just on time passing. It suggests that early support for promising technologies can pay off. In your own skills, too, volume of practice drives improvement.",
+        "thinker":  "Theodore P. Wright",
+        "source":  "Factors Affecting the Cost of Airplanes",
+        "sourceDetail":  "T. P. Wright, 1936, Journal of the Aeronautical Sciences",
+        "tags":  [
+                     "technology",
+                     "economics",
+                     "productivity"
+                 ]
+    },
+    {
+        "id":  "sys-102",
+        "title":  "Run History Again, Get Different Hits",
+        "body":  "Matthew Salganik, Peter Dodds and Duncan Watts built an online music site where about 14,000 people listened to and downloaded songs by unknown bands. Some participants saw no information about others\u0027 choices. Others were split into separate \u0027worlds\u0027 where they could see download counts. In the social worlds, popularity snowballed, and different songs became hits in different worlds. The best songs rarely did terribly and the worst rarely did brilliantly, but in between, success was strongly shaped by early luck. It is like replaying history and getting different bestsellers. When you see a runaway success, in art, business or careers, remember that quality matters, but that cumulative advantage turns small early breaks into huge differences.",
+        "thinker":  "Matthew Salganik, Peter Dodds and Duncan Watts",
+        "source":  "Experimental Study of Inequality and Unpredictability in an Artificial Cultural Market",
+        "sourceDetail":  "Matthew J. Salganik, Peter Sheridan Dodds and Duncan J. Watts, 2006, Science",
+        "tags":  [
+                     "social-psychology",
+                     "systems-thinking",
+                     "music",
+                     "risk"
+                 ]
+    },
+    {
+        "id":  "sys-103",
+        "title":  "Listening to Customers Can Sink You",
+        "body":  "Clayton Christensen studied why excellent, well-managed companies fail. In the disk drive industry, leaders listened to their best customers and kept improving products for them. Meanwhile, newcomers introduced smaller, worse drives that big customers didn\u0027t want but new markets did. Those products improved until they overtook the incumbents, who had rationally ignored them. This is the \u0027innovator\u0027s dilemma\u0027: doing the right things for your current customers can blind you to disruption. Critics, including historian Jill Lepore, have questioned how well the theory predicts real outcomes. Even so, it gives a useful question for organisations and careers alike. What cheap, \u0027not good enough\u0027 alternative is improving fast below you?",
+        "thinker":  "Clayton M. Christensen",
+        "source":  "The Innovator\u0027s Dilemma: When New Technologies Cause Great Firms to Fail",
+        "sourceDetail":  "Clayton M. Christensen, 1997, Harvard Business School Press",
+        "tags":  [
+                     "technology",
+                     "work",
+                     "leadership"
+                 ]
+    },
+    {
+        "id":  "sys-104",
+        "title":  "Easy to Change, Hard to Know",
+        "body":  "David Collingridge described a trap at the heart of governing technology. When a technology is new, it is easy to shape or restrict, but nobody yet knows what its effects will be. By the time its effects are clear, it is woven into the economy and daily life, so changing it is expensive and slow. Social media, cars and plastics all fit the pattern. This \u0027Collingridge dilemma\u0027 has no perfect solution, but he argued for keeping technologies flexible and reversible while they are young, and for monitoring them closely. You can apply this personally. When adopting a new tool or habit, keep it easy to undo for a while, and check its effects before it becomes part of your life.",
+        "thinker":  "David Collingridge",
+        "source":  "The Social Control of Technology",
+        "sourceDetail":  "David Collingridge, 1980, Frances Pinter",
+        "tags":  [
+                     "technology",
+                     "decision-making",
+                     "risk",
+                     "politics"
+                 ]
+    },
+    {
+        "id":  "sys-105",
+        "title":  "Labour-Saving Devices That Saved No Labour",
+        "body":  "Washing machines, vacuum cleaners and electric stoves were sold as liberators of housewives. Historian Ruth Schwartz Cowan found that in the United States, time spent on housework by full-time homemakers did not fall nearly as much as expected. Standards rose: clothes were washed more often, homes kept cleaner, meals more varied. Tasks once shared with servants, husbands or commercial laundries shifted onto one person. Technology changed the work rather than removing it. The same happens with email and messaging, which make communication easier but expand how much of it we do. When a new tool promises to save you time, watch whether your standards and expectations quietly rise to fill the gap.",
+        "thinker":  "Ruth Schwartz Cowan",
+        "source":  "More Work for Mother: The Ironies of Household Technology from the Open Hearth to the Microwave",
+        "sourceDetail":  "Ruth Schwartz Cowan, 1983, Basic Books",
+        "tags":  [
+                     "technology",
+                     "history",
+                     "family",
+                     "work"
+                 ]
+    },
+    {
+        "id":  "sys-106",
+        "title":  "The Boring Inventions That Doubled Lifespans",
+        "body":  "Average human life expectancy roughly doubled in about a century. Steven Johnson traces how. The heroes are mostly not famous inventors but unglamorous innovations and the people who spread them: vaccination campaigns, chlorinated water, pasteurised milk, statistics that revealed where people were dying, and regulations that made drugs and food safer. Many faced resistance at the time. Johnson argues these achievements are underrated because they are invisible: we do not notice the illnesses we never get. It is a useful corrective to thinking progress means shiny gadgets. Look around for the dull systems that protect you every day, and remember that maintaining them is as important as inventing new things.",
+        "thinker":  "Steven Johnson",
+        "source":  "Extra Life: A Short History of Living Longer",
+        "sourceDetail":  "Steven Johnson, 2021, Riverhead Books",
+        "tags":  [
+                     "health",
+                     "history",
+                     "technology",
+                     "medicine"
+                 ]
+    },
+    {
+        "id":  "sys-107",
+        "title":  "Small Groups Can Forget Their Skills",
+        "body":  "When rising seas cut Tasmania off from mainland Australia around ten thousand years ago, its population was left isolated. Joseph Henrich argued that over the following millennia, Tasmanians appear to have lost some technologies, such as bone tools and certain fishing methods, that their mainland relatives kept. His model suggests that complex skills need a large, connected population to be reliably passed on, because each generation learns imperfectly, and only a big pool of teachers lets the best versions survive. The archaeological interpretation is debated. But the idea of a \u0027collective brain\u0027 is powerful. Knowledge lives in networks of people. Stay connected to many good teachers, or your own skills may quietly degrade.",
+        "thinker":  "Joseph Henrich",
+        "source":  "Demography and Cultural Evolution: How Adaptive Cultural Processes Can Produce Maladaptive Losses: The Tasmanian Case",
+        "sourceDetail":  "Joseph Henrich, 2004, American Antiquity",
+        "tags":  [
+                     "anthropology",
+                     "culture",
+                     "evolution",
+                     "knowledge"
+                 ]
+    },
+    {
+        "id":  "sys-108",
+        "title":  "We Trust Strangers Every Day Without Noticing",
+        "body":  "Paul Seabright begins with a shirt. Producing it involved cotton farmers, spinners, dye makers, shippers and retailers across several countries, none of whom knew you or each other. For most of human history, cooperating with unrelated strangers on this scale would have been unthinkable; our ancestors lived among kin and close allies, and strangers were potential threats. Seabright argues that modern economic life rests on institutions, like money, contracts, reputations and law, that let a species evolved for small groups trust strangers. He calls our condition \u0027tunnel vision\u0027: each of us sees only our small part. Next time you buy something mundane, appreciate the vast web of trust it required.",
+        "thinker":  "Paul Seabright",
+        "source":  "The Company of Strangers: A Natural History of Economic Life",
+        "sourceDetail":  "Paul Seabright, 2004, Princeton University Press",
+        "tags":  [
+                     "economics",
+                     "evolution",
+                     "society"
+                 ]
+    },
+    {
+        "id":  "sys-109",
+        "title":  "Many Centres of Power Can Work Better",
+        "body":  "In her Nobel lecture, Elinor Ostrom described studies she and colleagues had done of police services in American metropolitan areas. Reformers assumed that consolidating many small police departments into one large one would be more efficient. The research found that small and medium departments often performed as well or better, and citizens were more satisfied. From this and her work on shared resources, Ostrom argued for \u0027polycentric\u0027 governance: multiple overlapping centres of decision-making, at different scales, rather than a single top-down authority or a pure market. Problems differ in size, so solutions should too. When an organisation is struggling, ask whether some decisions would be better made locally, close to the people affected.",
+        "thinker":  "Elinor Ostrom",
+        "source":  "Beyond Markets and States: Polycentric Governance of Complex Economic Systems",
+        "sourceDetail":  "Elinor Ostrom, 2010, American Economic Review",
+        "tags":  [
+                     "politics",
+                     "systems-thinking",
+                     "cities",
+                     "economics"
+                 ]
+    },
+    {
+        "id":  "sys-110",
+        "title":  "Choirs and Football Clubs Predict Good Government",
+        "body":  "In 1970, Italy created new regional governments with identical structures across the country. Robert Putnam and colleagues spent two decades tracking how they performed. Some were efficient and responsive; others were stagnant and corrupt. The best predictor was not wealth but \u0027civic community\u0027: how many people joined choral societies, football clubs and associations, read newspapers and voted on issues rather than for patronage. Northern regions with long traditions of civic life tended to do best. Critics question how far back such traditions really explain things. But Putnam\u0027s lesson has endured: trust and cooperation grow from everyday association. Joining something local is not just a hobby. It helps build the social fabric good government needs.",
+        "thinker":  "Robert D. Putnam",
+        "source":  "Making Democracy Work: Civic Traditions in Modern Italy",
+        "sourceDetail":  "Robert D. Putnam, with Robert Leonardi and Raffaella Y. Nanetti, 1993, Princeton University Press",
+        "tags":  [
+                     "politics",
+                     "society",
+                     "history"
+                 ]
+    },
+    {
+        "id":  "sys-111",
+        "title":  "Why Smart People Follow the Queue",
+        "body":  "Suppose you arrive in a town and see two restaurants: one empty, one with a queue. Even if your guidebook favours the empty one, joining the queue can be rational, since all those people may know something. Economists Sushil Bikhchandani, David Hirshleifer and Ivo Welch showed how this creates \u0027information cascades\u0027. Once a few early people choose one way, later people rationally ignore their own information and follow, so the crowd\u0027s behaviour reveals almost nothing new. Cascades can lock in on the wrong answer, and they are fragile: a small piece of public information can reverse them suddenly. Fads, bank runs and online ratings work like this. Before following a crowd, ask whether they actually knew anything.",
+        "thinker":  "Sushil Bikhchandani, David Hirshleifer and Ivo Welch",
+        "source":  "A Theory of Fads, Fashion, Custom, and Cultural Change as Informational Cascades",
+        "sourceDetail":  "Sushil Bikhchandani, David Hirshleifer and Ivo Welch, 1992, Journal of Political Economy",
+        "tags":  [
+                     "social-psychology",
+                     "economics",
+                     "decision-making"
+                 ]
+    },
+    {
+        "id":  "sys-112",
+        "title":  "History\u0027s Wounds Live On in Trust",
+        "body":  "Economists Nathan Nunn and Leonard Wantchekon combined historical shipping records of the transatlantic and Indian Ocean slave trades with modern survey data from across Africa. They found that people whose ethnic groups were most heavily raided show lower levels of trust today, in relatives, neighbours and local government. The slave trade often turned communities against one another, as people were kidnapped and sold by neighbours or even kin, and the researchers argue that norms of mistrust were passed down through generations. The finding shows how deeply history can shape economic life, because trust underpins trade and cooperation. When you encounter low trust in a community, consider what experiences taught people that caution was wise.",
+        "thinker":  "Nathan Nunn and Leonard Wantchekon",
+        "source":  "The Slave Trade and the Origins of Mistrust in Africa",
+        "sourceDetail":  "Nathan Nunn and Leonard Wantchekon, 2011, American Economic Review",
+        "tags":  [
+                     "history",
+                     "economics",
+                     "culture",
+                     "society"
+                 ]
+    },
+    {
+        "id":  "sys-113",
+        "title":  "New Work Grows Out of Old Work",
+        "body":  "Jane Jacobs argued that economic development happens when people add new kinds of work to old work. One of her examples was a dressmaker, Ida Rosenthal, who noticed her dresses fitted better with a supportive undergarment, began giving one away with each dress, and then built a large brassiere business. New products come from people who already know a craft and see something adjacent. That is why cities with many small, diverse businesses innovate more than places dominated by one big industry. Jacobs saw a city\u0027s economy as an ecosystem where new work keeps sprouting from old. In your own work, look at the problems right next to what you already do: that is where new opportunities usually hide.",
+        "thinker":  "Jane Jacobs",
+        "source":  "The Economy of Cities",
+        "sourceDetail":  "Jane Jacobs, 1969, Random House",
+        "tags":  [
+                     "cities",
+                     "economics",
+                     "creativity",
+                     "work"
+                 ]
+    },
+    {
+        "id":  "sys-114",
+        "title":  "Traders and Guardians Need Different Morals",
+        "body":  "In a book written as a series of dialogues, Jane Jacobs proposed that humans have two distinct moral systems. The \u0027commercial\u0027 syndrome values honesty, voluntary agreements, competition, efficiency, innovation and collaborating with strangers. The \u0027guardian\u0027 syndrome, suited to governments, armies and police, values loyalty, obedience, discipline, tradition, and avoids trading. Both are needed. Trouble comes when they mix: police who sell protection, or businesses that use force or demand blind loyalty. Jacobs called these \u0027monstrous hybrids\u0027, a source of corruption. It is a helpful lens for many scandals. When something feels wrong in an institution, ask whether it is using the moral code of one role while doing the job of the other.",
+        "thinker":  "Jane Jacobs",
+        "source":  "Systems of Survival: A Dialogue on the Moral Foundations of Commerce and Politics",
+        "sourceDetail":  "Jane Jacobs, 1992, Random House",
+        "tags":  [
+                     "ethics",
+                     "politics",
+                     "economics",
+                     "morality"
+                 ]
+    },
+    {
+        "id":  "sys-115",
+        "title":  "Companies Die, Cities Almost Never Do",
+        "body":  "Physicist Geoffrey West studied the mathematics of growth in organisms, companies and cities. Companies, he found, behave more like organisms: as they grow, they become more bureaucratic and less innovative per employee, and they die at a strikingly steady rate. Many listed US companies disappear through failure or takeover within about a decade. Cities, by contrast, are remarkably hard to kill; even cities flattened by war or disaster usually rebuild. West suggests cities survive because they are open, diverse and constantly generating new ideas, while companies narrow their focus as they age. If you lead an organisation, the lesson is to keep some of the city\u0027s openness and diversity alive, or accept that you are mortal.",
+        "thinker":  "Geoffrey West",
+        "source":  "Scale: The Universal Laws of Growth, Innovation, Sustainability, and the Pace of Life in Organisms, Cities, Economies, and Companies",
+        "sourceDetail":  "Geoffrey West, 2017, Penguin Press",
+        "tags":  [
+                     "cities",
+                     "systems-thinking",
+                     "work"
+                 ]
+    },
+    {
+        "id":  "sys-116",
+        "title":  "Expensive Housing Is Often a Rule",
+        "body":  "Why are homes so expensive in some cities? Economists Edward Glaeser and Joseph Gyourko compared house prices with the actual cost of building them. In much of the United States, homes sold for close to construction cost. In some coastal markets, prices were far above it, and the gap was not well explained by the value of land itself. Their conclusion was that restrictions on building, through zoning, permits and approvals, were a major driver of high prices. Others stress demand, interest rates and infrastructure as well. But the core point has been influential across the political spectrum. When a city is unaffordable, look at how hard it is to build, not only at how many people want to live there.",
+        "thinker":  "Edward Glaeser and Joseph Gyourko",
+        "source":  "The Impact of Building Restrictions on Housing Affordability",
+        "sourceDetail":  "Edward L. Glaeser and Joseph Gyourko, 2003, Federal Reserve Bank of New York Economic Policy Review",
+        "tags":  [
+                     "cities",
+                     "economics",
+                     "politics"
+                 ]
+    },
+    {
+        "id":  "sys-117",
+        "title":  "The One-Hour Commute That Shaped Every City",
+        "body":  "Physicist Cesare Marchetti noticed a curious constant. Across many societies and eras, people have tended to spend about an hour a day travelling, roughly thirty minutes each way. Ancient walking cities rarely grew much wider than a few kilometres; when trams, trains and cars arrived, people did not save time, they spread out further. Cities expanded to match the speed of transport. If \u0027Marchetti\u0027s constant\u0027 holds, faster transport mostly changes where people live and work, not how long they travel. It is a useful lens when you consider moving house. A faster road may not shorten your commute for long; it may simply let you, and everyone else, live further away.",
+        "thinker":  "Cesare Marchetti",
+        "source":  "Anthropological Invariants in Travel Behavior",
+        "sourceDetail":  "Cesare Marchetti, 1994, Technological Forecasting and Social Change",
+        "tags":  [
+                     "cities",
+                     "technology",
+                     "systems-thinking"
+                 ]
+    },
+    {
+        "id":  "sys-118",
+        "title":  "More Lanes, Same Traffic",
+        "body":  "Building more roads to cure congestion seems obvious. Economists Gilles Duranton and Matthew Turner studied US metropolitan areas and found what they called the \u0027fundamental law of road congestion\u0027: vehicle kilometres travelled rise roughly in proportion to the new road capacity. New lanes attract new trips, people who previously drove at other times, took transit, or did not travel at all. Within a few years, traffic is back to where it was. This is called induced demand. It does not mean roads are useless, since more people are travelling, but it does mean widening roads rarely ends jams. Pricing congestion works better. Notice the same pattern elsewhere: free time and free space tend to fill up.",
+        "thinker":  "Gilles Duranton and Matthew A. Turner",
+        "source":  "The Fundamental Law of Road Congestion: Evidence from US Cities",
+        "sourceDetail":  "Gilles Duranton and Matthew A. Turner, 2011, American Economic Review",
+        "tags":  [
+                     "cities",
+                     "economics",
+                     "systems-thinking"
+                 ]
+    },
+    {
+        "id":  "sys-119",
+        "title":  "Removing a Road Can Speed Traffic",
+        "body":  "In 1968, mathematician Dietrich Braess showed that adding a new road to a network can make everyone\u0027s journey slower. Each driver picks the route that is fastest for them, but when all do, they can crowd onto the new shortcut and create worse congestion than before. Removing the road can then improve things for everyone. Real cities have seen hints of this: when Seoul removed an elevated highway to restore the Cheonggyecheon stream in the 2000s, traffic did not collapse as predicted. Braess\u0027s paradox is a reminder that in systems where people choose selfishly, more options can lead to worse results. Sometimes the best improvement to a network, or a schedule, is taking something away.",
+        "thinker":  "Dietrich Braess",
+        "source":  "Über ein Paradoxon aus der Verkehrsplanung (On a Paradox of Traffic Planning)",
+        "sourceDetail":  "Dietrich Braess, 1968, Unternehmensforschung",
+        "tags":  [
+                     "cities",
+                     "game-theory",
+                     "mathematics",
+                     "systems-thinking"
+                 ]
+    },
+    {
+        "id":  "sys-120",
+        "title":  "Free Parking Is Never Free",
+        "body":  "Urban planner Donald Shoup spent decades studying a subject most people ignore: parking. Rules requiring parking spaces with every new building, he argued, raise the cost of housing and shops, spread cities out, and encourage driving. Underpriced street parking causes drivers to circle looking for a space, adding to congestion and pollution. His proposed fixes are to charge prices for curb parking that keep a few spaces free on each block, return the revenue to the neighbourhood, and remove minimum parking requirements. Several cities have adopted versions of these ideas. Shoup\u0027s broader lesson: when something valuable is given away, its cost is hidden elsewhere. Look for what \u0027free\u0027 things are really costing you.",
+        "thinker":  "Donald Shoup",
+        "source":  "The High Cost of Free Parking",
+        "sourceDetail":  "Donald Shoup, 2005, Planners Press, American Planning Association",
+        "tags":  [
+                     "cities",
+                     "economics",
+                     "design"
+                 ]
+    },
+    {
+        "id":  "sys-121",
+        "title":  "Some Skills Are Simply in the Air",
+        "body":  "In 1890, Alfred Marshall described what happens when many firms in the same trade gather in one place, like the cutlery makers of Sheffield. \u0027The mysteries of the trade become no mysteries; but are as it were in the air,\u0027 he wrote. Children pick up skills unconsciously. Good ideas are quickly discussed and improved. Specialist suppliers and skilled workers appear. Economists now call these agglomeration effects, and they help explain why Silicon Valley, Hollywood and the City of London remain so dominant despite the internet. For individuals, the lesson is practical: if you want to get good at something, put yourself physically near others doing it, because much learning happens through overheard conversations and chance encounters.",
+        "thinker":  "Alfred Marshall",
+        "source":  "Principles of Economics",
+        "sourceDetail":  "Alfred Marshall, 1890, Macmillan",
+        "tags":  [
+                     "cities",
+                     "economics",
+                     "knowledge",
+                     "work"
+                 ]
+    },
+    {
+        "id":  "sys-122",
+        "title":  "One Tech Job Makes Five More",
+        "body":  "Economist Enrico Moretti studied how innovative industries shape the places around them. He estimated that each new high-tech job in a US city creates about five additional local jobs, from lawyers and doctors to baristas and builders, because well-paid workers spend locally. The result is a \u0027great divergence\u0027 between brain hubs that attract more educated workers and companies, raising wages even for less-educated residents, and places that lose them. Moretti argues where you live now matters for earnings as much as education. This has policy implications for regional inequality, and personal ones too. When choosing where to build a career, consider not only the job but the economic ecosystem around it.",
+        "thinker":  "Enrico Moretti",
+        "source":  "The New Geography of Jobs",
+        "sourceDetail":  "Enrico Moretti, 2012, Houghton Mifflin Harcourt",
+        "tags":  [
+                     "cities",
+                     "economics",
+                     "work"
+                 ]
+    },
+    {
+        "id":  "sys-123",
+        "title":  "Design Cities at Walking Speed",
+        "body":  "Danish architect Jan Gehl spent decades watching how people actually use streets and squares. He argues that many modern cities are designed for cars at 60 kilometres an hour, with huge blank facades and wide roads, when humans experience the city at around 5 kilometres an hour. At walking pace we notice details, doorways, faces and shop windows. Gehl\u0027s studies of Copenhagen, which pedestrianised its main shopping street in the 1960s, helped show that if you build for people, more people come and stay. Street life attracts more street life. Next time a place feels lifeless or welcoming, notice the ground floor, the edges and the seating. Design at eye level shapes how we feel and behave.",
+        "thinker":  "Jan Gehl",
+        "source":  "Cities for People",
+        "sourceDetail":  "Jan Gehl, 2010, Island Press",
+        "tags":  [
+                     "cities",
+                     "design",
+                     "society"
+                 ]
+    },
+    {
+        "id":  "sys-124",
+        "title":  "Real Cities Are Tangled, Not Branched",
+        "body":  "Architect Christopher Alexander argued that planned new towns often feel dead because planners organise them like a tree: neat hierarchies, with housing here, shops there, each unit belonging to exactly one larger unit. Cities that grew over time are a \u0027semilattice\u0027, full of overlapping sets. His example: a newsstand on a corner next to traffic lights, where people waiting to cross glance at headlines, forming a small, accidental system that crosses categories. Tidy separation removes these overlaps, and with them much of life. The idea applies to organisations, websites and friendships too. Rigid hierarchies are easy to understand but rarely how living systems work. Leave room for overlap and unplanned connections.",
+        "thinker":  "Christopher Alexander",
+        "source":  "A City Is Not a Tree",
+        "sourceDetail":  "Christopher Alexander, 1965, Architectural Forum",
+        "tags":  [
+                     "cities",
+                     "design",
+                     "systems-thinking"
+                 ]
+    },
+    {
+        "id":  "sys-125",
+        "title":  "People Vote With Their Feet",
+        "body":  "Economist Charles Tiebout offered a way out of a puzzle about public services: how do governments learn what taxes and services people want, when people have little reason to reveal their preferences? His answer was mobility. If there are many towns offering different packages of taxes, schools and parks, people can move to the one that suits them best, much as shoppers choose among stores. Local governments then compete for residents. Critics note that moving is costly and that the poorest have the least choice, so sorting can deepen inequality. Still, Tiebout\u0027s idea explains a lot about suburbs and school districts. When choosing where to live, you are choosing a bundle of public services as well as a home.",
+        "thinker":  "Charles Tiebout",
+        "source":  "A Pure Theory of Local Expenditures",
+        "sourceDetail":  "Charles M. Tiebout, 1956, Journal of Political Economy",
+        "tags":  [
+                     "cities",
+                     "economics",
+                     "politics"
+                 ]
+    },
+    {
+        "id":  "sys-126",
+        "title":  "Do Broken Windows Invite Crime?",
+        "body":  "In 1982, James Q. Wilson and George Kelling argued that visible disorder, like broken windows, graffiti and public drinking, signals that no one is in control, inviting more serious crime. Their essay influenced policing in New York and elsewhere, where crime fell dramatically in the 1990s. The evidence since is contested. Crime fell in many cities with different strategies, and aggressive enforcement of minor offences has been criticised for harming community trust, especially in poorer and minority neighbourhoods. Some studies support the idea that disorder affects behaviour; others find weak effects. The debate itself is instructive. A plausible theory and a falling crime rate do not prove cause, and policies have side effects to weigh.",
+        "thinker":  "James Q. Wilson and George L. Kelling",
+        "source":  "Broken Windows: The Police and Neighborhood Safety",
+        "sourceDetail":  "James Q. Wilson and George L. Kelling, 1982, The Atlantic Monthly",
+        "tags":  [
+                     "cities",
+                     "society",
+                     "justice",
+                     "politics"
+                 ]
+    },
+    {
+        "id":  "sys-127",
+        "title":  "Proximity Is the Original Network",
+        "body":  "Many predicted the internet would make cities obsolete: why pay high rents when you can work from anywhere? Edward Glaeser argues the opposite has largely happened. Cities are humanity\u0027s greatest invention because they make it easy for people to learn from each other face to face. Ideas spread across a lunch table or a corridor in ways they rarely do over email. He notes that the more knowledge an economy runs on, the more valuable dense places become, which is why rents in the most connected cities stay high. Remote work has shifted the balance, but not eliminated it. If you are early in a career, time spent physically near skilled people may be the best investment you make.",
+        "thinker":  "Edward Glaeser",
+        "source":  "Triumph of the City: How Our Greatest Invention Makes Us Richer, Smarter, Greener, Healthier, and Happier",
+        "sourceDetail":  "Edward Glaeser, 2011, Penguin Press",
+        "tags":  [
+                     "cities",
+                     "economics",
+                     "knowledge",
+                     "work"
+                 ]
+    },
+    {
+        "id":  "sys-128",
+        "title":  "Remind Yourself What Else the Money Buys",
+        "body":  "Economics says every choice has an opportunity cost: spending money on one thing means not spending it on something else. Shane Frederick and colleagues found that people often ignore this unless prompted. In one study, students were asked if they would buy a video for about 15 dollars. When the \u0027no\u0027 option simply added a reminder that they would keep the money for other purchases, noticeably fewer chose to buy. The reminder said nothing new, yet it changed decisions. Our minds tend to compare \u0027buy\u0027 with \u0027nothing\u0027, not with the next best use. Before any purchase, finish the sentence \u0027instead, I could…\u0027 with something concrete. The same applies to time.",
+        "thinker":  "Shane Frederick",
+        "source":  "Opportunity Cost Neglect",
+        "sourceDetail":  "Shane Frederick, Nathan Novemsky, Jing Wang, Ravi Dhar and Stephen Nowlis, 2009, Journal of Consumer Research",
+        "tags":  [
+                     "economics",
+                     "decision-making",
+                     "money",
+                     "cognitive-bias"
+                 ]
+    },
+    {
+        "id":  "sys-129",
+        "title":  "Money Has No Labels, But We Add Them",
+        "body":  "In theory, a dollar is a dollar wherever it came from. Richard Thaler showed that in practice we keep mental accounts. We treat a tax refund or a casino win as \u0027fun money\u0027 and splurge it, while carrying expensive credit card debt. We drive across town to save ten dollars on a small purchase but not on a large one. We refuse to touch a \u0027holiday fund\u0027 even when it would avoid a costly loan. Mental accounting can be useful, helping people save by setting money aside for goals. But it can also cost real money. Whenever you treat money differently because of its source or label, ask whether you would make the same choice if it all sat in one pot.",
+        "thinker":  "Richard Thaler",
+        "source":  "Mental Accounting and Consumer Choice",
+        "sourceDetail":  "Richard H. Thaler, 1985, Marketing Science",
+        "tags":  [
+                     "economics",
+                     "money",
+                     "cognitive-bias"
+                 ]
+    },
+    {
+        "id":  "sys-130",
+        "title":  "Why a Costly Credential Can Be Worth It",
+        "body":  "Employers can\u0027t directly see how capable or hardworking a job candidate is. Economist Michael Spence showed how education can act as a \u0027signal\u0027 that helps solve this. If completing a demanding degree is less costly, in effort and stress, for able people than for others, then holding the degree tells employers something, even if the course content had nothing to do with the job. The signal works because it is hard to fake. Spence\u0027s idea explains much more than education: expensive offices, warranties, lavish wedding rings. Ask what signals you are sending, and what signals you are buying. Sometimes the cost of a credential is the point, and sometimes it is just a costly race.",
+        "thinker":  "Michael Spence",
+        "source":  "Job Market Signaling",
+        "sourceDetail":  "Michael Spence, 1973, Quarterly Journal of Economics",
+        "tags":  [
+                     "economics",
+                     "education",
+                     "work",
+                     "game-theory"
+                 ]
+    },
+    {
+        "id":  "sys-131",
+        "title":  "The Diploma Pays More Than the Lessons",
+        "body":  "Economist Bryan Caplan makes a provocative case that much of the earnings premium from education comes from signalling rather than skill-building. Evidence includes the \u0027sheepskin effect\u0027: the final year that earns a diploma raises wages far more than earlier years, though it teaches no more. Students forget much of what they learn, and many seek the easiest courses for the same credential. Caplan estimates signalling explains most of the return to schooling. Many economists think his estimate is far too high, and point to real skills that education builds. But the debate is useful for any student or parent. Separate what you are learning from what you are certifying, and make sure you are getting both.",
+        "thinker":  "Bryan Caplan",
+        "source":  "The Case Against Education: Why the Education System Is a Waste of Time and Money",
+        "sourceDetail":  "Bryan Caplan, 2018, Princeton University Press",
+        "tags":  [
+                     "education",
+                     "economics",
+                     "work"
+                 ]
+    },
+    {
+        "id":  "sys-132",
+        "title":  "Honest Signals Must Be Expensive",
+        "body":  "Why does a peacock drag around a huge, heavy tail that attracts predators? Biologist Amotz Zahavi proposed the \u0027handicap principle\u0027. The tail is a reliable signal of quality precisely because it is costly: only a healthy, strong male can afford it. A cheap signal could be faked by anyone, so it would carry no information. Gazelles that leap high in front of lions, called stotting, may be signalling that they are too fit to be worth chasing. The idea was controversial at first and has been debated and refined, but costly signalling is now a central concept in biology and economics. When someone makes a claim about themselves, ask what it would cost them to fake it.",
+        "thinker":  "Amotz Zahavi",
+        "source":  "The Handicap Principle: A Missing Piece of Darwin\u0027s Puzzle",
+        "sourceDetail":  "Amotz Zahavi and Avishag Zahavi, 1997, Oxford University Press",
+        "tags":  [
+                     "evolution",
+                     "biology",
+                     "game-theory",
+                     "animals"
+                 ]
+    },
+    {
+        "id":  "sys-133",
+        "title":  "The Brown M\u0026M Test",
+        "body":  "The rock band Van Halen\u0027s concert contracts famously demanded a bowl of M\u0026Ms backstage with all the brown ones removed. It sounded like rock-star excess. Singer David Lee Roth explained it was a test. Their shows involved heavy staging and complicated electrics, and the clause was buried in the technical rider. If he found brown M\u0026Ms, it suggested the venue had not read the contract carefully, and the crew would check everything else for safety problems. It is a neat example of screening: a cheap, visible check that reveals hidden effort. You can design your own. A small specific detail in instructions can tell you whether someone has really paid attention before you trust them with bigger things.",
+        "thinker":  "David Lee Roth",
+        "source":  "Crazy from the Heat",
+        "sourceDetail":  "David Lee Roth, 1997, Hyperion",
+        "tags":  [
+                     "decision-making",
+                     "work",
+                     "game-theory",
+                     "music"
+                 ]
+    },
+    {
+        "id":  "sys-134",
+        "title":  "Why Companies Exist at All",
+        "body":  "If markets coordinate so well, why does so much economic activity happen inside firms, where managers give orders instead of prices? Ronald Coase asked this as a young economist. His answer: using the market has costs. You must find suppliers, negotiate contracts, check quality and enforce agreements. When those \u0027transaction costs\u0027 are high, it is cheaper to bring work in-house and direct it. When they fall, firms outsource. Coase\u0027s insight helps explain why the internet, which cut transaction costs, produced gig platforms and outsourcing. It also helps in daily life. Whether to hire help or do something yourself depends not just on price, but on how much effort it takes to find, brief and check someone else.",
+        "thinker":  "Ronald Coase",
+        "source":  "The Nature of the Firm",
+        "sourceDetail":  "R. H. Coase, 1937, Economica",
+        "tags":  [
+                     "economics",
+                     "work",
+                     "systems-thinking"
+                 ]
+    },
+    {
+        "id":  "sys-135",
+        "title":  "Pollution Takes Two Parties",
+        "body":  "Ronald Coase reframed how we think about harm between neighbours. In one English case he discussed, a confectioner\u0027s noisy machinery disturbed a doctor who had built a consulting room next door. We tend to see one party as the aggressor. Coase pointed out the problem is reciprocal: stopping the noise harms the confectioner; allowing it harms the doctor. If bargaining were easy, they would reach the most valuable outcome whoever held the legal right, since one could pay the other. In reality bargaining is costly, so who gets the right matters a great deal. Coase\u0027s insight is used by people across the spectrum. In disputes, look for the most valuable outcome, and ask what stops the parties reaching it.",
+        "thinker":  "Ronald Coase",
+        "source":  "The Problem of Social Cost",
+        "sourceDetail":  "R. H. Coase, 1960, Journal of Law and Economics",
+        "tags":  [
+                     "economics",
+                     "justice",
+                     "relationships"
+                 ]
+    },
+    {
+        "id":  "sys-136",
+        "title":  "Even Lighthouses Were Once Private",
+        "body":  "For generations, economics textbooks used the lighthouse as the classic example of something markets cannot provide: ships benefit from the light whether they pay or not, so no private firm could profit. Ronald Coase checked the history. In Britain, he found, many lighthouses had been built and run by private individuals, financed by fees collected from ships at nearby ports, with government granting the right to charge. Later historians have stressed that the state was more involved than Coase implied. The story still teaches a lesson. Textbook examples can harden into myths, and real institutions are often creative hybrids. Before declaring something impossible for markets or for governments, check how it has actually been done.",
+        "thinker":  "Ronald Coase",
+        "source":  "The Lighthouse in Economics",
+        "sourceDetail":  "R. H. Coase, 1974, Journal of Law and Economics",
+        "tags":  [
+                     "economics",
+                     "history",
+                     "truth"
+                 ]
+    },
+    {
+        "id":  "sys-137",
+        "title":  "Recording Made the Best Take Everything",
+        "body":  "Economist Sherwin Rosen asked why the top performers in some fields earn vastly more than those just slightly less talented. His answer combined two factors. People strongly prefer the best, since a slightly better surgeon or singer is worth a lot to them. And technology lets one performer serve huge audiences at almost no extra cost, through recordings, broadcasts and now streaming. A live singer in 1850 could reach only a theatre; today the best can reach the world, leaving little for the merely very good. This \u0027superstar economics\u0027 now applies to authors, coders and creators. If you work in such a field, find a niche where you can be the best, rather than competing for the global top spot.",
+        "thinker":  "Sherwin Rosen",
+        "source":  "The Economics of Superstars",
+        "sourceDetail":  "Sherwin Rosen, 1981, American Economic Review",
+        "tags":  [
+                     "economics",
+                     "technology",
+                     "work",
+                     "music"
+                 ]
+    },
+    {
+        "id":  "sys-138",
+        "title":  "Scarcity Shrinks Your Mental Bandwidth",
+        "body":  "Sendhil Mullainathan and Eldar Shafir argue that scarcity, of money, time or even food, does something specific to the mind. It captures attention, which helps you focus on the urgent problem, a phenomenon they call tunnelling, but leaves less \u0027bandwidth\u0027 for everything else. In one study, sugarcane farmers in India performed better on cognitive tests after harvest, when they had money, than before, when they were poor, even though they were the same people. Scarcity can make people look less capable than they are. This reframes poverty and overload as situations, not character flaws. When you\u0027re stretched thin, protect a little slack, and be wary of making big decisions inside the tunnel.",
+        "thinker":  "Sendhil Mullainathan and Eldar Shafir",
+        "source":  "Scarcity: Why Having Too Little Means So Much",
+        "sourceDetail":  "Sendhil Mullainathan and Eldar Shafir, 2013, Times Books",
+        "tags":  [
+                     "economics",
+                     "mind",
+                     "decision-making",
+                     "money"
+                 ]
+    },
+    {
+        "id":  "sys-139",
+        "title":  "Same Case, Wildly Different Judgments",
+        "body":  "Daniel Kahneman and colleagues asked an insurance company\u0027s executives how much they expected two underwriters\u0027 quotes to differ on the same case. Executives guessed about 10 percent. The actual median difference was around 55 percent. The researchers call this unwanted variability \u0027noise\u0027, distinct from bias. Noise shows up in sentencing, medical diagnosis, job interviews and grading: the same case gets different answers depending on who judges it, or when. Because it is scattered rather than consistent, it often goes unnoticed. Their remedies include structured decision rules, averaging independent judgments, and \u0027noise audits\u0027. If your decisions matter to others, check whether you would make the same call on a different day.",
+        "thinker":  "Daniel Kahneman, Olivier Sibony and Cass R. Sunstein",
+        "source":  "Noise: A Flaw in Human Judgment",
+        "sourceDetail":  "Daniel Kahneman, Olivier Sibony and Cass R. Sunstein, 2021, Little, Brown Spark",
+        "tags":  [
+                     "decision-making",
+                     "cognitive-bias",
+                     "work",
+                     "justice"
+                 ]
+    },
+    {
+        "id":  "sys-140",
+        "title":  "Who Really Profits From Your Coffee",
+        "body":  "Tim Harford opens The Undercover Economist with a coffee kiosk at a busy commuter station. Why is the coffee so expensive? Not mainly because of beans or staff. The kiosk enjoys \u0027scarcity power\u0027: its location is one of very few on the commuter route. But who captures that profit? Harford argues it is often the landlord who owns the scarce spot, who can raise rent until the kiosk\u0027s extra profits are absorbed. The same logic explains why some wage rises end up in house prices and why owners of scarce assets do well. When you see high prices, ask what is truly scarce in the chain, because whoever controls that usually takes the biggest share.",
+        "thinker":  "Tim Harford",
+        "source":  "The Undercover Economist",
+        "sourceDetail":  "Tim Harford, 2005, Oxford University Press",
+        "tags":  [
+                     "economics",
+                     "money",
+                     "cities"
+                 ]
+    },
+    {
+        "id":  "sys-141",
+        "title":  "Make Failure Survivable",
+        "body":  "Tim Harford argues that in a complex world, success comes from trial and error rather than master plans. He draws on the story of Peter Palchinsky, a Russian engineer whose sensible advice on Soviet megaprojects was ignored and who was eventually executed. Harford distils \u0027Palchinsky principles\u0027: seek out new ideas and try new things; when trying something new, do it on a scale where failure is survivable; and seek feedback and learn from mistakes as you go. Large organisations and governments often do the opposite, betting everything on one plan and hiding failures. In your own life, run small experiments, keep failures cheap, and look honestly at the results before scaling up.",
+        "thinker":  "Tim Harford",
+        "source":  "Adapt: Why Success Always Starts with Failure",
+        "sourceDetail":  "Tim Harford, 2011, Farrar, Straus and Giroux",
+        "tags":  [
+                     "decision-making",
+                     "resilience",
+                     "systems-thinking",
+                     "risk"
+                 ]
+    },
+    {
+        "id":  "sys-142",
+        "title":  "Four Materials Hold Up Modern Life",
+        "body":  "Energy scientist Vaclav Smil argues that modern civilisation rests on four materials: cement, steel, plastics and ammonia. Cement and steel make buildings, bridges and machines; plastics are in nearly everything; ammonia makes the fertiliser that feeds billions. All four are produced in enormous quantities and mostly depend on fossil fuels, through high-temperature heat or as feedstocks. Smil is sceptical of quick, painless transitions away from fossil fuels for this reason, though he does not deny the need to change. Whatever your view on how fast change can happen, his material lens is clarifying. Look around your room and ask which of the four made it possible, and what it would take to make them differently.",
+        "thinker":  "Vaclav Smil",
+        "source":  "How the World Really Works: The Science Behind How We Got Here and Where We\u0027re Going",
+        "sourceDetail":  "Vaclav Smil, 2022, Viking",
+        "tags":  [
+                     "technology",
+                     "economics",
+                     "ecology",
+                     "chemistry"
+                 ]
+    },
+    {
+        "id":  "sys-143",
+        "title":  "Crowding Can Drive Innovation",
+        "body":  "Thomas Malthus argued that population tends to outrun food supply, so growth ends in famine. Danish economist Ester Boserup turned the logic around. Looking at farming societies, she argued that rising population pressure is often what pushes people to farm more intensively: shortening fallow periods, adding irrigation, using ploughs and fertiliser. Necessity, in her view, drives agricultural innovation. Her account fits many historical cases, though not all; some populations did crash. The two thinkers are often presented as opposites, but together they make a richer picture: pressure can produce either collapse or invention, depending on knowledge, institutions and time. When you face a squeeze, ask what it might force you to learn, not just what it will cost.",
+        "thinker":  "Ester Boserup",
+        "source":  "The Conditions of Agricultural Growth: The Economics of Agrarian Change under Population Pressure",
+        "sourceDetail":  "Ester Boserup, 1965, George Allen and Unwin",
+        "tags":  [
+                     "economics",
+                     "history",
+                     "ecology",
+                     "technology"
+                 ]
+    },
+    {
+        "id":  "sys-144",
+        "title":  "Sumo Wrestlers Respond to Incentives Too",
+        "body":  "In top-level sumo tournaments, wrestlers who finish with a winning record of at least eight wins out of fifteen gain rank; those with seven or fewer lose it. Mark Duggan and Steven Levitt studied final-day bouts in which a wrestler on seven wins faced one who had already secured eight. The wrestler who needed the win won far more often than expected, around 80 percent of the time, and the pattern reversed when the same pair met again, suggesting favours were being traded. Even in a sport steeped in honour, incentives bent behaviour. The method matters too: look for situations where someone gains a lot more from an outcome than their opponent, and check whether results shift suspiciously.",
+        "thinker":  "Mark Duggan and Steven Levitt",
+        "source":  "Winning Isn\u0027t Everything: Corruption in Sumo Wrestling",
+        "sourceDetail":  "Mark Duggan and Steven D. Levitt, 2002, American Economic Review",
+        "tags":  [
+                     "economics",
+                     "ethics",
+                     "culture"
+                 ]
+    },
+    {
+        "id":  "sys-145",
+        "title":  "Why Most Drug Dealers Earn So Little",
+        "body":  "Sociologist Sudhir Venkatesh obtained the detailed financial records of a Chicago drug-selling gang, and with economist Steven Levitt he analysed them. The leaders earned a lot. But the street-level dealers, facing serious risks of arrest, injury and death, earned close to or below the minimum wage, and many held legitimate jobs on the side. Why do it? The gang was structured like a tournament: a few big prizes at the top and many low-paid contestants hoping to rise. Freakonomics later popularised this as \u0027why drug dealers still live with their moms\u0027. The same structure appears in law firms, entertainment and academia. When you join a tournament, look honestly at the odds of reaching the top prize.",
+        "thinker":  "Steven Levitt and Sudhir Venkatesh",
+        "source":  "An Economic Analysis of a Drug-Selling Gang\u0027s Finances",
+        "sourceDetail":  "Steven D. Levitt and Sudhir Alladi Venkatesh, 2000, Quarterly Journal of Economics",
+        "tags":  [
+                     "economics",
+                     "work",
+                     "risk",
+                     "society"
+                 ]
+    },
+    {
+        "id":  "sys-146",
+        "title":  "Crime Has a Price Tag Too",
+        "body":  "Gary Becker said his famous theory began when he was late for an exam and had to choose between paying for a garage or parking illegally. He weighed the chance of a ticket against its cost, and parked illegally. He wondered whether criminals reason similarly. His 1968 paper treated crime as a choice shaped by expected costs and benefits: the probability of being caught, the severity of punishment, and legitimate alternatives. Critics argue many crimes are impulsive, and research suggests the certainty of being caught matters far more than severity of punishment. But Becker\u0027s framing remains influential. When trying to change behaviour, including your own, change how likely the consequences are, not just how harsh they sound.",
+        "thinker":  "Gary Becker",
+        "source":  "Crime and Punishment: An Economic Approach",
+        "sourceDetail":  "Gary S. Becker, 1968, Journal of Political Economy",
+        "tags":  [
+                     "economics",
+                     "justice",
+                     "decision-making"
+                 ]
+    },
+    {
+        "id":  "sys-147",
+        "title":  "Every Free Market Has Rules Someone Chose",
+        "body":  "Ha-Joon Chang argues there is no such thing as a truly free market. Every market runs on rules: who may work, what may be sold, what counts as fraud. In the 19th century, laws restricting child labour were attacked as unacceptable interference in the free market; today almost nobody would call banning child labour a market distortion. What looks \u0027free\u0027 simply reflects which rules a society has come to accept as natural. So debates about regulation are really debates about which rules, not whether to have rules. Free-market economists reply that some rules restrict choice far more than others, which is also true. Next time someone calls a market free or rigged, ask which rules they are taking for granted.",
+        "thinker":  "Ha-Joon Chang",
+        "source":  "23 Things They Don\u0027t Tell You About Capitalism",
+        "sourceDetail":  "Ha-Joon Chang, 2010, Allen Lane",
+        "tags":  [
+                     "economics",
+                     "politics",
+                     "freedom"
+                 ]
+    },
+    {
+        "id":  "sys-148",
+        "title":  "Rich Countries Climbed, Then Kicked the Ladder",
+        "body":  "Economist Ha-Joon Chang argues that today\u0027s rich countries did not get rich by following the free trade policies they now recommend to poorer nations. Britain protected its woollen and other industries for long periods; the United States, guided by ideas from Alexander Hamilton, maintained high tariffs for much of the 19th century while its industries grew. Having climbed to the top, Chang says, rich countries now kick away the ladder. Critics reply that protection often breeds inefficient industries and that many successful economies opened up to trade. The historical record is genuinely debated. But the challenge is useful: when someone recommends a path to success, check whether it is the path they actually took.",
+        "thinker":  "Ha-Joon Chang",
+        "source":  "Kicking Away the Ladder: Development Strategy in Historical Perspective",
+        "sourceDetail":  "Ha-Joon Chang, 2002, Anthem Press",
+        "tags":  [
+                     "economics",
+                     "history",
+                     "politics"
+                 ]
+    },
+    {
+        "id":  "sys-149",
+        "title":  "Who Creates Value and Who Extracts It",
+        "body":  "Economist Mariana Mazzucato argues that modern economies have lost a clear way to distinguish value creation from value extraction. Older economists debated which activities were productive. Today, she says, anything that earns a price tends to count, so financial activities that move existing wealth around, or firms that profit by controlling scarce assets, can look as productive as making things. She argues this distorts policy and rewards extraction. Critics respond that markets are a reasonable judge of value and that \u0027extraction\u0027 is hard to define. The question is still worth asking about your own industry and work. Is your organisation growing the pie, or mainly getting better at taking a bigger slice?",
+        "thinker":  "Mariana Mazzucato",
+        "source":  "The Value of Everything: Making and Taking in the Global Economy",
+        "sourceDetail":  "Mariana Mazzucato, 2018, Allen Lane",
+        "tags":  [
+                     "economics",
+                     "work",
+                     "ethics",
+                     "politics"
+                 ]
+    },
+    {
+        "id":  "sys-150",
+        "title":  "We Spend From the Income We Expect",
+        "body":  "Milton Friedman proposed that people base their spending not on this month\u0027s income but on what they expect to earn over the long run, their \u0027permanent income\u0027. A student expecting a good career borrows and spends; a worker who gets a one-off bonus saves much of it. One implication is that temporary tax rebates may boost spending less than politicians hope, because people see them as windfalls. Later research found people do spend more of temporary income than the pure theory predicts, especially those short of cash. But the core insight helps with personal decisions. Before raising your spending after a windfall or pay rise, ask whether your long-run income has really changed, or only this year\u0027s.",
+        "thinker":  "Milton Friedman",
+        "source":  "A Theory of the Consumption Function",
+        "sourceDetail":  "Milton Friedman, 1957, Princeton University Press",
+        "tags":  [
+                     "economics",
+                     "money",
+                     "decision-making"
+                 ]
+    }
+]

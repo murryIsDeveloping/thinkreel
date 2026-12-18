@@ -9,7 +9,12 @@ $allowed = @('ethics','virtue','happiness','meaning','mortality','freedom','know
   'money','work','religion','reason','emotions','persuasion','cognitive-bias','memory','motivation','creativity',
   'identity','resilience','education','language','science','logic','beauty','justice','communication',
   'decision-making','influence','social-psychology','happiness-science','morality','existentialism','metaphysics',
-  'suffering','ambition','solitude','humility','courage','leadership')
+  'suffering','ambition','solitude','humility','courage','leadership',
+  # round 4: new areas
+  'parenting','child-development','family','teenagers','play','physics','cosmos','mathematics','chemistry',
+  'biology','evolution','neuroscience','medicine','health','sleep','nutrition','aging','history','civilization',
+  'economics','game-theory','systems-thinking','technology','art','music','design','storytelling','writing',
+  'anthropology','culture','nature','animals','ecology','risk','cities')
 $allowedSet = [System.Collections.Generic.HashSet[string]]::new([string[]]$allowed)
 
 $posts    = [System.Collections.Generic.List[object]]::new()

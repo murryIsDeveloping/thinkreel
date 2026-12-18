@@ -97,7 +97,7 @@ All state (taste, history and bookmarks) is saved in your browser's `localStorag
 index.html               app shell
 styles.css               styling
 app.js                   swipe deck, recommender, search, bookmarks
-data/raw/*.json          source content, about 100 posts per file
+data/raw/*.json          source content, 100-150 posts per file
 data/posts.js            generated: all posts merged
 scripts/build-data.ps1   merges and validates raw files into posts.js
 ```
