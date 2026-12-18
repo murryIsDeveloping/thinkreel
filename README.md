@@ -4,7 +4,27 @@ A Deepstash-style app with Tinder-style swiping. Each card is one thought-provok
 
 It's a plain static site: no framework, no server and no install.
 
-## Run it
+**Live:** https://murryisdeveloping.github.io/thinkreel/
+
+## Install on your phone
+Open the link above, then:
+- **iPhone (Safari):** tap Share, then **Add to Home Screen**
+- **Android (Chrome):** tap **Install app** (or use the ⋮ menu)
+
+It runs full-screen and keeps working offline once it has loaded.
+
+## Deploy an update
+GitHub Pages republishes automatically on every push to `main`:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File scripts\build-data.ps1   # if content changed
+# bump VERSION in sw.js (e.g. thinkreel-v1 -> thinkreel-v2) so installed apps pick up the change
+git add -A; git commit -m "Update"; git push
+```
+
+Installed copies fetch the new version in the background and show it the next time they're opened.
+
+## Run it locally
 
 ### Option 1: open the file
 Double-click `index.html`. It works straight from disk because the data loads as a `<script>`, not through `fetch`.
