@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>ThinkReel</title>
+  <meta name="theme-color" content="#111014" />
+  <meta name="description" content="Swipe through big ideas from great thinkers, psychology and science. The feed learns what you like." />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png" />
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="ThinkReel" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">◐</span> ThinkReel</div>
+      <div class="deck-filter" id="deckFilter" hidden>
+        <span id="deckFilterLabel"></span>
+        <button class="chip-x" id="clearFilter" aria-label="Clear filter">✕</button>
+      </div>
+    </header>
+
+    <main>
+      <!-- DISCOVER -->
+      <section class="view" id="view-discover">
+        <div class="deck" id="deck"></div>
+        <div class="empty" id="deckEmpty" hidden>
+          <p class="empty-title">You've seen everything here.</p>
+          <p class="empty-sub">Try another tag, or start the deck over.</p>
+          <button class="btn" id="restartDeck">Start over</button>
+        </div>
+        <div class="actions">
+          <button class="act act-undo" id="btnUndo" title="Undo (Z)" aria-label="Undo">↺</button>
+          <button class="act act-pass" id="btnPass" title="Pass (←)" aria-label="Pass">✕</button>
+          <button class="act act-save" id="btnSave" title="Bookmark (B)" aria-label="Bookmark">
+            <svg viewBox="0 0 24 24" width="22" height="22"><path d="M6 3h12v18l-6-4-6 4z" fill="currentColor"/></svg>
+          </button>
+          <button class="act act-like" id="btnLike" title="Like (→)" aria-label="Like">♥</button>
+        </div>
+        <p class="hint">Swipe right to like, left to pass · ← → B Z on keyboard</p>
+      </section>
+
+      <!-- EXPLORE -->
+      <section class="view" id="view-explore" hidden>
+        <div class="search-wrap">
+          <input id="search" type="search" placeholder="Search tags, thinkers or ideas…" autocomplete="off" />
+        </div>
+        <h3 class="section-label">Tags</h3>
+        <div class="tag-cloud" id="tagCloud"></div>
+        <h3 class="section-label">Thinkers</h3>
+        <div class="tag-cloud" id="thinkerCloud"></div>
+        <h3 class="section-label" id="resultsLabel" hidden></h3>
+        <div class="list" id="searchResults"></div>
+      </section>
+
+      <!-- SAVED -->
+      <section class="view" id="view-saved" hidden>
+        <h2 class="view-title">Bookmarks</h2>
+        <div class="list" id="savedList"></div>
+        <div class="empty" id="savedEmpty" hidden>
+          <p class="empty-title">Nothing saved yet.</p>
+          <p class="empty-sub">Tap the bookmark button on any idea to keep it here.</p>
+        </div>
+      </section>
+
+      <!-- TASTE -->
+      <section class="view" id="view-taste" hidden>
+        <h2 class="view-title">Your taste</h2>
+        <p class="muted">What your swipes have taught the feed. Liked tags get shown more; passed ones less.</p>
+        <div class="stats" id="stats"></div>
+        <div class="bars" id="tasteBars"></div>
+        <h3 class="section-label">Liked ideas</h3>
+        <div class="list" id="likedList"></div>
+        <button class="btn btn-ghost" id="resetTaste">Reset my taste &amp; history</button>
+      </section>
+    </main>
+
+    <nav class="tabbar">
+      <button class="tab active" data-view="discover"><span>◐</span>Discover</button>
+      <button class="tab" data-view="explore"><span>⌕</span>Explore</button>
+      <button class="tab" data-view="saved"><span>❏</span>Saved <em id="savedCount"></em></button>
+      <button class="tab" data-view="taste"><span>✦</span>Taste</button>
+    </nav>
+  </div>
+
+  <!-- Post detail -->
+  <div class="modal" id="modal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-sheet" id="modalSheet"></div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="data/posts.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

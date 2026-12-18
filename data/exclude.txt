@@ -1,0 +1,30 @@
+# Post IDs skipped by scripts/build-data.ps1 (cross-set duplicates). One ID per line; # starts a comment.
+# mind-weird duplicates of psych-tricks cards covering the same study
+mnd-018
+mnd-021
+mnd-022
+mnd-024
+mnd-027
+mnd-029
+mnd-031
+mnd-046
+mnd-047
+mnd-048
+mnd-050
+mnd-060
+mnd-062
+mnd-078
+mnd-079
+mnd-080
+mnd-081
+mnd-082
+mnd-083
+mnd-084
+mnd-088
+mnd-091
+mnd-096
+# lottery study: keep the more nuanced mnd-015
+pst-054
+# round-2 duplicates of existing ideas
+prd-075
+wrk-041

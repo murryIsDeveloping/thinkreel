@@ -1,0 +1,902 @@
+[
+{
+"id": "grn-001",
+"title": "To Find Success, Plan Your Failure First",
+"body": "The usual approach to a goal is to ask how to achieve it. Charlie Munger, borrowing from the mathematician Carl Jacobi, liked to flip the question: invert, always invert. In a 1986 commencement talk he gave students a recipe for a guaranteed miserable life: be unreliable, stay resentful, learn only from your own mistakes, and give up after the first setback. Avoid those and you are most of the way to a good one. Use it this way: before chasing any goal, list everything that would reliably wreck it. Removing the obvious failure modes is usually easier, and more reliable, than hunting for brilliance.",
+"thinker": "Charlie Munger",
+"source": "Poor Charlie's Almanack: The Wit and Wisdom of Charles T. Munger",
+"sourceDetail": "Charles T. Munger, ed. Peter D. Kaufman, 2005, Donning Company Publishers (includes the 1986 Harvard School commencement speech)",
+"tags": ["decision-making", "reason", "logic", "happiness"]
+},
+{
+"id": "grn-002",
+"title": "Show Me the Incentive, I'll Show You the Outcome",
+"body": "We like to explain behaviour through character: lazy workers, greedy bankers, careless doctors. Munger thought that was usually the wrong place to look. In his talk on the psychology of human misjudgment he described FedEx struggling to get its night shift to finish on time, until it stopped paying by the hour and paid by the shift. The problem vanished overnight. People are not exactly cynical; they quietly bend toward whatever they are rewarded for, and then believe their own reasons. Before blaming anyone, including yourself, map the incentives. Then ask who benefits from the advice you are getting.",
+"thinker": "Charlie Munger",
+"source": "Poor Charlie's Almanack: The Wit and Wisdom of Charles T. Munger",
+"sourceDetail": "Charles T. Munger, ed. Peter D. Kaufman, 2005, Donning Company Publishers ('The Psychology of Human Misjudgment')",
+"tags": ["cognitive-bias", "motivation", "decision-making", "power"]
+},
+{
+"id": "grn-003",
+"title": "Stop Being the Man With Only a Hammer",
+"body": "Expertise is supposed to make you a better thinker. Munger warned it can do the opposite: to a man with a hammer, every problem looks like a nail. An economist sees incentives everywhere, a psychologist sees trauma, an engineer sees a design flaw. Each is partly right and badly blinkered. His fix was a 'latticework' of the big ideas from many fields, including biology, physics, psychology, accounting and history, so you can look at one problem through several lenses at once. Next time you feel certain, ask which discipline you are reasoning from, and what a person from a completely different field would notice first.",
+"thinker": "Charlie Munger",
+"source": "Poor Charlie's Almanack: The Wit and Wisdom of Charles T. Munger",
+"sourceDetail": "Charles T. Munger, ed. Peter D. Kaufman, 2005, Donning Company Publishers ('A Lesson on Elementary, Worldly Wisdom', USC Business School talk, 1994)",
+"tags": ["knowledge", "reason", "decision-making", "humility"]
+},
+{
+"id": "grn-004",
+"title": "The Most Useful Pile Is 'Too Hard'",
+"body": "We admire people who have an opinion on everything. Munger and Warren Buffett did the opposite. Munger described sorting decisions into three baskets: yes, no, and too tough. Most things went in the third basket, and they simply walked away from them. Their advantage came less from being clever about hard problems than from refusing to play where they had no edge. Try this filter on your own commitments, debates and investments. If you cannot explain why you understand something better than most people, it belongs in the too-hard pile. Declaring ignorance is not weakness; it frees attention for the few calls you can actually make well.",
+"thinker": "Charlie Munger",
+"source": "Poor Charlie's Almanack: The Wit and Wisdom of Charles T. Munger",
+"sourceDetail": "Charles T. Munger, ed. Peter D. Kaufman, 2005, Donning Company Publishers",
+"tags": ["decision-making", "humility", "knowledge", "discipline"]
+},
+{
+"id": "grn-005",
+"title": "Think One Level Deeper Than the Crowd",
+"body": "First-level thinking says: this is a great company, so buy the stock. Howard Marks calls that the trap of the obvious. Second-level thinking asks: everyone already knows it is great, so the price probably reflects that, and any disappointment will hurt. First-level thinking is simple, fast and shared by nearly everyone, which is exactly why it rarely gives you an edge. The habit transfers far beyond markets. When a conclusion feels obvious, ask: what does everyone else already expect, what is already priced in, and what happens if the consensus is slightly wrong? The insight is usually hiding in the gap between reality and expectation.",
+"thinker": "Howard Marks",
+"source": "The Most Important Thing: Uncommon Sense for the Thoughtful Investor",
+"sourceDetail": "Howard Marks, 2011, Columbia University Press",
+"tags": ["decision-making", "reason", "money", "cognitive-bias"]
+},
+{
+"id": "grn-006",
+"title": "Being Right Is Not Enough",
+"body": "We assume good judgment means reaching correct conclusions. Marks points out an uncomfortable twist: if you are right along with everyone else, you gain almost nothing, because the payoff is already shared. Exceptional results require being non-consensus and right. The catch is that non-consensus views are, by definition, usually wrong, and holding them feels lonely and foolish for long stretches. So contrarianism alone is not a strategy; it is merely a precondition. The lesson: before taking an unpopular position, be clear about why you see something others miss, and be prepared to look wrong for a while. Being different just to be different is only another way of following the crowd.",
+"thinker": "Howard Marks",
+"source": "The Most Important Thing: Uncommon Sense for the Thoughtful Investor",
+"sourceDetail": "Howard Marks, 2011, Columbia University Press",
+"tags": ["decision-making", "courage", "truth", "ambition"]
+},
+{
+"id": "grn-007",
+"title": "More Things Can Happen Than Will Happen",
+"body": "After an event, we treat what happened as what had to happen. Marks often quotes the economist Elroy Dimson: risk means more things can happen than will happen. A decision that turned out well may still have been reckless, because the bad branch simply did not occur this time. A sensible decision can still go wrong. This changes how you judge yourself and others. Stop grading choices purely by outcome. Ask instead what the full range of possibilities looked like at the time, and whether you could have survived the ugly ones. The future is a fan of possibilities, not a single line.",
+"thinker": "Howard Marks",
+"source": "The Most Important Thing: Uncommon Sense for the Thoughtful Investor",
+"sourceDetail": "Howard Marks, 2011, Columbia University Press (citing Elroy Dimson)",
+"tags": ["decision-making", "humility", "reason", "money"]
+},
+{
+"id": "grn-008",
+"title": "Never Trust Advice Without Downside",
+"body": "We tend to trust credentials: the consultant, the pundit, the policy expert. Nassim Taleb argues the better test is skin in the game. Does the advisor suffer if they are wrong? A builder in ancient Babylon, under Hammurabi's code, could be put to death if his house collapsed and killed the owner. Today many forecasters and planners collect the upside while others carry the risk. That asymmetry quietly corrupts judgment. Before acting on advice, ask: what does this person lose if it goes badly? Favour people who eat their own cooking, and hold yourself to the same rule when you give advice.",
+"thinker": "Nassim Nicholas Taleb",
+"source": "Skin in the Game: Hidden Asymmetries in Daily Life",
+"sourceDetail": "Nassim Nicholas Taleb, 2018, Random House",
+"tags": ["ethics", "decision-making", "justice", "power"]
+},
+{
+"id": "grn-009",
+"title": "The Stubborn Minority Often Wins",
+"body": "We assume the majority sets the rules. Taleb describes the opposite pattern, the minority rule. If a small group refuses to compromise and the majority does not much care, the minority's preference spreads. His example: most soft drinks in the US are kosher, not because most drinkers keep kosher, but because kosher drinkers will not drink non-kosher, while everyone else will drink either. Producers simply serve the inflexible group. The same logic shapes food labels, language norms and office rules. So do not count heads to predict change. Look for the small, committed group with a firm red line and an indifferent majority around it.",
+"thinker": "Nassim Nicholas Taleb",
+"source": "Skin in the Game: Hidden Asymmetries in Daily Life",
+"sourceDetail": "Nassim Nicholas Taleb, 2018, Random House ('The Most Intolerant Wins: The Dominance of the Stubborn Minority')",
+"tags": ["society", "influence", "power", "social-psychology"]
+},
+{
+"id": "grn-010",
+"title": "Judge Wealth by the Lives You Didn't Live",
+"body": "We judge people by visible results: the rich dentist, the rich gambler. Taleb asks you to picture alternative histories. Someone who won ten million dollars playing Russian roulette is, in the world we see, just as rich as a careful dentist. But in most of the possible worlds he is dead. Results that come from luck look identical to results that come from skill, unless you imagine all the paths that could have unfolded. Apply this to your own wins too. Ask: if I replayed this a hundred times, how often would it end well? A good track record built on hidden risk is not a track record; it is a countdown.",
+"thinker": "Nassim Nicholas Taleb",
+"source": "Fooled by Randomness: The Hidden Role of Chance in Life and in the Markets",
+"sourceDetail": "Nassim Nicholas Taleb, 2001, Texere",
+"tags": ["decision-making", "humility", "money", "cognitive-bias"]
+},
+{
+"id": "grn-011",
+"title": "Checking More Often Makes You Know Less",
+"body": "More information should make you better informed. Taleb's thought experiment shows why it often does not. Imagine an investor whose portfolio is expected to rise about 15 percent a year with plenty of volatility. Look once a year and you will see a gain most of the time. Look every minute and the result is close to a coin flip: you see an almost equal stream of gains and losses, and the losses sting more. Frequent checking mostly delivers noise, and noise feels like signal. Whether it is news, analytics or step counts, lower the frequency until the changes you see reflect something real.",
+"thinker": "Nassim Nicholas Taleb",
+"source": "Fooled by Randomness: The Hidden Role of Chance in Life and in the Markets",
+"sourceDetail": "Nassim Nicholas Taleb, 2001, Texere",
+"tags": ["perception", "emotions", "knowledge", "decision-making"]
+},
+{
+"id": "grn-012",
+"title": "You Don't Choose What You Want",
+"body": "We think of desire as private and spontaneous: I want it because I like it. René Girard argued that most desire is borrowed. We want things because someone we admire, or envy, wants them. In great novels he saw the pattern everywhere: Don Quixote wants to be a knight because he worships the fictional Amadis. Girard called this mimetic, or triangular, desire: subject, model, object. The practical move is to trace any strong craving back to its model. Ask: who taught me to want this, and would I still want it if nobody could see me having it? Many desires fade once you meet their source.",
+"thinker": "René Girard",
+"source": "Deceit, Desire, and the Novel: Self and Other in Literary Structure",
+"sourceDetail": "René Girard, 1961 (French: Mensonge romantique et vérité romanesque); English trans. 1965, Johns Hopkins University Press",
+"tags": ["self-knowledge", "motivation", "identity", "social-psychology"]
+},
+{
+"id": "grn-013",
+"title": "Conflict Grows From Sameness, Not Difference",
+"body": "We assume people fight because they are too different. Girard argued the reverse. When people imitate each other's desires, they converge on the same objects, and the closer they become, the fiercer the rivalry. That is why so many myths feature warring twins and brothers, and why the bitterest feuds are often between neighbouring towns, near-identical companies or former friends. Girard tied this to a collapse of distinctions that societies once used to keep rivals apart. Notice who you actually compete with: rarely the stranger, usually the near-copy. Sometimes peace comes from deliberately wanting different things than the person next to you.",
+"thinker": "René Girard",
+"source": "Violence and the Sacred",
+"sourceDetail": "René Girard, 1972 (French: La Violence et le sacré); English trans. 1977, Johns Hopkins University Press",
+"tags": ["relationships", "society", "emotions", "social-psychology"]
+},
+{
+"id": "grn-014",
+"title": "Watch Who the Crowd Decides to Blame",
+"body": "When a group is in crisis, it feels natural to find the culprit. Girard argued that communities in turmoil often unite by turning on a single victim, a scapegoat, whose expulsion briefly restores peace. Everyone becomes convinced of the victim's guilt precisely because everyone else is. He traced the pattern through myth and medieval persecution texts. His theory is sweeping and contested by many anthropologists, but the warning is useful. When a whole group suddenly agrees that one person or group is the source of all trouble, and the agreement feels intoxicating, slow down. Unanimity built on relief is a poor substitute for evidence.",
+"thinker": "René Girard",
+"source": "The Scapegoat",
+"sourceDetail": "René Girard, 1982 (French: Le Bouc émissaire); English trans. 1986, Johns Hopkins University Press",
+"tags": ["justice", "society", "social-psychology", "morality"]
+},
+{
+"id": "grn-015",
+"title": "Your Most Dangerous Models Are Nearby",
+"body": "We imagine influence flows from celebrities. Luke Burgis, building on Girard, separates two worlds. In 'Celebristan' your models are distant, like a famous founder or an athlete, and you can admire them without competing. In 'Freshmanistan' your models are close: colleagues, classmates, neighbours, people you could actually rival. Those near models shape your desires most powerfully, and they are where envy and imitation spiral fastest. Burgis suggests mapping the people whose opinions move you most, then noticing which are in your own world. Seeing that a goal was really imported from the person in the next cubicle can loosen its grip.",
+"thinker": "Luke Burgis",
+"source": "Wanting: The Power of Mimetic Desire in Everyday Life",
+"sourceDetail": "Luke Burgis, 2021, St. Martin's Press",
+"tags": ["motivation", "self-knowledge", "relationships", "identity"]
+},
+{
+"id": "grn-016",
+"title": "What Truth Do Few Agree With You On?",
+"body": "Peter Thiel asks job candidates one question: what important truth do very few people agree with you on? It sounds easy and proves brutal. Most answers turn out to be widely shared opinions dressed up as bold ones, or unprovable claims about the future. A good answer has the form: most people believe X, but the truth is the opposite. Try answering it for yourself, then for your field. If you have no answer, you may be thinking mostly in borrowed thoughts. If you do have one, check it hard: being in a minority is necessary for an original insight, but nowhere near sufficient.",
+"thinker": "Peter Thiel",
+"source": "Zero to One: Notes on Startups, or How to Build the Future",
+"sourceDetail": "Peter Thiel with Blake Masters, 2014, Crown Business",
+"tags": ["truth", "courage", "creativity", "knowledge"]
+},
+{
+"id": "grn-017",
+"title": "Competition Is for Losers",
+"body": "We are taught that competition is healthy and that winning it is the goal. Thiel argues that intense competition is often a sign you have chosen badly. When many players fight over the same thing, profits and creativity get squeezed to zero, and people obsess over rivals instead of the work. Businesses that create lasting value usually escape competition by doing something different enough that comparisons stop making sense. The idea is contested, since competition also disciplines monopolies, but the personal lesson stands. If you are locked in a fierce rivalry, ask whether the prize is worth it, or whether you are fighting only because everyone else is.",
+"thinker": "Peter Thiel",
+"source": "Zero to One: Notes on Startups, or How to Build the Future",
+"sourceDetail": "Peter Thiel with Blake Masters, 2014, Crown Business",
+"tags": ["ambition", "creativity", "money", "decision-making"]
+},
+{
+"id": "grn-018",
+"title": "Keep Options Open? It May Be a Trap",
+"body": "Common advice says keep your options open. Thiel calls this indefinite optimism: believing the future will be better without a specific plan for how. Indefinite optimists collect credentials, diversify everything and stay well-rounded, hoping something will work out. Definite optimists pick a concrete vision and commit to building it. Thiel argues whole societies drift into the indefinite mode, favouring finance and process over invention. You need not accept his whole cultural diagnosis to use the test. Look at your own plans: are you preparing for nothing in particular, or building toward something you could actually describe? Optionality without direction can become its own kind of stagnation.",
+"thinker": "Peter Thiel",
+"source": "Zero to One: Notes on Startups, or How to Build the Future",
+"sourceDetail": "Peter Thiel with Blake Masters, 2014, Crown Business",
+"tags": ["ambition", "meaning", "decision-making", "motivation"]
+},
+{
+"id": "grn-019",
+"title": "There Are Still Secrets Left",
+"body": "Many people quietly assume everything important has already been discovered, mapped or founded. Thiel argues this belief is self-fulfilling: if you think there are no secrets left, you never look. He lists the forces behind it: incrementalism in schools, risk aversion, complacency, and the sense that the world is flat and fully explored. Yet every great breakthrough was, the day before, a secret hiding in plain sight. Ask yourself: what are people not looking at because they assume it is solved, impossible or boring? The places nobody is searching are exactly where unexpected discoveries still wait.",
+"thinker": "Peter Thiel",
+"source": "Zero to One: Notes on Startups, or How to Build the Future",
+"sourceDetail": "Peter Thiel with Blake Masters, 2014, Crown Business (ch. 8, 'Secrets')",
+"tags": ["creativity", "knowledge", "courage", "ambition"]
+},
+{
+"id": "grn-020",
+"title": "Experts Predict Worse Than You'd Think",
+"body": "We assume pundits and specialists can forecast events in their field. Philip Tetlock tested this for almost two decades, collecting tens of thousands of predictions from experts on politics and economics. On average they barely beat simple rules of thumb and did only modestly better than chance, which led to the joke about dart-throwing chimpanzees. The finding is often exaggerated: experts did know far more facts, and some forecasters were genuinely good. The real lesson is that knowledge and predictive skill are different things. When someone confidently forecasts the future, ask for their track record, not their credentials.",
+"thinker": "Philip Tetlock",
+"source": "Expert Political Judgment: How Good Is It? How Can We Know?",
+"sourceDetail": "Philip E. Tetlock, 2005, Princeton University Press",
+"tags": ["knowledge", "humility", "truth", "cognitive-bias"]
+},
+{
+"id": "grn-021",
+"title": "The Famous Experts Were the Least Accurate",
+"body": "Media attention seems like a signal of expertise. Tetlock found the opposite: in his data, the more often an expert appeared in the media, the worse their forecasts tended to be. Fame rewards a confident story told with conviction, while accuracy requires qualifications, probabilities and changing your mind, which make boring television. The voices you hear most are selected for being interesting, not for being right. So weight your information sources differently. Discount confident predictions from people who are often on air, and seek out the forecasters who sound hesitant, cite base rates and keep score of their own errors.",
+"thinker": "Philip Tetlock",
+"source": "Expert Political Judgment: How Good Is It? How Can We Know?",
+"sourceDetail": "Philip E. Tetlock, 2005, Princeton University Press",
+"tags": ["persuasion", "truth", "cognitive-bias", "influence"]
+},
+{
+"id": "grn-022",
+"title": "Foxes Forecast Better Than Hedgehogs",
+"body": "We are drawn to thinkers with one big idea that explains everything. Tetlock sorted his experts into hedgehogs, who know one big thing and push it everywhere, and foxes, who know many small things and mix tools from different sources. The foxes forecast noticeably better. Hedgehogs were confident, quotable and often spectacularly wrong; foxes were tentative, self-critical and quietly more accurate. Notice which mode you slip into when a topic matters to you. If one theory explains every event you see, treat that as a warning, not a triumph. Borrow from multiple views and let the evidence pull your estimate around.",
+"thinker": "Philip Tetlock",
+"source": "Expert Political Judgment: How Good Is It? How Can We Know?",
+"sourceDetail": "Philip E. Tetlock, 2005, Princeton University Press",
+"tags": ["reason", "humility", "decision-making", "knowledge"]
+},
+{
+"id": "grn-023",
+"title": "Precise Doubt Beats Vague Certainty",
+"body": "Everyday thinking uses three settings: yes, no and maybe. Tetlock's superforecasters, ordinary volunteers who beat professional analysts in a government forecasting tournament, used many more. They distinguished 60 percent from 65 percent and updated in small steps as news arrived. When researchers rounded their forecasts to coarser numbers, their accuracy dropped, so the fine distinctions were carrying real information. The lesson is to replace 'probably' with a number and to move it a little when evidence shifts, rather than flipping from sure to unsure. Granular doubt is not indecision. It is a sharper picture of the world.",
+"thinker": "Philip Tetlock",
+"source": "Superforecasting: The Art and Science of Prediction",
+"sourceDetail": "Philip E. Tetlock and Dan Gardner, 2015, Crown",
+"tags": ["decision-making", "reason", "truth", "logic"]
+},
+{
+"id": "grn-024",
+"title": "Tolstoy Was a Fox Who Wanted One Truth",
+"body": "Isaiah Berlin borrowed a line from the Greek poet Archilochus: the fox knows many things, but the hedgehog knows one big thing. Hedgehogs like Plato or Dante relate everything to one central vision; foxes like Shakespeare or Montaigne pursue many unrelated ends. Berlin's twist was about Tolstoy: by nature a fox, brilliant at seeing the unique texture of things, but desperate to be a hedgehog with a single explanation of history. That tension, he argued, tormented him. Many of us share it. You can see the world in its messy detail and still long for one system. Recognising the pull helps you resist forcing life into a tidy theory.",
+"thinker": "Isaiah Berlin",
+"source": "The Hedgehog and the Fox: An Essay on Tolstoy's View of History",
+"sourceDetail": "Isaiah Berlin, 1953, Weidenfeld & Nicolson",
+"tags": ["knowledge", "identity", "self-knowledge", "truth"]
+},
+{
+"id": "grn-025",
+"title": "Beware Those Who Know Your True Self",
+"body": "Freedom sounds simple, but Isaiah Berlin split it in two. Negative liberty is freedom from interference: nobody stops you. Positive liberty is self-mastery: being governed by your 'true' or higher self. Berlin admired the second but warned of a trap. Once someone claims to know what your real self wants, they can justify coercing you in its name: you are only being forced to be free. Many oppressive regimes spoke this language. Use the distinction in everyday life too. When a person, movement or app says it knows what you really want better than you do, ask whether it is expanding your choices or overriding them.",
+"thinker": "Isaiah Berlin",
+"source": "Two Concepts of Liberty",
+"sourceDetail": "Isaiah Berlin, 1958, inaugural lecture, Oxford: Clarendon Press",
+"tags": ["freedom", "politics", "power", "identity"]
+},
+{
+"id": "grn-026",
+"title": "Measure What Matters, Not What's Easy",
+"body": "Data-driven sounds unarguably good. Historian Jerry Muller calls the dark side metric fixation: the belief that we can replace judgment with standardised numbers, publicise them, and tie rewards to them. The problem is that what is easy to count is rarely what matters most. Teachers drift toward test prep, police toward easily cleared crimes, managers toward the dashboard rather than the customer. Muller is not against measurement; he is against measurement replacing experience. Before trusting any metric, ask three questions: what is it leaving out, who is gaming it, and would someone who does this work well recognise it as the point?",
+"thinker": "Jerry Z. Muller",
+"source": "The Tyranny of Metrics",
+"sourceDetail": "Jerry Z. Muller, 2018, Princeton University Press",
+"tags": ["work", "society", "decision-making", "knowledge"]
+},
+{
+"id": "grn-027",
+"title": "Scorecards Can Make Good Surgeons Cautious",
+"body": "Publishing surgeons' success rates sounds like pure transparency. Muller discusses what happened when New York State began publicising cardiac surgery mortality scores: there is evidence that some surgeons began avoiding the sickest, riskiest patients, because those cases would damage their numbers. Patients who most needed help could find it harder to get. The ranking was honest; the behaviour it encouraged was not what anyone wanted. The broader lesson is that public scores change who gets served, not just how well. When you grade people on outcomes, ask who becomes a bad bet under that score, and whether you have quietly made them easy to abandon.",
+"thinker": "Jerry Z. Muller",
+"source": "The Tyranny of Metrics",
+"sourceDetail": "Jerry Z. Muller, 2018, Princeton University Press",
+"tags": ["ethics", "justice", "society", "decision-making"]
+},
+{
+"id": "grn-028",
+"title": "Total Transparency Can Kill Good Work",
+"body": "We treat transparency as a cure-all. Muller argues it can also be the enemy of performance. Diplomacy, negotiation and frank internal debate often require privacy: people need room to float bad ideas, make concessions and admit doubt without everything being instantly public. When every remark might be broadcast, people perform for the audience instead of solving the problem. Hence the long tradition of closed-door negotiations and private advice. Transparency is still vital for accountability, so this is a trade-off, not a reason for secrecy. Ask what kind of candour a task needs, and whether full exposure would make the real conversation simply move somewhere else.",
+"thinker": "Jerry Z. Muller",
+"source": "The Tyranny of Metrics",
+"sourceDetail": "Jerry Z. Muller, 2018, Princeton University Press",
+"tags": ["communication", "politics", "leadership", "truth"]
+},
+{
+"id": "grn-029",
+"title": "States Were Built on Taxable Grain",
+"body": "We imagine farming led naturally to civilisation. James C. Scott asks why the first states almost always rested on cereal grains like wheat and barley rather than root crops or legumes. His answer: grain is ideal for taxation. It ripens at the same time, grows above ground where officials can see it, can be measured, stored and carted to the capital. A tax collector cannot easily assess hidden potatoes. Scott's reading is debated, but it reframes a lot. Power tends to favour what is visible and countable. Ask what in your own organisation thrives mainly because it is easy to see and measure.",
+"thinker": "James C. Scott",
+"source": "Against the Grain: A Deep History of the Earliest States",
+"sourceDetail": "James C. Scott, 2017, Yale University Press",
+"tags": ["power", "politics", "society", "knowledge"]
+},
+{
+"id": "grn-030",
+"title": "Break a Small Rule Every Day",
+"body": "Good citizens follow rules. James C. Scott tells of standing at a red light in the German town of Neubrandenburg, with no traffic for miles, watching dozens of people wait obediently. He proposed 'anarchist calisthenics': regularly crossing against the light when it is safe, just to keep your judgment in shape. His point was not to be reckless but that a day may come when a big rule is unjust, and people who never practise small acts of independent judgment will be unready. Rules are tools, not consciences. Keep the habit of asking whether a rule serves its purpose here and now.",
+"thinker": "James C. Scott",
+"source": "Two Cheers for Anarchism: Six Easy Pieces on Autonomy, Dignity, and Meaningful Work and Play",
+"sourceDetail": "James C. Scott, 2012, Princeton University Press",
+"tags": ["freedom", "courage", "ethics", "politics"]
+},
+{
+"id": "grn-031",
+"title": "The Barbarians Were Often Escapees",
+"body": "History usually labels hill peoples beyond the state as primitive, left behind by progress. James C. Scott argues that in the highlands of Southeast Asia, a region scholars call Zomia, many groups had deliberately fled states to avoid taxes, conscription, slavery and epidemics. Their scattered settlements, mobile farming and oral cultures could be strategies to stay ungovernable rather than signs of backwardness. Specialists dispute parts of the argument, but it flips a lazy assumption. When a group seems to lack what you have, ask whether they lost it, or chose to refuse it. Sometimes what looks like failure to develop is a defence.",
+"thinker": "James C. Scott",
+"source": "The Art of Not Being Governed: An Anarchist History of Upland Southeast Asia",
+"sourceDetail": "James C. Scott, 2009, Yale University Press",
+"tags": ["freedom", "power", "society", "politics"]
+},
+{
+"id": "grn-032",
+"title": "Busy Sidewalks Keep Streets Safe",
+"body": "Mid-century planners believed safety came from separating uses: quiet residential zones, empty plazas, towers in parks. Jane Jacobs, watching her own Greenwich Village street, saw the opposite. Safety came from 'eyes on the street': shopkeepers, residents at windows, people coming and going at all hours, who casually watch out for strangers and children. Deserted, orderly spaces were often the dangerous ones. She was a writer and activist, not a credentialed planner, which made her easier to dismiss and harder to beat. Apply it beyond cities: healthy systems often rely on informal, distributed watching, not on rules handed down from above.",
+"thinker": "Jane Jacobs",
+"source": "The Death and Life of Great American Cities",
+"sourceDetail": "Jane Jacobs, 1961, Random House",
+"tags": ["society", "social-psychology", "relationships", "perception"]
+},
+{
+"id": "grn-033",
+"title": "New Ideas Need Old Buildings",
+"body": "Progress seems to mean tearing down the old and building gleaming new districts. Jacobs pointed out a hidden cost. New buildings are expensive, so only established, high-margin businesses can afford them: chain stores, banks, big offices. Experimental restaurants, studios, small workshops and odd start-ups need cheap rent, which means old, unglamorous buildings. A district that is all new is often culturally sterile. The principle travels well. Innovation needs cheap, slightly shabby space, whether physical, financial or mental, where failure is affordable. Before you polish everything, ask whether you are pricing out the small, untested ideas.",
+"thinker": "Jane Jacobs",
+"source": "The Death and Life of Great American Cities",
+"sourceDetail": "Jane Jacobs, 1961, Random House",
+"tags": ["creativity", "society", "money", "beauty"]
+},
+{
+"id": "grn-034",
+"title": "Looking Orderly Isn't the Same as Working",
+"body": "Planners in the 1950s called Boston's North End a slum: crowded, mixed-use, untidy. Jacobs visited and found low disease rates, low crime and a lively, solvent neighbourhood that its residents were improving with their own money. It failed the visual test of order but passed every test of actual health. She argued planners had confused how a city looks on a drawing board with how it works on the ground. Use her lens on offices, schedules and families too. Visual tidiness is a poor proxy for function, and some of the most resilient things look messy because their order is complex, not absent.",
+"thinker": "Jane Jacobs",
+"source": "The Death and Life of Great American Cities",
+"sourceDetail": "Jane Jacobs, 1961, Random House",
+"tags": ["perception", "society", "beauty", "knowledge"]
+},
+{
+"id": "grn-035",
+"title": "Your Car May Be Slower Than a Bicycle",
+"body": "Cars obviously save time. Ivan Illich did the arithmetic differently. Add the hours spent working to pay for the car, fuel, insurance, parking and repairs, plus time in traffic, and divide by distance travelled. His estimate for the typical American man was under five miles per hour. Illich called this counterproductivity: beyond a certain threshold, a tool starts undermining the very goal it serves. His numbers are dated and debatable, but the method is powerful. Calculate the full life cost, not just the visible benefit, of whatever promises to save you time, whether a gadget, a house in the suburbs or a high-paying job.",
+"thinker": "Ivan Illich",
+"source": "Energy and Equity",
+"sourceDetail": "Ivan Illich, 1974, Calder & Boyars",
+"tags": ["money", "freedom", "society", "decision-making"]
+},
+{
+"id": "grn-036",
+"title": "School Can Teach You to Confuse Diplomas With Learning",
+"body": "We equate education with schooling. Ivan Illich argued that institutions train us to confuse process with substance: teaching with learning, grade advancement with education, a diploma with competence. Once that confusion sets in, people come to believe that anything worth knowing must be taught by an institution, and stop trusting their own self-directed learning. Most of what you actually know, including your native language, came from life, curiosity and other people. Illich's alternatives were idealistic, but his diagnosis is a useful mirror. Ask how much of your learning is aimed at credentials, and how much at actually being able to do something.",
+"thinker": "Ivan Illich",
+"source": "Deschooling Society",
+"sourceDetail": "Ivan Illich, 1971, Harper & Row",
+"tags": ["education", "knowledge", "freedom", "society"]
+},
+{
+"id": "grn-037",
+"title": "The Unpaid Job Nobody Notices",
+"body": "We count work as what we are paid for. Ivan Illich coined 'shadow work' for the unpaid labour modern economies quietly require: commuting, assembling furniture, filling in forms, waiting on hold, being your own bank teller. Today self-checkout, app setups and password resets extend the list. None of it appears in statistics, yet it eats hours and attention. Technologies sold as convenience often shift work from paid staff onto you. Next time something is described as self-service, ask who used to do this, and whether the saving went to you or to someone else. Counting shadow work changes how busy and how prosperous you really are.",
+"thinker": "Ivan Illich",
+"source": "Shadow Work",
+"sourceDetail": "Ivan Illich, 1981, Marion Boyars",
+"tags": ["work", "money", "society", "freedom"]
+},
+{
+"id": "grn-038",
+"title": "Efficiency Became a Value Without Asking Why",
+"body": "We assume we choose technologies to serve our goals. Jacques Ellul argued that modern society runs on 'technique': the relentless search for the most efficient method in every field. Once technique takes over, the question 'is this more efficient?' quietly replaces 'is this good?' Ellul thought it had become nearly autonomous, advancing because it can rather than because anyone decided it should. Many find him too fatalistic, but the insight stings. Watch your own reasoning: how often is the case for a change simply that it is faster or cheaper, with no one asking what is lost along the way?",
+"thinker": "Jacques Ellul",
+"source": "The Technological Society",
+"sourceDetail": "Jacques Ellul, 1954 (French: La Technique ou l'enjeu du siècle); English trans. 1964, Alfred A. Knopf",
+"tags": ["society", "freedom", "meaning", "ethics"]
+},
+{
+"id": "grn-039",
+"title": "Educated People Are Easier to Propagandize",
+"body": "We assume propaganda works on the uneducated. Jacques Ellul argued the opposite: intellectuals are often the most vulnerable. They absorb large amounts of secondhand, unverifiable information, feel obliged to hold opinions on everything, and consider themselves capable of judging, which makes them ideal targets. Modern propaganda, he said, does not just tell lies; it offers ready-made opinions to people desperate to have one. The practical defence is surprisingly humble. Admit how much of what you believe about distant events comes from a few repeated sources, and allow yourself to say 'I don't know' instead of borrowing a confident stance.",
+"thinker": "Jacques Ellul",
+"source": "Propaganda: The Formation of Men's Attitudes",
+"sourceDetail": "Jacques Ellul, 1962 (French: Propagandes); English trans. 1965, Alfred A. Knopf",
+"tags": ["persuasion", "influence", "humility", "knowledge"]
+},
+{
+"id": "grn-040",
+"title": "We Might Be Ruined by What We Love",
+"body": "Most warnings about the future echo Orwell's 1984: censorship, surveillance, banned books. Neil Postman argued Aldous Huxley's Brave New World was the better prophecy. Orwell feared those who would deprive us of information; Huxley feared we would be given so much that we would drown in trivia. Orwell feared we would be controlled by pain; Huxley, by pleasure. Postman wrote this about television in 1985, and it reads even more sharply in the age of feeds. The test for your own media diet is not 'is it forbidden?' but 'is it making me less capable of serious thought?'",
+"thinker": "Neil Postman",
+"source": "Amusing Ourselves to Death: Public Discourse in the Age of Show Business",
+"sourceDetail": "Neil Postman, 1985, Viking Penguin",
+"tags": ["freedom", "society", "mind", "communication"]
+},
+{
+"id": "grn-041",
+"title": "'Now... This' Makes the World Incoherent",
+"body": "News seems to inform us about the world. Postman pointed to a two-word phrase from television news: 'Now... this.' It signals that what you just heard, an earthquake or a war, has no connection to what comes next, perhaps a sports score or an ad. Stories arrive as disconnected fragments with no context and no consequence, so viewers learn many facts and understand almost nothing. Today's feeds perfect the format. Counter it by deliberately seeking connection: follow one story over weeks, read long-form explanations, and ask of any headline what came before it and what follows from it.",
+"thinker": "Neil Postman",
+"source": "Amusing Ourselves to Death: Public Discourse in the Age of Show Business",
+"sourceDetail": "Neil Postman, 1985, Viking Penguin",
+"tags": ["knowledge", "communication", "mind", "truth"]
+},
+{
+"id": "grn-042",
+"title": "Ask Whose Problem a Technology Solves",
+"body": "New technologies arrive with a story about how they help. Neil Postman suggested interrogating them with a few blunt questions. What is the problem to which this technology is the solution? Whose problem is it? What new problems might it create? Which people and institutions gain power from it, and who loses? Often the answer is that the problem belongs to a company or a bureaucracy, not to you. Postman was not anti-technology; he wanted people to stop treating every innovation as inevitable. Try these questions on the next app, device or system you are told you need.",
+"thinker": "Neil Postman",
+"source": "Building a Bridge to the 18th Century: How the Past Can Improve Our Future",
+"sourceDetail": "Neil Postman, 1999, Alfred A. Knopf",
+"tags": ["decision-making", "power", "society", "reason"]
+},
+{
+"id": "grn-043",
+"title": "The Medium Changes You More Than the Message",
+"body": "We judge media by their content: good shows, bad shows, useful posts, junk posts. Marshall McLuhan argued that the form of a medium reshapes us regardless of content. His example was the electric light bulb: it carries no message at all, yet it transformed how people work, sleep and gather by abolishing night. Print, radio and television each rewired attention and society in ways no single programme did. So when you assess a new device or platform, ask less about what is on it and more about what using it does: to your patience, your sense of time, and your relationships.",
+"thinker": "Marshall McLuhan",
+"source": "Understanding Media: The Extensions of Man",
+"sourceDetail": "Marshall McLuhan, 1964, McGraw-Hill",
+"tags": ["perception", "communication", "society", "mind"]
+},
+{
+"id": "grn-044",
+"title": "Every Extension Is Also an Amputation",
+"body": "Tools are usually described as extensions: the wheel extends the foot, writing extends memory, the phone extends the voice. McLuhan's darker twist was that each extension also numbs the part it extends. He compared it to the myth of Narcissus, who was entranced by his reflection without recognising it as himself. GPS extends navigation and weakens your sense of place; autocomplete extends writing and dulls spelling. This does not mean refusing tools. It means choosing which capacities you are willing to let atrophy. For the ones you care about, keep practising without the crutch now and then.",
+"thinker": "Marshall McLuhan",
+"source": "Understanding Media: The Extensions of Man",
+"sourceDetail": "Marshall McLuhan, 1964, McGraw-Hill",
+"tags": ["mind", "habits", "perception", "self-knowledge"]
+},
+{
+"id": "grn-045",
+"title": "We Drive Into the Future Using the Rear-View Mirror",
+"body": "We assume we see the present clearly. McLuhan observed that we look at the present through a rear-view mirror: we understand new things in terms of old ones. Early cars were 'horseless carriages', early films were staged plays, early websites were printed brochures. Each time, the new medium's real nature went unnoticed until long after. The same likely holds for whatever is new now. When you encounter a novel technology or trend, watch for the old metaphor you are using to describe it, then ask what is genuinely different about it that the old frame cannot see.",
+"thinker": "Marshall McLuhan",
+"source": "The Medium Is the Massage: An Inventory of Effects",
+"sourceDetail": "Marshall McLuhan and Quentin Fiore, 1967, Bantam Books",
+"tags": ["perception", "creativity", "language", "knowledge"]
+},
+{
+"id": "grn-046",
+"title": "The World Isn't Split Into Rich and Poor",
+"body": "Many of us picture the world as two groups: the developed West and the poor rest. Hans Rosling called this the gap instinct. Using income data, he showed that most of humanity lives in the middle: not rich, but no longer in extreme poverty, with schooling, vaccines and phones. When he quizzed audiences, including experts, many did worse than random guessing on basic questions about global health and income. The fix is to distrust dramatic two-box stories. Look for the full distribution, and ask where most people actually are. The majority is usually in the middle, where the headlines rarely go.",
+"thinker": "Hans Rosling",
+"source": "Factfulness: Ten Reasons We're Wrong About the World and Why Things Are Better Than You Think",
+"sourceDetail": "Hans Rosling with Ola Rosling and Anna Rosling Rönnlund, 2018, Flatiron Books",
+"tags": ["perception", "cognitive-bias", "society", "knowledge"]
+},
+{
+"id": "grn-047",
+"title": "Bad and Better Can Both Be True",
+"body": "It can feel callous to say things are improving while suffering persists. Rosling insisted both can hold at once. He compared the world to a premature baby in an incubator: its condition is bad, but it is getting better, and saying so is not complacency, it is accuracy. Child mortality, for instance, has fallen dramatically, yet millions of children still die. The negativity instinct hides the progress, while naive optimism hides the suffering. Practise holding the two-part sentence: 'This is bad, and it is improving.' It protects you from despair and from denial, and it shows which efforts are working.",
+"thinker": "Hans Rosling",
+"source": "Factfulness: Ten Reasons We're Wrong About the World and Why Things Are Better Than You Think",
+"sourceDetail": "Hans Rosling with Ola Rosling and Anna Rosling Rönnlund, 2018, Flatiron Books",
+"tags": ["perception", "emotions", "truth", "resilience"]
+},
+{
+"id": "grn-048",
+"title": "Most Trends Don't Run in Straight Lines",
+"body": "When a graph points upward, our instinct is to extend the line forever. Rosling used world population to show why that misleads. Many people expected endless explosive growth, but as child mortality falls and families have fewer children, the number of children in the world has roughly levelled off, and UN projections show global population flattening later this century. Real curves bend into S-shapes, humps and plateaus. Before projecting any trend, from a child's height to a company's growth, ask what limits or feedbacks might bend it. Straight-line thinking makes small worries look catastrophic and booms look permanent.",
+"thinker": "Hans Rosling",
+"source": "Factfulness: Ten Reasons We're Wrong About the World and Why Things Are Better Than You Think",
+"sourceDetail": "Hans Rosling with Ola Rosling and Anna Rosling Rönnlund, 2018, Flatiron Books",
+"tags": ["reason", "cognitive-bias", "science", "perception"]
+},
+{
+"id": "grn-049",
+"title": "Violence May Have Fallen, Not Risen",
+"body": "News and nostalgia suggest we live in uniquely violent times. Steven Pinker gathered evidence that, over centuries, many forms of violence have declined sharply: homicide rates in Europe, judicial torture, slavery, and deaths in war relative to population. He credits states, trade, literacy and expanding empathy. The thesis is fiercely debated; critics such as Nassim Taleb and Pasquale Cirillo argue the statistics of rare, massive wars cannot yet support a trend. Either way, it is a useful corrective to the feeling that the past was gentler. Check your sense of decline against long-run data before believing it.",
+"thinker": "Steven Pinker",
+"source": "The Better Angels of Our Nature: Why Violence Has Declined",
+"sourceDetail": "Steven Pinker, 2011, Viking",
+"tags": ["society", "perception", "morality", "cognitive-bias"]
+},
+{
+"id": "grn-050",
+"title": "The Mind Is Not a Blank Slate",
+"body": "A popular modern view says people are shaped almost entirely by upbringing and culture. Steven Pinker argued that this blank-slate assumption ignores strong evidence from twin and adoption studies, evolutionary psychology and neuroscience that temperament and many traits are partly heritable. He insisted this does not justify inequality or fatalism; recognising human nature can make policies more realistic and humane. Critics worry about misuse, and the size of genetic effects remains debated. The practical lesson is to drop the idea that every difference is someone's fault, whether the child's, the parent's or society's. Nature and nurture both matter.",
+"thinker": "Steven Pinker",
+"source": "The Blank Slate: The Modern Denial of Human Nature",
+"sourceDetail": "Steven Pinker, 2002, Viking",
+"tags": ["science", "identity", "mind", "society"]
+},
+{
+"id": "grn-051",
+"title": "The Real Lord of the Flies Ended Kindly",
+"body": "William Golding's novel taught generations that stranded boys will descend into savagery. Rutger Bregman tracked down a real case: in 1965, six Tongan schoolboys were shipwrecked on the island of 'Ata for over a year. Rather than tearing each other apart, they set up work rotas, settled quarrels and cared for a boy with a broken leg, until a captain named Peter Warner found them. One story proves little, and critics say Bregman sometimes cherry-picks hopeful evidence. But it shows how often our darkest assumptions about human nature come from fiction rather than data. Check which story you are actually running on.",
+"thinker": "Rutger Bregman",
+"source": "Humankind: A Hopeful History",
+"sourceDetail": "Rutger Bregman, 2019 (Dutch: De meeste mensen deugen); English trans. 2020, Bloomsbury",
+"tags": ["society", "relationships", "morality", "social-psychology"]
+},
+{
+"id": "grn-052",
+"title": "Disasters Bring Out More Good Than Panic",
+"body": "Films show disasters triggering looting and panic. Bregman draws on disaster research and history, such as the London Blitz, where many observers expected civilian morale to collapse under bombing, yet communities largely held together and helped one another. Sociologists of disaster find that cooperation, not chaos, is the common response. Bregman calls the cynical view 'veneer theory': civilisation as a thin layer over savagery. His optimism has critics, and bad behaviour certainly happens. But planning based on expected panic can backfire. In a crisis, assume most people around you want to help, and treat them as allies.",
+"thinker": "Rutger Bregman",
+"source": "Humankind: A Hopeful History",
+"sourceDetail": "Rutger Bregman, 2019 (Dutch: De meeste mensen deugen); English trans. 2020, Bloomsbury",
+"tags": ["society", "resilience", "social-psychology", "relationships"]
+},
+{
+"id": "grn-053",
+"title": "Did We Domesticate Wheat, or It Us?",
+"body": "The farming revolution is usually told as a leap forward. Yuval Noah Harari provocatively called it history's biggest fraud. Farmers, he argues, often worked harder than foragers, ate a narrower diet and suffered more disease, while wheat spread across the globe. From the plant's point of view, humans were domesticated. Many historians and archaeologists find this overstated, since farming supported far larger populations and later prosperity, and the picture varied by region. Still, the reframe is useful. Ask of any innovation who or what it serves best, because what increases total output does not always improve the lives of the individuals producing it.",
+"thinker": "Yuval Noah Harari",
+"source": "Sapiens: A Brief History of Humankind",
+"sourceDetail": "Yuval Noah Harari, 2011 (Hebrew); English edition 2014, Harvill Secker",
+"tags": ["society", "happiness", "work", "perception"]
+},
+{
+"id": "grn-054",
+"title": "Money and Nations Are Shared Stories",
+"body": "We think of money, companies and nations as solid facts. Harari points out that they exist mainly because millions of people believe in them together. A banknote is paper; a corporation is a legal fiction; a border is a line on a map. These 'imagined orders' are not lies. They are what let strangers cooperate at enormous scale, which no other species can do. Philosophers have long debated how social reality works, and Harari's version is a simplification. But seeing it is liberating: rules and institutions that feel like laws of nature are agreements, and agreements can be revised.",
+"thinker": "Yuval Noah Harari",
+"source": "Sapiens: A Brief History of Humankind",
+"sourceDetail": "Yuval Noah Harari, 2011 (Hebrew); English edition 2014, Harvill Secker",
+"tags": ["society", "money", "metaphysics", "politics"]
+},
+{
+"id": "grn-055",
+"title": "Some Societies Changed Shape Every Season",
+"body": "We often assume early societies had one fixed structure, then evolved toward ours. David Graeber and David Wengrow describe peoples who switched systems by season. Some Plains peoples appointed a strict police force during the buffalo hunt, which dissolved afterward. Some Inuit groups lived under patriarchal authority in summer and gathered in more egalitarian communities in winter. These societies were consciously experimenting with power. Some scholars contest parts of their reading, but the image is liberating: arrangements of authority can be temporary tools rather than permanent destinies. Your workplace and family can switch modes too, depending on the task.",
+"thinker": "David Graeber and David Wengrow",
+"source": "The Dawn of Everything: A New History of Humanity",
+"sourceDetail": "David Graeber and David Wengrow, 2021, Farrar, Straus and Giroux",
+"tags": ["power", "freedom", "society", "politics"]
+},
+{
+"id": "grn-056",
+"title": "Ask Not Where Inequality Began, but Why We're Stuck",
+"body": "The classic question is: what is the origin of inequality? Graeber and Wengrow think it is the wrong one, because it assumes a single fall from innocence. They suggest asking instead: how did we get stuck? They identify three basic freedoms that many past societies took for granted: the freedom to move away, the freedom to disobey orders, and the freedom to reorganise social arrangements. Losing these, they argue, mattered more than the arrival of farming or cities. Their framework is debated, but it is a sharp diagnostic. For any group you belong to, ask how freely you could leave, refuse or rebuild it.",
+"thinker": "David Graeber and David Wengrow",
+"source": "The Dawn of Everything: A New History of Humanity",
+"sourceDetail": "David Graeber and David Wengrow, 2021, Farrar, Straus and Giroux",
+"tags": ["freedom", "power", "justice", "politics"]
+},
+{
+"id": "grn-057",
+"title": "The Barter Myth in Economics Textbooks",
+"body": "Textbooks often say money was invented to replace barter: I have fish, you have shoes, and trading was clumsy. David Graeber, an anthropologist, pointed out that researchers have found no clear example of an economy that ran on barter between neighbours. In many communities, people used credit and social obligation: you take now and owe later, tracked by memory and relationships. Barter tends to appear between strangers or after money collapses. Some economists dispute how far this undermines their models. Still, it reframes money as rooted in debt and trust, a social relationship rather than just a convenient object.",
+"thinker": "David Graeber",
+"source": "Debt: The First 5,000 Years",
+"sourceDetail": "David Graeber, 2011, Melville House",
+"tags": ["money", "society", "relationships", "knowledge"]
+},
+{
+"id": "grn-058",
+"title": "What If Nobody Deserves Anything?",
+"body": "We assume people freely choose their actions and so deserve praise or blame. Robert Sapolsky argues that every behaviour is the product of prior causes you did not choose: genes, hormones, childhood, culture, even what happened in your brain seconds earlier. Trace it back and there is no room for free will, he says. Most philosophers disagree, arguing free will can be compatible with causation, and the debate is far from settled. But his practical point stands on its own: when you learn more about someone's history, harsh blame tends to soften into understanding. Try extending that same curiosity before you condemn.",
+"thinker": "Robert Sapolsky",
+"source": "Determined: A Science of Life Without Free Will",
+"sourceDetail": "Robert M. Sapolsky, 2023, Penguin Press",
+"tags": ["freedom", "justice", "morality", "science"]
+},
+{
+"id": "grn-059",
+"title": "Explain Behaviour Across Every Timescale",
+"body": "When someone acts badly, we look for one cause: they are mean, they were provoked. Robert Sapolsky structures his book on behaviour around a better question: what happened one second before? Then seconds to minutes before (sights and smells), hours to days (hormones), years (adolescence, childhood), centuries (culture) and millennia (evolution). Each level adds a real cause. Using this ladder breaks the habit of single-factor explanations, whether for a colleague's outburst or your own bad habit. Before judging, walk up the timescales and ask what was shaping this, from the immediate trigger to the deep background.",
+"thinker": "Robert Sapolsky",
+"source": "Behave: The Biology of Humans at Our Best and Worst",
+"sourceDetail": "Robert M. Sapolsky, 2017, Penguin Press",
+"tags": ["science", "mind", "self-knowledge", "emotions"]
+},
+{
+"id": "grn-060",
+"title": "Your Opponents Weigh Different Moral Values",
+"body": "In political arguments, each side tends to believe the other is simply immoral. Jonathan Haidt's moral foundations theory suggests people draw on several moral intuitions, such as care, fairness, liberty, loyalty, authority and sanctity, and weight them differently. In his surveys, American liberals leaned heavily on care and fairness, while conservatives drew more evenly on all of them. The theory has critics, and the categories are simplifications. But it changes the question from 'why are they so bad?' to 'which values are they emphasising that I am discounting?' That shift makes disagreement more understandable without requiring you to switch sides.",
+"thinker": "Jonathan Haidt",
+"source": "The Righteous Mind: Why Good People Are Divided by Politics and Religion",
+"sourceDetail": "Jonathan Haidt, 2012, Pantheon Books",
+"tags": ["morality", "politics", "communication", "social-psychology"]
+},
+{
+"id": "grn-061",
+"title": "Morality Binds Groups and Blinds Them",
+"body": "We think of morality as what makes us good individuals. Haidt argues it also evolved to bind groups together, and that binding comes with blindness. Once a team, party or movement shares sacred values, members find it hard to see evidence against them and easy to see the other side as evil. He describes humans as partly 'groupish', able to lose themselves in a collective. This can create profound belonging and great cruelty. Use the insight on yourself: notice which beliefs feel sacred and are shared by everyone in your circle. Those are exactly the places where your judgment is least likely to be clear.",
+"thinker": "Jonathan Haidt",
+"source": "The Righteous Mind: Why Good People Are Divided by Politics and Religion",
+"sourceDetail": "Jonathan Haidt, 2012, Pantheon Books",
+"tags": ["morality", "identity", "cognitive-bias", "religion"]
+},
+{
+"id": "grn-062",
+"title": "Reason Evolved to Argue, Not to Find Truth",
+"body": "We picture reason as a private tool for discovering truth. Cognitive scientists Hugo Mercier and Dan Sperber argue it evolved mainly for social purposes: to justify ourselves and persuade others. That explains why we are lazy and biased when checking our own arguments but sharp at spotting flaws in other people's. Seen this way, confirmation bias is not a malfunction; it is a feature that works best in groups, where everyone critiques everyone else. The upshot: do not trust your solo reasoning on important matters. Put your ideas in front of people who disagree, because reason performs best in genuine argument.",
+"thinker": "Hugo Mercier and Dan Sperber",
+"source": "The Enigma of Reason",
+"sourceDetail": "Hugo Mercier and Dan Sperber, 2017, Harvard University Press",
+"tags": ["reason", "cognitive-bias", "communication", "logic"]
+},
+{
+"id": "grn-063",
+"title": "Two Visions Underlie Most Political Fights",
+"body": "Political arguments seem to be about specific policies. Thomas Sowell argued that many are really clashes between two underlying visions of human nature. The constrained vision sees people as fundamentally limited and self-interested, so it values tradition, incentives and trade-offs. The unconstrained vision sees human nature as improvable, so it favours deliberate reform and reasoned design. Sowell was himself associated with the constrained side, but he presented both sympathetically. Next time you argue, ask what each of you assumes about how good and knowledgeable people can be. The disagreement is often there, not in the facts.",
+"thinker": "Thomas Sowell",
+"source": "A Conflict of Visions: Ideological Origins of Political Struggles",
+"sourceDetail": "Thomas Sowell, 1987, William Morrow",
+"tags": ["politics", "society", "reason", "communication"]
+},
+{
+"id": "grn-064",
+"title": "There Are No Solutions, Only Trade-Offs",
+"body": "We talk about problems as if they had clean solutions. Sowell's blunt view was that, in most of social life, there are only trade-offs. Safer cars cost more. More thorough checks slow decisions. Any policy that helps one group carries costs somewhere else. Treating something as a 'solution' hides those costs and makes you surprised when they arrive. Use the trade-off frame on every big decision. Instead of asking 'does this fix it?', ask 'what are we giving up, who bears that cost, and is the exchange worth it?' This sounds pessimistic, but it leads to fewer disappointments and better choices.",
+"thinker": "Thomas Sowell",
+"source": "A Conflict of Visions: Ideological Origins of Political Struggles",
+"sourceDetail": "Thomas Sowell, 1987, William Morrow",
+"tags": ["decision-making", "reason", "politics", "money"]
+},
+{
+"id": "grn-065",
+"title": "Always Ask: And Then What?",
+"body": "Most proposals are judged by their immediate effects. Sowell called this stage-one thinking: rent control makes housing cheaper, so it is good. Stage-two thinking keeps going: what do landlords, builders and tenants do next? Perhaps less new housing gets built, and maintenance declines. Economists debate many specific cases, but the habit of asking 'and then what?' is the core of second-order thinking. Apply it to personal choices too: a shortcut at work, a white lie, a strict rule for your kids. The first consequence is often good. The second and third are where the real bill arrives.",
+"thinker": "Thomas Sowell",
+"source": "Applied Economics: Thinking Beyond Stage One",
+"sourceDetail": "Thomas Sowell, 2004, Basic Books",
+"tags": ["decision-making", "reason", "logic", "politics"]
+},
+{
+"id": "grn-066",
+"title": "The Madman Has Lost Everything but Reason",
+"body": "We assume madness means losing logic. G.K. Chesterton argued the opposite: the madman is often perfectly logical, trapped inside a small, airtight circle of reasoning. Someone convinced of a conspiracy can explain every fact as more evidence. What he lacks is not reason but proportion, humour and the willingness to let reality surprise him. Chesterton saw a sane mind as one that can hold mystery and contradiction. Use this as a self-check. When your explanation of a situation accounts for everything with nothing left over, and nobody can possibly prove you wrong, that is not strength. It may be a cage.",
+"thinker": "G. K. Chesterton",
+"source": "Orthodoxy",
+"sourceDetail": "G. K. Chesterton, 1908, John Lane (ch. 2, 'The Maniac')",
+"tags": ["reason", "logic", "humility", "mind"]
+},
+{
+"id": "grn-067",
+"title": "Give the Dead a Vote",
+"body": "Modern thinking treats tradition as the opposite of democracy: old rules imposed on the living. Chesterton flipped this. Tradition, he wrote, is democracy extended through time, giving votes to our ancestors, 'the democracy of the dead'. Refusing to consult them is a kind of snobbery toward people who merely happen to be dead. You need not accept his conservatism to use the idea. When you discard an old custom, ask what many generations of experience might have been encoding. Then weigh that inherited wisdom alongside your own fresh reasoning, rather than assuming the present is automatically wiser.",
+"thinker": "G. K. Chesterton",
+"source": "Orthodoxy",
+"sourceDetail": "G. K. Chesterton, 1908, John Lane (ch. 4, 'The Ethics of Elfland')",
+"tags": ["society", "humility", "politics", "knowledge"]
+},
+{
+"id": "grn-068",
+"title": "Your Age Decides Which Technology Feels Wrong",
+"body": "We believe our reactions to new technology are reasoned judgments. Douglas Adams offered a teasing set of rules. Anything in the world when you were born is normal and ordinary. Anything invented between ages fifteen and thirty-five is new, exciting and possibly a career. Anything invented after thirty-five is against the natural order of things. The joke lands because it is close to true: our sense of what is natural often tracks our birth year. Before condemning or celebrating a new technology, ask how much of your reaction is analysis and how much is simply your age.",
+"thinker": "Douglas Adams",
+"source": "The Salmon of Doubt: Hitchhiking the Galaxy One Last Time",
+"sourceDetail": "Douglas Adams, 2002, Macmillan",
+"tags": ["perception", "cognitive-bias", "humility", "self-knowledge"]
+},
+{
+"id": "grn-069",
+"title": "Find What Your Era Can't Say",
+"body": "Every era is sure its moral views are simply correct, and every past era looks embarrassingly wrong. Paul Graham asks: what can't we say now? Some ideas that are true, he argues, are probably considered heresies today, just as past truths once were. One method he suggests: imagine how people a century from now will view us, and look for statements that get people attacked rather than refuted. Graham advises thinking such thoughts freely but not necessarily saying them all aloud. The point is not to be provocative, but to keep your mind free of fashion.",
+"thinker": "Paul Graham",
+"source": "What You Can't Say",
+"sourceDetail": "Paul Graham, 2004, essay at paulgraham.com (also in Hackers & Painters, O'Reilly, 2004)",
+"tags": ["truth", "courage", "freedom", "society"]
+},
+{
+"id": "grn-070",
+"title": "Independent Minds Are Fastidious About Truth",
+"body": "We praise 'independent thinking' but rarely say what it is. Paul Graham describes three traits of independent-minded people. They are fastidious about truth, uncomfortable believing things they cannot check. They resist being told what to think. And they are curious, drawn to questions others have dismissed. Most people, he argues, are conventional-minded, adopting whatever views their peers hold, which works fine in many fields but fails where new ideas matter. You can strengthen these traits deliberately: keep a list of beliefs you hold only because people around you do, and spend time with others who question freely.",
+"thinker": "Paul Graham",
+"source": "How to Think for Yourself",
+"sourceDetail": "Paul Graham, 2020, essay at paulgraham.com",
+"tags": ["truth", "knowledge", "creativity", "freedom"]
+},
+{
+"id": "grn-071",
+"title": "Keep Your Identity Small",
+"body": "A strong identity seems like a good thing. Paul Graham noticed that discussions of religion and politics are uniquely unproductive, and suggested why: people treat those topics as part of their identity. Once an idea becomes part of who you are, arguments against it feel like personal attacks, and you stop thinking clearly. His advice is to let as few things into your identity as possible. You can still hold views and care about causes, but without fusing your self-worth to them. Try saying 'I currently think' instead of 'I am a'. The fewer labels you defend, the more freely you can change your mind.",
+"thinker": "Paul Graham",
+"source": "Keep Your Identity Small",
+"sourceDetail": "Paul Graham, 2009, essay at paulgraham.com",
+"tags": ["identity", "reason", "self-knowledge", "humility"]
+},
+{
+"id": "grn-072",
+"title": "The Opposite of a Good Idea Can Be Good",
+"body": "In physics, the opposite of a true law is false. Rory Sutherland points out that in human affairs, the opposite of a good idea is often another good idea. Cheap no-frills airlines thrive, and so do ultra-luxury ones. Big menus work, and tiny menus work. Because everyone tests the logical idea, the illogical one is often left untried, and it is where competitors are not looking. Sutherland argues businesses and governments over-trust logic in a world run by human psychology. When stuck, try deliberately reversing your best idea and ask whether that could also succeed. It often can.",
+"thinker": "Rory Sutherland",
+"source": "Alchemy: The Surprising Power of Ideas That Don't Make Sense",
+"sourceDetail": "Rory Sutherland, 2019, WH Allen",
+"tags": ["creativity", "decision-making", "persuasion", "logic"]
+},
+{
+"id": "grn-073",
+"title": "Make the Journey Better, Not Faster",
+"body": "To improve a train service, engineers think speed. Sutherland notes that a vast sum was spent to cut the Eurostar journey between London and Paris by around forty minutes. For a fraction of the cost, he jokes, you could hire supermodels to serve free champagne, and passengers would ask for the train to be slowed down. The serious point: experience is psychological, not just physical. Waiting with Wi-Fi, a view or information feels shorter than idle waiting. Before throwing resources at the measurable dimension, ask whether changing how the experience feels would solve the problem more cheaply.",
+"thinker": "Rory Sutherland",
+"source": "Alchemy: The Surprising Power of Ideas That Don't Make Sense",
+"sourceDetail": "Rory Sutherland, 2019, WH Allen",
+"tags": ["perception", "creativity", "decision-making", "happiness-science"]
+},
+{
+"id": "grn-074",
+"title": "Waste Can Be a Message of Trust",
+"body": "Efficiency experts see costly gestures as waste: expensive packaging, lavish advertising, hand-written invitations. Sutherland, drawing on signalling theory from biology and economics, argues that their cost is the point. A peacock's tail proves fitness because it is expensive to grow. Spending money on ads signals a firm believes in its product enough to invest; taking time over a handwritten note signals care no email can fake. Strip out every costly signal in the name of logic and you may destroy trust. Ask which of your 'inefficiencies' actually communicate commitment, and protect those.",
+"thinker": "Rory Sutherland",
+"source": "Alchemy: The Surprising Power of Ideas That Don't Make Sense",
+"sourceDetail": "Rory Sutherland, 2019, WH Allen",
+"tags": ["communication", "persuasion", "relationships", "influence"]
+},
+{
+"id": "grn-075",
+"title": "Small Growth Rates Are Huge Moral Stakes",
+"body": "A difference between one and two percent annual growth sounds trivial. Tyler Cowen argues it is one of the most important moral questions there is. Compounded over a century, the higher rate leaves people dramatically richer, healthier and freer, and a society that is much richer can better afford to help the poor and protect the environment. So we should care more about the distant future and less about short-term redistribution debates. Critics question whether growth translates into wellbeing and whether it can continue sustainably. But the core point, that compounding turns small annual choices into enormous long-run gaps, applies to habits as well as economies.",
+"thinker": "Tyler Cowen",
+"source": "Stubborn Attachments: A Vision for a Society of Free, Prosperous, and Responsible Individuals",
+"sourceDetail": "Tyler Cowen, 2018, Stripe Press",
+"tags": ["ethics", "money", "society", "decision-making"]
+},
+{
+"id": "grn-076",
+"title": "Aim Indirectly to Hit Your Target",
+"body": "The direct route seems obvious: if you want profit, maximise profit; if you want happiness, pursue happiness. Economist John Kay argues that complex goals are often best reached obliquely. He describes how the chemical company ICI thrived when its stated purpose was the responsible application of chemistry, then declined after it switched to an explicit focus on shareholder value. Happiness, similarly, tends to come from absorbing work and relationships, not from chasing happiness itself. When a goal keeps receding as you chase it, stop aiming at it head-on. Aim at something meaningful that tends to produce it as a by-product.",
+"thinker": "John Kay",
+"source": "Obliquity: Why Our Goals Are Best Achieved Indirectly",
+"sourceDetail": "John Kay, 2010, Profile Books",
+"tags": ["meaning", "happiness", "decision-making", "work"]
+},
+{
+"id": "grn-077",
+"title": "Ask 'What Is Going On Here?' Instead of Guessing Odds",
+"body": "Modern decision-making loves probabilities: assign a number to every risk, then optimise. John Kay and Mervyn King, a former governor of the Bank of England, argue that many important situations involve radical uncertainty, where we cannot even list the possible outcomes, let alone their odds. Invented probabilities then create false precision. Their alternative is to start with a simpler question: what is going on here? Build a credible narrative, test it with others, choose robust options that work across many futures, and stay ready to adapt. Numbers have their place, but a made-up figure is not knowledge.",
+"thinker": "John Kay and Mervyn King",
+"source": "Radical Uncertainty: Decision-Making Beyond the Numbers",
+"sourceDetail": "John Kay and Mervyn King, 2020, W. W. Norton (UK: Bridge Street Press)",
+"tags": ["decision-making", "knowledge", "humility", "reason"]
+},
+{
+"id": "grn-078",
+"title": "Muddling Through Beats Grand Plans",
+"body": "We admire comprehensive plans: define all goals, list all options, pick the best. Political scientist Charles Lindblom argued that in complex situations this rational ideal is impossible, and pretending otherwise leads to disaster. Real administrators make small, incremental changes, compare a few options, see what happens and adjust. He called this 'muddling through' and argued it was a method, not a failure. Critics say incrementalism can be too timid when big change is needed. But for most personal and organisational problems, it is wise: take small, reversible steps, learn fast, and do not pretend you can foresee everything.",
+"thinker": "Charles E. Lindblom",
+"source": "The Science of 'Muddling Through'",
+"sourceDetail": "Charles E. Lindblom, 1959, Public Administration Review 19(2)",
+"tags": ["decision-making", "humility", "politics", "leadership"]
+},
+{
+"id": "grn-079",
+"title": "Freedom Can Feel Like a Burden",
+"body": "We assume everyone wants more freedom. Erich Fromm, writing as fascism spread across Europe, argued that freedom from traditional bonds of church, class and community leaves people isolated and anxious. If they lack the inner resources to use their freedom creatively, he argued, many will escape back into submission: to a strong leader, a rigid ideology, or automatic conformity with what everyone else does. Fromm's psychoanalytic history is debated, but the pattern is recognisable. When you feel adrift, notice the temptation to hand over your judgment to someone who sounds certain. The answer he proposed was love and meaningful work, not new chains.",
+"thinker": "Erich Fromm",
+"source": "Escape from Freedom",
+"sourceDetail": "Erich Fromm, 1941, Farrar & Rinehart",
+"tags": ["freedom", "existentialism", "politics", "meaning"]
+},
+{
+"id": "grn-080",
+"title": "Restate Their View Better Than They Can",
+"body": "In arguments, we usually attack the weakest version of the other side. Philosopher Daniel Dennett recommended rules he credited to psychologist Anatol Rapoport. First, restate your opponent's position so clearly and fairly that they say, 'Thanks, I wish I had put it that way.' Second, list points of agreement. Third, mention anything you learned from them. Only then may you offer criticism. This is now often called steelmanning. It makes opponents more willing to listen, and it forces you to discover whether you actually understand what you are rejecting. Try it in your next disagreement before you say a single critical word.",
+"thinker": "Daniel C. Dennett",
+"source": "Intuition Pumps and Other Tools for Thinking",
+"sourceDetail": "Daniel C. Dennett, 2013, W. W. Norton",
+"tags": ["communication", "reason", "humility", "persuasion"]
+},
+{
+"id": "grn-081",
+"title": "Strong Opinions, Weakly Held, Done Right",
+"body": "Futurist Paul Saffo popularised the advice 'strong opinions, weakly held'. He meant: form a clear hypothesis quickly, even with incomplete information, then actively look for evidence that proves you wrong, and abandon it when you find it. Without a strong opinion you have nothing to test; without holding it weakly you stop learning. The phrase is often misused as cover for loud confidence that never actually changes. Critics suggest attaching a probability instead, as in 'I'm about 70 percent sure'. Either way, the test is simple: when did you last drop one of your strong opinions because of new evidence?",
+"thinker": "Paul Saffo",
+"source": "Strong Opinions Weakly Held",
+"sourceDetail": "Paul Saffo, 2008, blog essay at saffo.com",
+"tags": ["decision-making", "humility", "truth", "reason"]
+},
+{
+"id": "grn-082",
+"title": "Calculate Your Idiot Index",
+"body": "We usually accept a product's price as roughly what it must cost. Walter Isaacson describes Elon Musk's 'idiot index': the ratio of a component's total cost to the cost of its raw materials. If a part costs a thousand dollars but contains ten dollars of metal, the index is a hundred, and something in the design or process is probably foolish. It is a crude, first-principles tool, and Musk's management style has many critics. But the question is portable. For any expensive thing, process or habit, ask what the fundamental ingredients cost, and where the gap between that and the final price comes from.",
+"thinker": "Walter Isaacson",
+"source": "Elon Musk",
+"sourceDetail": "Walter Isaacson, 2023, Simon & Schuster",
+"tags": ["reason", "money", "logic", "creativity"]
+},
+{
+"id": "grn-083",
+"title": "Copying the Winners Teaches the Wrong Lesson",
+"body": "Business books study successful companies and conclude that their bold strategies work. Organisational theorist Jerker Denrell showed mathematically how this misleads. Risky strategies produce both spectacular winners and spectacular failures. If you only sample firms that survived, risky behaviour looks like the secret of success, because the failures that used the same approach have vanished from view. This is not just armour-on-the-planes survivorship; it means management lessons can systematically reward the wrong traits. When you study winners, ask how many others did exactly the same things and lost, and what traits the failures shared with the famous successes.",
+"thinker": "Jerker Denrell",
+"source": "Vicarious Learning, Undersampling of Failure, and the Myths of Management",
+"sourceDetail": "Jerker Denrell, 2003, Organization Science 14(3)",
+"tags": ["cognitive-bias", "decision-making", "knowledge", "ambition"]
+},
+{
+"id": "grn-084",
+"title": "Life Is a Status Game You Can Choose",
+"body": "We like to think we are above status. Journalist Will Storr argues that humans are wired to seek it, and that much of what we call meaning comes from playing status games. He distinguishes three kinds: dominance games won by force or fear, virtue games won by being seen as dutiful and righteous, and success games won by competence. Virtue games, he warns, can become especially vicious. You cannot opt out of status entirely, but you can choose your games. Seek ones that reward real skill and generosity, and play several, so losing one does not feel like losing your whole worth.",
+"thinker": "Will Storr",
+"source": "The Status Game: On Social Position and How We Use It",
+"sourceDetail": "Will Storr, 2021, William Collins",
+"tags": ["ambition", "social-psychology", "identity", "power"]
+},
+{
+"id": "grn-085",
+"title": "The Coin Flip That Favoured Quitting",
+"body": "Persistence is celebrated, and quitting carries stigma. Economist Steven Levitt asked thousands of people facing hard decisions, such as leaving a job or ending a relationship, to let him flip a virtual coin for them. Heads meant make the change. People who got heads were more likely to change, and those who made a major change reported being substantially happier months later. The sample was self-selected, so it is not proof for everyone. But it suggests that when you are genuinely torn, the status quo often has an unfair advantage. If you have been agonising for months, the bias is probably toward staying.",
+"thinker": "Steven D. Levitt",
+"source": "Heads or Tails: The Impact of a Coin Toss on Major Life Decisions and Subsequent Happiness",
+"sourceDetail": "Steven D. Levitt, 2021, The Review of Economic Studies 88(1)",
+"tags": ["decision-making", "happiness-science", "courage", "cognitive-bias"]
+},
+{
+"id": "grn-086",
+"title": "Clock Time Is Only One Way to Live",
+"body": "Many of us treat the clock as the natural way to organise a day. Social psychologist Robert Levine, comparing cultures, contrasts clock time with event time. In clock-time cultures, a meeting ends because it is three o'clock. In event-time cultures, it ends when the conversation is finished, and lateness carries little stigma. Levine measured the pace of life across cities and found big differences in walking speed and punctuality. Neither system is simply better. But knowing the alternative exists is freeing. Try running some parts of your life, like a meal with friends or a creative session, on event time instead of the clock.",
+"thinker": "Robert Levine",
+"source": "A Geography of Time: The Temporal Misadventures of a Social Psychologist",
+"sourceDetail": "Robert Levine, 1997, Basic Books",
+"tags": ["perception", "society", "happiness", "relationships"]
+},
+{
+"id": "grn-087",
+"title": "Wilderness Is Partly a Human Invention",
+"body": "We picture wilderness as nature untouched by humans, the purest thing left. Historian William Cronon argued that this idea is itself a cultural creation, shaped by Romantic ideals of the sublime. Places like Yosemite were treated as pristine after their Indigenous inhabitants, who had shaped those landscapes for centuries, were removed. Cronon still valued wild places; his worry was that worshipping a nature without people makes us neglect the nature we live in every day. Use his lens: care for the park, the street trees and the backyard, not just the distant, idealised mountains.",
+"thinker": "William Cronon",
+"source": "The Trouble with Wilderness; or, Getting Back to the Wrong Nature",
+"sourceDetail": "William Cronon, 1995, in Uncommon Ground: Rethinking the Human Place in Nature, W. W. Norton",
+"tags": ["perception", "beauty", "society", "ethics"]
+},
+{
+"id": "grn-088",
+"title": "History Was Not Heading Toward You",
+"body": "It is natural to read history as a story of steady progress leading to our own values. Historian Herbert Butterfield called this the Whig interpretation: judging the past by how well it anticipated the present, sorting historical figures into heroes who pushed toward us and villains who stood in the way. This distorts how people actually thought and what they were trying to do. It also flatters us, implying our era is the destination. Read history to understand the past on its own terms, and remember that future historians may judge your certainties just as anachronistically.",
+"thinker": "Herbert Butterfield",
+"source": "The Whig Interpretation of History",
+"sourceDetail": "Herbert Butterfield, 1931, G. Bell and Sons",
+"tags": ["knowledge", "humility", "truth", "cognitive-bias"]
+},
+{
+"id": "grn-089",
+"title": "City Dwellers May Be Greener Than Nature Lovers",
+"body": "Living close to nature feels like the environmentally virtuous choice. Economist Edward Glaeser argues the reverse: dense cities are often greener. Apartment dwellers who walk and use transit typically use far less energy than suburban or rural households who drive everywhere and heat large homes. He opens a chapter with Thoreau, who accidentally set fire to around three hundred acres of woods near Concord. Spreading people out across the landscape can harm the nature they love. Glaeser's pro-density view has critics on housing and inequality. But it shows that feeling closer to nature and protecting it are not the same thing.",
+"thinker": "Edward Glaeser",
+"source": "Triumph of the City: How Our Greatest Invention Makes Us Richer, Smarter, Greener, Healthier, and Happier",
+"sourceDetail": "Edward Glaeser, 2011, Penguin Press",
+"tags": ["society", "ethics", "perception", "science"]
+},
+{
+"id": "grn-090",
+"title": "Three Arguments Used Against Every Reform",
+"body": "Economist Albert Hirschman noticed that opponents of reform have used the same three arguments for centuries. Perversity: the change will backfire and produce the opposite of what it intends. Futility: it will change nothing. Jeopardy: it will endanger some precious earlier achievement. Hirschman showed these patterns recurring from the French Revolution to the welfare state. Crucially, he also identified mirror-image arguments used by progressives, such as claiming that history is on their side. Each argument is sometimes correct. The value is in spotting them as rhetorical moves, so you can ask for evidence rather than being swayed by a familiar script.",
+"thinker": "Albert O. Hirschman",
+"source": "The Rhetoric of Reaction: Perversity, Futility, Jeopardy",
+"sourceDetail": "Albert O. Hirschman, 1991, Belknap Press of Harvard University Press",
+"tags": ["persuasion", "politics", "logic", "reason"]
+},
+{
+"id": "grn-091",
+"title": "Underestimating Difficulty Can Be a Gift",
+"body": "We usually treat underestimating a project as a mistake. Albert Hirschman proposed the 'hiding hand': we tend to underestimate difficulties, but we also underestimate our own creativity in solving them. If we saw every obstacle in advance, we might never start. Ignorance gets us committed, and ingenuity bails us out. Hirschman drew this from development projects he studied. Later research by Bent Flyvbjerg and Cass Sunstein challenged it, arguing that most large projects do not turn out well and the 'hiding hand' is often malevolent. Use it cautiously: it can justify starting, but only for projects where a setback would not ruin you.",
+"thinker": "Albert O. Hirschman",
+"source": "The Principle of the Hiding Hand",
+"sourceDetail": "Albert O. Hirschman, 1967, The Public Interest 6 (adapted from Development Projects Observed, Brookings Institution)",
+"tags": ["creativity", "courage", "decision-making", "resilience"]
+},
+{
+"id": "grn-092",
+"title": "Bullshit Is Worse Than Lying",
+"body": "Liars seem like the greatest enemies of truth. Philosopher Harry Frankfurt argued that bullshitters may be worse. A liar must know the truth in order to hide it, so he still respects it. A bullshitter does not care whether what he says is true or false; he cares only about the impression he makes. That indifference, multiplied across advertising, politics and casual talk, wears down a culture's concern for truth itself. Frankfurt also noted that we are pushed into bullshit whenever we must speak on topics we do not know. Sometimes the most honest move is simply to have no opinion.",
+"thinker": "Harry G. Frankfurt",
+"source": "On Bullshit",
+"sourceDetail": "Harry G. Frankfurt, 2005, Princeton University Press (essay first published 1986, Raritan)",
+"tags": ["truth", "language", "communication", "ethics"]
+},
+{
+"id": "grn-093",
+"title": "Knowing Less Can Make You Guess Better",
+"body": "More information should always improve judgment. Psychologist Gerd Gigerenzer studies cases where less is more. In one study, American students were asked which city is larger, San Diego or San Antonio. Germans, many of whom had only heard of San Diego, did better than Americans who knew both. Simply picking the recognised city worked, because recognition correlates with size. Gigerenzer argues simple rules of thumb often beat complex analysis in uncertain environments, where extra detail mostly adds noise. This has limits, but it reframes intuition. In a messy, unpredictable situation, a simple rule may serve you better than an elaborate model.",
+"thinker": "Gerd Gigerenzer",
+"source": "Gut Feelings: The Intelligence of the Unconscious",
+"sourceDetail": "Gerd Gigerenzer, 2007, Viking",
+"tags": ["decision-making", "mind", "knowledge", "reason"]
+},
+{
+"id": "grn-094",
+"title": "Revolutions Often Follow Improvement",
+"body": "We expect uprisings when conditions are at their worst. Alexis de Tocqueville noticed that the French Revolution broke out in regions where life had been improving, and argued that a bad government is often most endangered when it begins to reform. Once people see that change is possible, grievances that were once tolerated suddenly feel intolerable. Later scholars debated how general this is, but it captures a real psychology: rising expectations can outrun real gains. In relationships, teams and countries, improvement can increase discontent, not reduce it. Manage expectations along with conditions, and do not assume that progress buys gratitude.",
+"thinker": "Alexis de Tocqueville",
+"source": "The Old Regime and the Revolution",
+"sourceDetail": "Alexis de Tocqueville, 1856 (French: L'Ancien Régime et la Révolution)",
+"tags": ["politics", "emotions", "society", "power"]
+},
+{
+"id": "grn-095",
+"title": "The Old Technologies Still Run the World",
+"body": "Histories of technology focus on invention: the newest machines, the latest breakthroughs. Historian David Edgerton argues we should look at technologies in use. By that measure, the twentieth century belonged as much to the bicycle, corrugated iron, the sewing machine and the horse as to rockets and nuclear power. Nazi Germany's army in the Second World War still relied heavily on horses. Old technologies persist, adapt and often matter more than new ones. Apply this to your own forecasts: the future will be mostly made of what already exists, used in new ways, rather than of what is being hyped.",
+"thinker": "David Edgerton",
+"source": "The Shock of the Old: Technology and Global History since 1900",
+"sourceDetail": "David Edgerton, 2006, Profile Books",
+"tags": ["knowledge", "society", "perception", "science"]
+},
+{
+"id": "grn-096",
+"title": "Complexity Eventually Stops Paying Off",
+"body": "We assume civilisations collapse because of invaders, droughts or decadence. Archaeologist Joseph Tainter offered a more economic explanation. Societies solve problems by adding complexity: more bureaucracy, more specialists, more rules. At first this pays off handsomely, but each extra layer delivers less benefit at more cost. Eventually, complexity becomes a burden people stop supporting, and simplification, sometimes called collapse, becomes the rational response. His model is debated, but it applies widely. Watch for organisations, including your own life, where every problem is met by adding another layer. Sometimes progress means subtracting.",
+"thinker": "Joseph A. Tainter",
+"source": "The Collapse of Complex Societies",
+"sourceDetail": "Joseph A. Tainter, 1988, Cambridge University Press",
+"tags": ["society", "politics", "decision-making", "resilience"]
+},
+{
+"id": "grn-097",
+"title": "Much Spending Is a Display, Not a Need",
+"body": "We assume people buy things because they are useful. Thorstein Veblen argued that much consumption is really display: conspicuous consumption and conspicuous leisure that signal status by showing you can afford to waste. Hand-made silver spoons, idle hours and manicured lawns announce rank precisely because they are expensive and impractical. Veblen also noted that the pressure trickles down, as each class imitates the one above. Over a century later, his lens still explains a great deal. Before a purchase, ask who it is really for: you, or an imagined audience? Removing the audience often removes the want.",
+"thinker": "Thorstein Veblen",
+"source": "The Theory of the Leisure Class: An Economic Study of Institutions",
+"sourceDetail": "Thorstein Veblen, 1899, Macmillan",
+"tags": ["money", "social-psychology", "ambition", "society"]
+},
+{
+"id": "grn-098",
+"title": "Information Consumes Attention",
+"body": "We treat information as pure gain: more data, more knowledge. Economist and Nobel laureate Herbert Simon pointed out in 1971 that information consumes something: the attention of its recipients. A wealth of information therefore creates a poverty of attention, and the scarce resource becomes the ability to choose what to ignore. He was writing before email and smartphones, which makes the observation look prophetic. The flip for daily life is to stop asking how to get more information and start asking how to filter it. Good systems, and good minds, are defined less by what they take in than by what they leave out.",
+"thinker": "Herbert A. Simon",
+"source": "Designing Organizations for an Information-Rich World",
+"sourceDetail": "Herbert A. Simon, 1971, in Computers, Communications, and the Public Interest, ed. Martin Greenberger, Johns Hopkins Press",
+"tags": ["mind", "knowledge", "decision-making", "productivity"]
+},
+{
+"id": "grn-099",
+"title": "Stale Phrases Do Your Thinking for You",
+"body": "We assume we think first and then put thoughts into words. George Orwell argued the influence runs both ways: sloppy language makes sloppy thinking easier. Ready-made phrases and fashionable jargon assemble themselves, saving you the effort of deciding what you mean, and they are perfect for hiding ugly facts. Political speech, he wrote, often consists of euphemism and cloudy vagueness, because plain words would reveal what is really being defended. Orwell's practical rules still help: cut unnecessary words, prefer the short and concrete, and never use a metaphor you are used to seeing in print. Clearer sentences force clearer thought.",
+"thinker": "George Orwell",
+"source": "Politics and the English Language",
+"sourceDetail": "George Orwell, 1946, Horizon",
+"tags": ["language", "truth", "communication", "politics"]
+},
+{
+"id": "grn-100",
+"title": "The Washing Machine Beat the Internet",
+"body": "The internet is often called the most transformative invention of our time. Economist Ha-Joon Chang argues that the washing machine and other household appliances changed the world more. By slashing the hours of domestic labour, they helped bring large numbers of women into paid work and reshaped family life and the economy. We overrate recent, visible technologies and underrate older ones that have become invisible. Economists debate how to measure such impacts, but the habit of comparison is valuable. When you hear that something is revolutionary, ask what it really changes in daily hours and lives, and compare it with what came before.",
+"thinker": "Ha-Joon Chang",
+"source": "23 Things They Don't Tell You About Capitalism",
+"sourceDetail": "Ha-Joon Chang, 2010, Allen Lane (Thing 4)",
+"tags": ["society", "work", "perception", "money"]
+}
+]
