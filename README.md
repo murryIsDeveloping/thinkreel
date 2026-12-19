@@ -87,7 +87,10 @@ Tags have to come from the allowed list in `scripts/build-data.ps1`. A fixed voc
 - **Bookmark**: an extra +0.6 to each tag.
 - A post's score is the sum of its tag weights ÷ √(number of tags), plus its thinker's weight.
 - After your first 3 swipes, the next card is drawn with weighted random (softmax) sampling, so higher-scoring ideas come up more often but the feed never locks into one rut. 20% of cards are picked at random to keep things fresh.
-- A card chosen because of your taste shows a "Because you like #tag" label.
+- Tags that showed up a lot in your last 15 swipes are damped a little, so the feed rotates between the things you like instead of drilling into one.
+- A card chosen because of your taste shows a "Because you like #tag" label. A random pick shows "Something different".
+- **For you / Random** switch (top of Discover): Random ignores your taste completely and shows anything. Your swipes still train the feed, so a stint in Random is a good way to widen what "For you" shows you.
+- **Books & studies / Thinkers you might like** (Taste tab): each book and thinker is ranked by how well its ideas match your tag weights, boosted by ideas from it you've liked. Tap one to swipe just its ideas.
 
 All state (taste, history and bookmarks) is saved in your browser's `localStorage`. Clearing site data resets it.
 

@@ -31,6 +31,10 @@
     <main>
       <!-- DISCOVER -->
       <section class="view" id="view-discover">
+        <div class="mode-switch" role="group" aria-label="Feed mode">
+          <button data-mode="curated" title="Ideas picked from what you like">For you</button>
+          <button data-mode="random" title="Anything, at random: good for breaking out of a rut">Random</button>
+        </div>
         <div class="deck" id="deck"></div>
         <div class="empty" id="deckEmpty" hidden>
           <p class="empty-title">You've seen everything here.</p>
@@ -77,6 +81,7 @@
         <p class="muted">What your swipes have taught the feed. Liked tags get shown more; passed ones less.</p>
         <div class="stats" id="stats"></div>
         <div class="bars" id="tasteBars"></div>
+        <div id="recs"></div>
         <h3 class="section-label">Liked ideas</h3>
         <div class="list" id="likedList"></div>
         <button class="btn btn-ghost" id="resetTaste">Reset my taste &amp; history</button>

@@ -14,7 +14,10 @@ $allowed = @('ethics','virtue','happiness','meaning','mortality','freedom','know
   'parenting','child-development','family','teenagers','play','physics','cosmos','mathematics','chemistry',
   'biology','evolution','neuroscience','medicine','health','sleep','nutrition','aging','history','civilization',
   'economics','game-theory','systems-thinking','technology','art','music','design','storytelling','writing',
-  'anthropology','culture','nature','animals','ecology','risk','cities')
+  'anthropology','culture','nature','animals','ecology','risk','cities',
+  # round 5: more variety
+  'humor','marriage','thought-experiments','paradox','food','everyday-life','sport','mastery','games',
+  'ai','future','internet','finance','adventure','survival','travel','inventions','ocean')
 $allowedSet = [System.Collections.Generic.HashSet[string]]::new([string[]]$allowed)
 
 $posts    = [System.Collections.Generic.List[object]]::new()

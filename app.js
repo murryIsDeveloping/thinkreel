@@ -15,6 +15,7 @@
     passed: [],
     saved: [],       // bookmarks, newest first
     history: [],     // [{id, action}] for undo
+    mode: "curated", // "curated" (learns your taste) or "random" (explore anything)
   });
   let S = load();
   function load() {
@@ -52,26 +53,44 @@
   }
 
   // ---------- deck selection ----------
-  let filter = null; // {type:'tag'|'thinker', value}
+  let filter = null; // {type:'tag'|'thinker'|'source', value}
   const matchesFilter = p =>
-    !filter || (filter.type === "tag" ? p.tags.includes(filter.value) : p.thinker === filter.value);
+    !filter ||
+    (filter.type === "tag" ? p.tags.includes(filter.value)
+      : filter.type === "source" ? p.source === filter.value
+      : p.thinker === filter.value);
 
   function candidates() {
     const seen = new Set(S.seen);
     return POSTS.filter(p => !seen.has(p.id) && matchesFilter(p));
   }
 
-  const EXPLORE_RATE = 0.2;
+  const EXPLORE_RATE = 0.2, FATIGUE = 0.25, RECENT = 15;
+  function recentTagCounts() {
+    const counts = {};
+    for (const id of S.seen.slice(-RECENT)) {
+      const p = BY_ID.get(id);
+      if (p) for (const t of p.tags) counts[t] = (counts[t] || 0) + 1;
+    }
+    return counts;
+  }
   function pickNext(exclude) {
     const pool = candidates().filter(p => !exclude.has(p.id));
     if (!pool.length) return null;
     const learned = S.liked.length + S.passed.length >= 3;
-    if (!learned || Math.random() < EXPLORE_RATE) {
-      return { post: pool[(Math.random() * pool.length) | 0], reason: null };
-    }
+    const randomPick = () => pool[(Math.random() * pool.length) | 0];
+    // Random mode: anything goes. Swipes still teach your taste for when you switch back.
+    if (S.mode === "random" || !learned) return { post: randomPick(), reason: null };
+    if (Math.random() < EXPLORE_RATE) return { post: randomPick(), reason: "new" };
     // Softmax sampling over scores: favours similar ideas but never fully deterministic.
+    // Tags you've just seen a lot of are damped so the feed doesn't get stuck on one path.
     const TEMP = 1.2;
-    const scored = pool.map(p => [p, score(p)]);
+    const fatigue = recentTagCounts();
+    const scored = pool.map(p => {
+      let f = 0;
+      for (const t of p.tags) f += fatigue[t] || 0;
+      return [p, score(p) - FATIGUE * f / Math.sqrt(p.tags.length || 1)];
+    });
     const max = Math.max(...scored.map(x => x[1]));
     let total = 0;
     const ws = scored.map(([p, s]) => { const w = Math.exp((s - max) / TEMP); total += w; return w; });
@@ -129,7 +148,8 @@
       <div class="stamp stamp-pass">PASS</div>
       <div class="card-top">
         <span class="thinker">${esc(p.thinker)}</span>
-        ${item.reason ? `<span class="reason">Because you like #${esc(item.reason)}</span>` : ""}
+        ${item.reason === "new" ? `<span class="reason reason-new">Something different</span>`
+          : item.reason ? `<span class="reason">Because you like #${esc(item.reason)}</span>` : ""}
       </div>
       <h2>${esc(p.title)}</h2>
       <div class="card-body"><p>${esc(p.body)}</p></div>
@@ -257,14 +277,88 @@
     filter = f;
     const box = $("#deckFilter");
     box.hidden = !f;
-    if (f) $("#deckFilterLabel").textContent = f.type === "tag" ? `#${f.value}` : f.value;
+    const label = f ? (f.type === "tag" ? `#${f.value}` : f.value) : "";
+    if (f) $("#deckFilterLabel").textContent = label;
     current = next = null;
     fillDeck();
     showView("discover");
     if (f) {
       const n = candidates().length;
-      toast(n ? `${n} unseen ideas in ${f.type === "tag" ? "#" + f.value : f.value}` : "You've seen all of these");
+      toast(n ? `${n} unseen ideas in ${label}` : "You've seen all of these");
     }
+  }
+
+  // ---------- feed mode ----------
+  function setMode(mode) {
+    if (mode === S.mode) return;
+    S.mode = mode; save();
+    renderMode();
+    current = next = null;
+    fillDeck();
+    toast(mode === "random" ? "Random: anything goes. Your swipes still count." : "For you: picked from your taste");
+  }
+  function renderMode() {
+    document.querySelectorAll("[data-mode]").forEach(b => {
+      const on = b.dataset.mode === S.mode;
+      b.classList.toggle("on", on);
+      b.setAttribute("aria-pressed", on);
+    });
+  }
+
+  // ---------- books & thinkers you might like ----------
+  // Rank each book (and thinker) by how well its ideas match your learned taste.
+  function recommend(keyOf, limit) {
+    const groups = new Map();
+    for (const p of POSTS) {
+      const k = keyOf(p);
+      if (!k || k === "Unknown") continue;
+      if (!groups.has(k)) groups.set(k, []);
+      groups.get(k).push(p);
+    }
+    const liked = new Set(S.liked), passed = new Set(S.passed);
+    const out = [];
+    for (const [k, ps] of groups) {
+      let sum = 0, nl = 0, np = 0;
+      const tagSum = {};
+      for (const p of ps) {
+        sum += score(p);
+        if (liked.has(p.id)) nl++;
+        if (passed.has(p.id)) np++;
+        for (const t of p.tags) tagSum[t] = (tagSum[t] || 0) + (S.tagW[t] || 0);
+      }
+      if (np > nl && np >= 2) continue; // you've mostly passed on this one
+      // Average match, nudged up by ideas you liked and slightly toward bigger groups.
+      const s = (sum / ps.length) * (ps.length / (ps.length + 0.5)) + 0.6 * nl - 0.3 * np;
+      if (s <= 0) continue;
+      const why = Object.entries(tagSum).filter(e => e[1] > 0).sort((a, b) => b[1] - a[1])[0];
+      out.push({ key: k, posts: ps, liked: nl, score: s, why: why && why[0] });
+    }
+    return out.sort((a, b) => b.score - a.score).slice(0, limit);
+  }
+
+  function renderRecs() {
+    const box = $("#recs");
+    if (S.liked.length < 3) {
+      box.innerHTML = `<p class="muted">Like a few more ideas and book and thinker suggestions will show up here.</p>`;
+      return;
+    }
+    const books = recommend(p => p.source, 8);
+    const thinkers = recommend(p => p.thinker, 12);
+    const unseen = new Set(S.seen);
+    box.innerHTML = `
+      <h3 class="section-label">Books &amp; studies you might like</h3>
+      <div class="list">${books.map(b => {
+        const left = b.posts.filter(p => !unseen.has(p.id)).length;
+        return `<div class="row rec" data-filter-source="${esc(b.key)}" role="button" tabindex="0">
+          <div class="row-title">${esc(b.key)}</div>
+          <div class="row-meta">${esc(b.posts[0].thinker)} · ${b.posts.length} idea${b.posts.length > 1 ? "s" : ""}${
+            b.liked ? ` · ${b.liked} liked` : ""}${left ? ` · ${left} unseen` : ""}${b.why ? ` · #${esc(b.why)}` : ""}</div>
+        </div>`;
+      }).join("") || `<p class="muted">No strong matches yet.</p>`}</div>
+      <h3 class="section-label">Thinkers you might like</h3>
+      <div class="tag-cloud">${thinkers.map(t =>
+        `<button class="pill" data-filter-thinker="${esc(t.key)}">${esc(t.key)}<small>${t.posts.length}</small></button>`).join("")
+        || `<span class="muted">No strong matches yet.</span>`}</div>`;
   }
 
   // ---------- lists / modal ----------
@@ -359,6 +453,7 @@
       </div>`).join("") : `<p class="muted">Swipe a few ideas and your taste will show up here.</p>`;
     const liked = [...S.liked].reverse().map(id => BY_ID.get(id)).filter(Boolean).slice(0, 50);
     $("#likedList").innerHTML = liked.map(rowHTML).join("") || `<p class="muted">No likes yet.</p>`;
+    renderRecs();
   }
 
   // ---------- views ----------
@@ -424,6 +519,10 @@
     if (ft) { setFilter({ type: "tag", value: ft.dataset.filterTag }); return; }
     const fth = e.target.closest("[data-filter-thinker]");
     if (fth) { setFilter({ type: "thinker", value: fth.dataset.filterThinker }); return; }
+    const fs = e.target.closest("[data-filter-source]");
+    if (fs) { setFilter({ type: "source", value: fs.dataset.filterSource }); return; }
+    const md = e.target.closest("[data-mode]");
+    if (md) { setMode(md.dataset.mode); return; }
     const row = e.target.closest("[data-open]");
     if (row) { openPost(row.dataset.open); return; }
     if (e.target.closest("[data-close]")) closeModal();
@@ -445,6 +544,7 @@
     return;
   }
   updateSavedCount();
+  renderMode();
   showView.current = "discover";
   fillDeck();
 

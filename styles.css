@@ -219,3 +219,17 @@ main { flex: 1; min-height: 0; position: relative; }
   .app { padding-top: 10px; }
   .deck { max-height: 640px; }
 }
+
+/* feed mode switch */
+.mode-switch {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 4px; align-self: center;
+  background: var(--panel); border: 1px solid var(--line); border-radius: 99px; padding: 3px;
+  width: min(260px, 100%); margin: 2px 0 6px;
+}
+.mode-switch button {
+  border: 0; background: none; color: var(--muted); padding: 6px 10px; border-radius: 99px;
+  font-size: 13px; font-weight: 600;
+}
+.mode-switch button.on { background: var(--accent); color: #1d1b22; }
+.reason-new { color: #2f5b8f; background: #dbe8f8; }
+.rec { padding-right: 16px; cursor: pointer; }
