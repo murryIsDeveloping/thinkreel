@@ -28,3 +28,27 @@ pst-054
 # round-2 duplicates of existing ideas
 prd-075
 wrk-041
+# round-5 cross-set duplicates (same idea, different titles)
+adv-072
+adv-130
+wrd-001
+wrd-011
+won-146
+won-133
+won-128
+won-114
+won-061
+evd-111
+evd-112
+mny-118
+mny-119
+mny-140
+fut-013
+fut-017
+fut-019
+fut-148
+thx-073
+thx-074
+thx-080
+thx-092
+lov-109

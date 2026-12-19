@@ -17,7 +17,9 @@ $allowed = @('ethics','virtue','happiness','meaning','mortality','freedom','know
   'anthropology','culture','nature','animals','ecology','risk','cities',
   # round 5: more variety
   'humor','marriage','thought-experiments','paradox','food','everyday-life','sport','mastery','games',
-  'ai','future','internet','finance','adventure','survival','travel','inventions','ocean')
+  'ai','future','internet','finance','adventure','survival','travel','inventions','ocean',
+  # round 6: literature, stories, open questions
+  'literature','mythology','mystery','psychology')
 $allowedSet = [System.Collections.Generic.HashSet[string]]::new([string[]]$allowed)
 
 $posts    = [System.Collections.Generic.List[object]]::new()

@@ -1,0 +1,1952 @@
+[
+    {
+        "id":  "thx-001",
+        "title":  "The Runaway Tram That Started It All",
+        "body":  "In 1967 the Oxford philosopher Philippa Foot wrote a short paper about abortion and, almost in passing, invented the most famous puzzle in ethics. A tram driver\u0027s brakes fail. Ahead, five workers are on the track. He can steer onto a side track where only one person stands. Most people say he should turn. Foot then compared it to a judge who could stop a riot that would kill five by framing and executing one innocent man. Same numbers, yet almost everyone says the judge must not do it. Foot\u0027s point was that the difference between killing and letting die, or between what we do and what we allow, carries real moral weight. Ask a friend: if the numbers are the same, what exactly makes the judge\u0027s choice feel so much worse?",
+        "thinker":  "Philippa Foot",
+        "source":  "The Problem of Abortion and the Doctrine of the Double Effect",
+        "sourceDetail":  "Philippa Foot, Oxford Review, 1967",
+        "tags":  [
+                     "thought-experiments",
+                     "ethics",
+                     "morality"
+                 ]
+    },
+    {
+        "id":  "thx-002",
+        "title":  "Would You Push the Stranger?",
+        "body":  "Judith Jarvis Thomson gave Foot\u0027s tram puzzle its name, the trolley problem, and its most uncomfortable twist. This time you are on a footbridge above the track. Five people will die unless something heavy stops the trolley. Next to you leans a large man. Push him and his body will stop it. One dies, five live, exactly as when you pull a switch. Yet in surveys most people who would pull the switch refuse to push. Thomson asked what could justify the difference. Is it that you use the man as a tool? That you touch him? That his death is the means rather than a side effect? Ask a friend which answer they give, and then whether they can say why without simply restating the feeling.",
+        "thinker":  "Judith Jarvis Thomson",
+        "source":  "The Trolley Problem",
+        "sourceDetail":  "Judith Jarvis Thomson, Yale Law Journal, 1985",
+        "tags":  [
+                     "thought-experiments",
+                     "ethics",
+                     "morality"
+                 ]
+    },
+    {
+        "id":  "thx-003",
+        "title":  "The Philosopher Who Reversed Herself",
+        "body":  "For decades Judith Jarvis Thomson defended the common view that a bystander may pull the lever to divert a trolley from five people onto one. Then, in 2008, she published a paper saying she had been wrong. Her new test: would you be willing to divert the trolley onto yourself if you were the one on the side track? If you would not sacrifice yourself, she argued, you have no business sacrificing a stranger who never volunteered. The driver of the trolley is different, because he is already causing a death either way. It is rare for a famous thinker to publicly overturn her own signature argument. Ask a friend: should you ever impose a sacrifice on someone else that you would not accept for yourself?",
+        "thinker":  "Judith Jarvis Thomson",
+        "source":  "Turning the Trolley",
+        "sourceDetail":  "Judith Jarvis Thomson, Philosophy \u0026 Public Affairs, 2008",
+        "tags":  [
+                     "thought-experiments",
+                     "ethics",
+                     "humility"
+                 ]
+    },
+    {
+        "id":  "thx-004",
+        "title":  "Brain Scans of the Footbridge",
+        "body":  "In 2001 Joshua Greene and colleagues at Princeton put people in an fMRI scanner and gave them trolley dilemmas. When people considered personal, hands-on harm like pushing a man off a footbridge, brain areas linked to emotion lit up more strongly. Impersonal cases like flipping a switch looked more like cool calculation. Greene went on to argue that our gut refusal to push may be an alarm bell tuned for face-to-face violence, not a deep moral truth. Critics replied that emotion is not the enemy of good judgment, and some details of the early findings have been debated since. Still, it raises a question worth arguing over dinner: when your feelings and your arithmetic disagree, which one should you trust?",
+        "thinker":  "Joshua Greene",
+        "source":  "An fMRI Investigation of Emotional Engagement in Moral Judgment",
+        "sourceDetail":  "Joshua Greene, R. Brian Sommerville, Leigh Nystrom, John Darley and Jonathan Cohen, Science, 2001",
+        "tags":  [
+                     "neuroscience",
+                     "morality",
+                     "thought-experiments"
+                 ]
+    },
+    {
+        "id":  "thx-005",
+        "title":  "Forty Million Votes for Robot Drivers",
+        "body":  "MIT\u0027s Moral Machine website asked visitors to decide whom a self-driving car with failed brakes should spare: young or old, many or few, pedestrians or passengers, law-abiding or jaywalking. By 2018 it had gathered around 40 million decisions from people in over 200 countries and territories. Some preferences were nearly universal: spare humans over animals, more lives over fewer, the young over the old. But clusters of countries differed. Respondents in some East Asian countries showed a weaker preference for sparing the young than respondents in Western ones. The researchers stressed that the results describe opinions, not what is right. Ask a friend: should a car\u0027s ethics be set by popular vote, by philosophers, or by the driver who buys it?",
+        "thinker":  "Edmond Awad",
+        "source":  "The Moral Machine Experiment",
+        "sourceDetail":  "Edmond Awad, Sohan Dsouza, Richard Kim and colleagues, Nature, 2018",
+        "tags":  [
+                     "thought-experiments",
+                     "ai",
+                     "culture"
+                 ]
+    },
+    {
+        "id":  "thx-006",
+        "title":  "The Surgeon With Five Dying Patients",
+        "body":  "A brilliant transplant surgeon has five patients, each dying for want of a different organ. A healthy young man comes in for a checkup, and he is a perfect match for all five. If the surgeon quietly harvests his organs, one dies and five live. Almost nobody thinks this is acceptable, even people who happily pull the trolley lever. Judith Jarvis Thomson used this case in 1976 to show that simply counting lives cannot be the whole of morality. Something about rights, about what we may do to a person who has done nothing, pushes back. Ask a friend what the difference is between the surgeon and the lever puller, and whether a world where hospitals did this would be worse even by the numbers.",
+        "thinker":  "Judith Jarvis Thomson",
+        "source":  "Killing, Letting Die, and the Trolley Problem",
+        "sourceDetail":  "Judith Jarvis Thomson, The Monist, 1976",
+        "tags":  [
+                     "thought-experiments",
+                     "ethics",
+                     "medicine"
+                 ]
+    },
+    {
+        "id":  "thx-007",
+        "title":  "The Track That Loops Back",
+        "body":  "Here is a trolley twist that breaks a popular theory. You can divert the trolley onto a side track holding one heavy person. But the side track loops back to the main line, so if that person were not there, the trolley would circle round and kill the five anyway. Now his body stopping the trolley is the means of saving them, just like the man pushed off the footbridge. Yet many people still say diverting is fine. Judith Jarvis Thomson raised this loop case in 1985 to challenge the idea that the key difference is using someone as a means. If a bit of extra track changes nothing about the morality, what was doing the work? Ask a friend whether the loop makes them hesitate.",
+        "thinker":  "Judith Jarvis Thomson",
+        "source":  "The Trolley Problem",
+        "sourceDetail":  "Judith Jarvis Thomson, Yale Law Journal, 1985",
+        "tags":  [
+                     "thought-experiments",
+                     "morality",
+                     "logic"
+                 ]
+    },
+    {
+        "id":  "thx-008",
+        "title":  "Two Bombers, One Death Toll",
+        "body":  "Imagine two wartime pilots. The strategic bomber destroys a munitions factory, knowing civilians nearby will die as a side effect. The terror bomber kills civilians on purpose, to break the enemy\u0027s morale. Suppose the death toll is identical. Many people feel the first may be justified and the second is a war crime. This intuition sits behind the old doctrine of double effect, traced to Thomas Aquinas: foreseeing harm is different from intending it. Warren Quinn defended a careful version in 1989, while critics say it lets people off the hook with clever descriptions of their own intentions. Ask a friend: if the dead are equally dead, should it matter what was going on in the pilot\u0027s head?",
+        "thinker":  "Warren Quinn",
+        "source":  "Actions, Intentions, and Consequences: The Doctrine of Double Effect",
+        "sourceDetail":  "Warren Quinn, Philosophy \u0026 Public Affairs, 1989",
+        "tags":  [
+                     "ethics",
+                     "thought-experiments",
+                     "morality"
+                 ]
+    },
+    {
+        "id":  "thx-009",
+        "title":  "Should the Numbers Count?",
+        "body":  "You have a supply of a life-saving drug. Five people need one-fifth each to survive. A sixth person, David, needs all of it. Most people say: save the five. In 1977 John Taurek argued, shockingly, that you could flip a coin. His reason: no one experiences the combined loss of five deaths. Each of the five loses one life, and David loses one life. Suffering does not add up inside any single person, so why should the bigger group automatically win? Taurek said he would give each person an equal chance. Most philosophers reject his conclusion, but explaining exactly why is harder than it looks. Ask a friend: is there anyone who is harmed by the total, or only individuals harmed one at a time?",
+        "thinker":  "John Taurek",
+        "source":  "Should the Numbers Count?",
+        "sourceDetail":  "John M. Taurek, Philosophy \u0026 Public Affairs, 1977",
+        "tags":  [
+                     "ethics",
+                     "thought-experiments",
+                     "justice"
+                 ]
+    },
+    {
+        "id":  "thx-010",
+        "title":  "Smith Drowns Him, Jones Watches",
+        "body":  "In 1975 James Rachels wrote a short article in the New England Journal of Medicine that still stirs doctors. Smith will inherit a fortune if his six-year-old cousin dies, so he drowns the boy in the bath. Jones has the same motive, sneaks in to do the same, but the boy slips, hits his head and goes under, while Jones simply watches and does nothing. Is Jones any better than Smith? Rachels said no, and used this to argue that the medical line between killing a patient and letting one die is not morally deep in itself. His paper fed the long debate over euthanasia. Ask a friend: is there ever a real moral difference between doing harm and allowing it, when the motives are identical?",
+        "thinker":  "James Rachels",
+        "source":  "Active and Passive Euthanasia",
+        "sourceDetail":  "James Rachels, New England Journal of Medicine, 1975",
+        "tags":  [
+                     "thought-experiments",
+                     "ethics",
+                     "medicine"
+                 ]
+    },
+    {
+        "id":  "thx-011",
+        "title":  "The Survival Lottery",
+        "body":  "In 1975 the British philosopher John Harris proposed a deliberately disturbing scheme. Everyone gets a lottery number. When two or more people need organs to live, a number is drawn and that healthy person is killed painlessly, their organs saving several others. Harris argued that, if transplants were reliable, this would save more lives than it costs, and everyone\u0027s overall chance of living would rise. So why do we refuse? Is it fear, a sense of rights, or a distrust of any system that decides who dies? Harris wanted to force people to say what is wrong with it, rather than just recoil. Ask a friend: if a policy raised everyone\u0027s odds of survival, including yours, what would still make it wrong?",
+        "thinker":  "John Harris",
+        "source":  "The Survival Lottery",
+        "sourceDetail":  "John Harris, Philosophy, 1975",
+        "tags":  [
+                     "thought-experiments",
+                     "ethics",
+                     "medicine"
+                 ]
+    },
+    {
+        "id":  "thx-012",
+        "title":  "Feeding the Utility Monster",
+        "body":  "Robert Nozick imagined a creature that gets enormously more pleasure from each resource than any human does. A cookie gives you a small smile; it gives the monster bliss a thousand times greater. If morality simply means maximizing total happiness, then we ought to feed everything to the monster, even if the rest of us starve. Nozick introduced this in 1974 as a problem for straightforward utilitarianism, because it shows that adding up happiness ignores who gets it. Some say no such monster exists, so who cares. Others point out that we sometimes treat the rich, or future generations, a bit like one. Ask a friend: is there anything wrong with a world that is happier overall if almost all of the happiness belongs to one being?",
+        "thinker":  "Robert Nozick",
+        "source":  "Anarchy, State, and Utopia",
+        "sourceDetail":  "Robert Nozick, Basic Books, 1974",
+        "tags":  [
+                     "thought-experiments",
+                     "ethics",
+                     "justice"
+                 ]
+    },
+    {
+        "id":  "thx-013",
+        "title":  "Jim and the Twenty Prisoners",
+        "body":  "Bernard Williams told this story in 1973. Jim, a botanist, wanders into a South American town where an army captain is about to shoot twenty villagers. As a gesture to the visitor, the captain offers a deal: if Jim shoots one of them himself, the other nineteen go free. If he refuses, all twenty die. A simple utilitarian sum says Jim must shoot. Williams agreed that might even be the right answer, but said the theory misses something: that it is Jim who would be doing the killing, and that his integrity and his own projects matter. It is not just another input into a calculation. Ask a friend: are you responsible for what others do because you refused to do something terrible yourself?",
+        "thinker":  "Bernard Williams",
+        "source":  "Utilitarianism: For and Against",
+        "sourceDetail":  "J. J. C. Smart and Bernard Williams, Cambridge University Press, 1973",
+        "tags":  [
+                     "thought-experiments",
+                     "ethics",
+                     "identity"
+                 ]
+    },
+    {
+        "id":  "thx-014",
+        "title":  "George and the Weapons Lab",
+        "body":  "Another Bernard Williams case. George is a chemist who cannot find work, and his family is struggling. An older colleague offers him a job in a lab researching chemical and biological weapons. George is opposed to such weapons. But if he turns the job down, it will go to another candidate who will pursue the research with real zeal. Taking it might even slow things down. A simple tally says take the job. Williams thought that answer ignores the fact that a person\u0027s deepest commitments are not just preferences to be traded away whenever the numbers tip. Many people face smaller versions of this at work. Ask a friend: would you do a job you think is harmful if someone worse would do it otherwise?",
+        "thinker":  "Bernard Williams",
+        "source":  "Utilitarianism: For and Against",
+        "sourceDetail":  "J. J. C. Smart and Bernard Williams, Cambridge University Press, 1973",
+        "tags":  [
+                     "thought-experiments",
+                     "work",
+                     "ethics"
+                 ]
+    },
+    {
+        "id":  "thx-015",
+        "title":  "One Thought Too Many",
+        "body":  "A man sees two people drowning. One is his wife, the other a stranger. He can save only one. Some philosophers said he may save his wife because an impartial rule permits partiality in such cases. Bernard Williams found that reasoning almost comic. If the man pauses to check that a rule allows it, Williams wrote, he has had one thought too many. The right motive is simply: it\u0027s my wife. His point was that love and friendship are not things morality should have to license from above; they are part of what gives life meaning in the first place. Ask a friend: would you want your partner to save you because a principle allowed it, or because it was you?",
+        "thinker":  "Bernard Williams",
+        "source":  "Persons, Character and Morality",
+        "sourceDetail":  "Bernard Williams, in Moral Luck, Cambridge University Press, 1981",
+        "tags":  [
+                     "thought-experiments",
+                     "love",
+                     "ethics"
+                 ]
+    },
+    {
+        "id":  "thx-016",
+        "title":  "The Archbishop or the Chambermaid?",
+        "body":  "In 1793 William Godwin posed a brutal puzzle. A palace is burning. Inside are Archbishop Fénelon, a famous writer whose work might benefit thousands, and his chambermaid. You can save one. Godwin said: save the archbishop, because his life will do more good. Then he twisted the knife. What if the chambermaid is your mother? He held that it should make no difference: \u0027What magic is there in the pronoun my?\u0027 Even his admirers were appalled, and later editions softened the example. Yet the question remains sharp, especially now that people debate giving money to strangers far away rather than to family nearby. Ask a friend: how much should \u0027mine\u0027 count?",
+        "thinker":  "William Godwin",
+        "source":  "An Enquiry Concerning Political Justice",
+        "sourceDetail":  "William Godwin, 1793",
+        "tags":  [
+                     "thought-experiments",
+                     "family",
+                     "ethics"
+                 ]
+    },
+    {
+        "id":  "thx-017",
+        "title":  "Two Sailors, One Plank",
+        "body":  "Ancient philosophers loved this one, and Cicero recorded it around 44 BC. After a shipwreck, two sailors swim for the same plank, which can hold only one. If the stronger pushes the weaker off to save himself, has he done wrong? The Greek skeptic Carneades used it to show that justice and self-interest can collide head-on. Some Stoics argued that neither has a better claim, so the one whose survival matters more to the common good should take it. Modern law in many countries still wrestles with self-preservation as a defence. Ask a friend: is it murder to push someone off the plank, or simply survival, and would their answer change if they were the one in the water?",
+        "thinker":  "Carneades",
+        "source":  "De Officiis (On Duties)",
+        "sourceDetail":  "Marcus Tullius Cicero, around 44 BC",
+        "tags":  [
+                     "thought-experiments",
+                     "survival",
+                     "justice"
+                 ]
+    },
+    {
+        "id":  "thx-018",
+        "title":  "Must the Grain Seller Tell?",
+        "body":  "Cicero describes a famine on the island of Rhodes. An honest merchant arrives from Alexandria with a ship full of grain. He knows several more grain ships are a few days behind. If he says so, prices will fall. If he keeps quiet, he will make a fortune. Is silence dishonest? Two Stoic philosophers, Diogenes of Babylon and his student Antipater, disagreed: Diogenes said concealing is not lying, while Antipater said that hiding something others would want to know, for your own profit, is a kind of deceit. Cicero sided with Antipater. The same question hangs over every house sale and used car. Ask a friend: where is the line between not volunteering information and actively deceiving?",
+        "thinker":  "Cicero",
+        "source":  "De Officiis (On Duties)",
+        "sourceDetail":  "Marcus Tullius Cicero, around 44 BC",
+        "tags":  [
+                     "ethics",
+                     "money",
+                     "truth"
+                 ]
+    },
+    {
+        "id":  "thx-019",
+        "title":  "The Cabin Boy and the Lifeboat",
+        "body":  "In 1884 the yacht Mignonette sank in the South Atlantic. Four men drifted in a lifeboat for weeks. The 17-year-old cabin boy, Richard Parker, fell ill after drinking seawater. Captain Tom Dudley and mate Edwin Stephens killed him, and the three survivors ate his body. They were rescued and, to their surprise, charged with murder. The English court ruled that necessity is no defence to murder: no one may choose who dies to save themselves. Their death sentences were commuted to six months. The case is taught to law students as a real trolley problem. Ask a friend: if all four would otherwise have died, was the killing wrong, and would a fair lottery have changed anything?",
+        "thinker":  "A. W. Brian Simpson",
+        "source":  "Cannibalism and the Common Law",
+        "sourceDetail":  "A. W. Brian Simpson, University of Chicago Press, 1984",
+        "tags":  [
+                     "survival",
+                     "justice",
+                     "history"
+                 ]
+    },
+    {
+        "id":  "thx-020",
+        "title":  "Throwing Passengers Overboard",
+        "body":  "In 1841 the ship William Brown struck an iceberg off Newfoundland. A longboat built for far fewer people was dangerously overloaded, and as a storm rose the crew threw at least fourteen male passengers into the sea. The survivors were rescued. Back in Philadelphia, one sailor, Alexander Holmes, was tried. The court held that sailors had a duty to protect passengers before themselves, and that if anyone had to be sacrificed, victims should be chosen fairly, by lot. Holmes was convicted of manslaughter. The idea that a random lottery is fairer than a crew\u0027s judgment still divides people. Ask a friend: in a true emergency, would you rather be judged by who seems most useful, or left to pure chance?",
+        "thinker":  "Alexander Holmes case",
+        "source":  "United States v. Holmes",
+        "sourceDetail":  "U.S. Circuit Court, Eastern District of Pennsylvania, 1842",
+        "tags":  [
+                     "survival",
+                     "justice",
+                     "history"
+                 ]
+    },
+    {
+        "id":  "thx-021",
+        "title":  "The Stowaway and the Equations",
+        "body":  "Tom Godwin\u0027s 1954 science-fiction story The Cold Equations sets a harsh puzzle. An emergency rocket carrying medicine to a stricken colony has exactly enough fuel for its pilot and cargo. The pilot finds a stowaway: a young woman who sneaked aboard to see her brother. Her extra weight means the ship will crash and everyone needing the medicine will die. The law and physics both say she must go out the airlock. Readers have argued about it ever since. Some say it is honest about how nature does not care about our feelings. Others say the story is rigged, since anyone designing such a system would leave a safety margin. Ask a friend: when a choice looks forced, who set up the conditions that forced it?",
+        "thinker":  "Tom Godwin",
+        "source":  "The Cold Equations",
+        "sourceDetail":  "Tom Godwin, Astounding Science Fiction, 1954",
+        "tags":  [
+                     "thought-experiments",
+                     "survival",
+                     "storytelling"
+                 ]
+    },
+    {
+        "id":  "thx-022",
+        "title":  "The Ticking Bomb Is a Rigged Game",
+        "body":  "A captured terrorist knows where a bomb is hidden in a city. Torture might make him talk in time. This ticking bomb scenario is often used to argue torture can be justified. In 1978 philosopher Henry Shue pointed out how artificial the setup is. It assumes you have the right person, know for sure that he knows, that torture will produce the truth rather than lies, and that this one case will not become routine. Real cases rarely offer any of that certainty, and history suggests exceptions tend to spread. Lawyer Alan Dershowitz later argued for court-issued torture warrants, which drew fierce criticism. Ask a friend: should moral rules be built around the extreme hypothetical case, or the messy cases that actually happen?",
+        "thinker":  "Henry Shue",
+        "source":  "Torture",
+        "sourceDetail":  "Henry Shue, Philosophy \u0026 Public Affairs, 1978",
+        "tags":  [
+                     "thought-experiments",
+                     "ethics",
+                     "politics"
+                 ]
+    },
+    {
+        "id":  "thx-023",
+        "title":  "Leaders With Dirty Hands",
+        "body":  "In 1973 political theorist Michael Walzer described the problem of dirty hands. A politician wins an election promising to end corruption, but can only win by making a deal with a crooked ward boss. Or a leader must order the torture of a prisoner to save lives. Walzer argued that sometimes the right thing to do is still wrong, and the person who does it should feel guilt rather than pretend their hands are clean. A leader who feels nothing, he suggested, is not someone we should trust with power. It is a strange position: doing wrong in order to do right, and paying for it inwardly. Ask a friend: would you want a leader who never compromised, or one who did and felt terrible about it?",
+        "thinker":  "Michael Walzer",
+        "source":  "Political Action: The Problem of Dirty Hands",
+        "sourceDetail":  "Michael Walzer, Philosophy \u0026 Public Affairs, 1973",
+        "tags":  [
+                     "leadership",
+                     "politics",
+                     "ethics"
+                 ]
+    },
+    {
+        "id":  "thx-024",
+        "title":  "Huck Finn\u0027s Wrong Conscience",
+        "body":  "In Mark Twain\u0027s novel, Huck helps Jim escape slavery, then his conscience torments him. He has been taught that helping a slave run away is stealing and sin. He writes a letter to turn Jim in, then tears it up and says, \u0027All right, then, I\u0027ll go to hell.\u0027 In 1974 philosopher Jonathan Bennett used this scene to show that what we call conscience can be badly wrong, and that sympathy can sometimes be wiser than our principles. He contrasted Huck with people whose principles overrode their sympathy in terrible directions. Ask a friend: when your gut and your stated beliefs clash, how do you know which one is your real moral compass?",
+        "thinker":  "Jonathan Bennett",
+        "source":  "The Conscience of Huckleberry Finn",
+        "sourceDetail":  "Jonathan Bennett, Philosophy, 1974",
+        "tags":  [
+                     "morality",
+                     "emotions",
+                     "storytelling"
+                 ]
+    },
+    {
+        "id":  "thx-025",
+        "title":  "Would You Want to Be a Saint?",
+        "body":  "In 1982 Susan Wolf asked a question few philosophers had dared: is being morally perfect actually a good way to live? A moral saint would give every spare hour and dollar to helping others. They would never spend an afternoon perfecting a recipe, practising the oboe or reading trashy novels, since all that time could go to a better cause. Wolf argued that such a person would be oddly flat, missing much of what makes a life rich and a person interesting. Morality, she suggested, should not be the only measure of a good life. Ask a friend: would you rather be friends with a moral saint or someone with flaws and passions, and what does your answer say about what we value?",
+        "thinker":  "Susan Wolf",
+        "source":  "Moral Saints",
+        "sourceDetail":  "Susan Wolf, The Journal of Philosophy, 1982",
+        "tags":  [
+                     "ethics",
+                     "meaning",
+                     "virtue"
+                 ]
+    },
+    {
+        "id":  "thx-026",
+        "title":  "Gauguin\u0027s Gamble and Moral Luck",
+        "body":  "Bernard Williams imagined a painter, loosely based on Paul Gauguin, who abandons his wife and children to go to Tahiti and paint. Was he justified? Williams argued that the answer may depend on something he could not know in advance: whether he became a great painter. If he succeeded, he might be justified; if he failed, he was simply a man who walked out on his family. That is disturbing, because we like to think morality depends only on what is in our control. Williams called this moral luck. Many people face smaller versions: quitting a safe job for a risky dream. Ask a friend: can success after the fact really justify a choice that was reckless when you made it?",
+        "thinker":  "Bernard Williams",
+        "source":  "Moral Luck",
+        "sourceDetail":  "Bernard Williams, Proceedings of the Aristotelian Society, 1976; reprinted in Moral Luck, 1981",
+        "tags":  [
+                     "ethics",
+                     "ambition",
+                     "thought-experiments"
+                 ]
+    },
+    {
+        "id":  "thx-027",
+        "title":  "Two Drunk Drivers, One Victim",
+        "body":  "Two people drive home drunk on the same road, equally careless. One gets home safely. The other, by pure chance, hits a child who runs into the road. The first gets a fine at most; the second may go to prison and carries guilt for life. Thomas Nagel argued in 1979 that this is a genuine puzzle: we blame people for outcomes they did not control, yet if we stripped luck out completely, almost nothing would be left to blame anyone for. Our characters, our circumstances and the results of our actions are all shaped by luck. Ask a friend: should the lucky drunk driver feel as guilty as the unlucky one, and should the law treat them the same?",
+        "thinker":  "Thomas Nagel",
+        "source":  "Moral Luck",
+        "sourceDetail":  "Thomas Nagel, in Mortal Questions, Cambridge University Press, 1979",
+        "tags":  [
+                     "ethics",
+                     "justice",
+                     "paradox"
+                 ]
+    },
+    {
+        "id":  "thx-028",
+        "title":  "The Hidden Brain Implant",
+        "body":  "Black wants Jones to commit a crime. He secretly installs a device that will force Jones to do it if Jones shows any sign of backing out. As it happens, Jones decides to do it entirely on his own, and the device never activates. Jones could not have done otherwise. Is he responsible? Most people say yes. In 1969 Harry Frankfurt used cases like this to challenge an ancient assumption: that you are responsible only if you could have chosen differently. What matters, he suggested, is whether the action truly flowed from your own will. That reshaped the free will debate. Ask a friend: if your choice was unavoidable but you still wanted it, is it fully yours?",
+        "thinker":  "Harry Frankfurt",
+        "source":  "Alternate Possibilities and Moral Responsibility",
+        "sourceDetail":  "Harry G. Frankfurt, The Journal of Philosophy, 1969",
+        "tags":  [
+                     "freedom",
+                     "thought-experiments",
+                     "ethics"
+                 ]
+    },
+    {
+        "id":  "thx-029",
+        "title":  "You Can\u0027t Be the Cause of Yourself",
+        "body":  "Galen Strawson offered a short argument he thought shows nobody is ultimately morally responsible for anything. You do what you do because of the way you are. To be truly responsible for what you do, you would need to be responsible for the way you are. But to have made yourself that way, you would already have needed some prior way of being, which you would also need to have chosen, and so on forever. Since no one can be the original cause of themselves, Strawson concluded, ultimate responsibility is impossible. Many accept the logic but still think everyday praise and blame make sense. Ask a friend: if nobody chose their starting character, how should that change the way we punish and reward?",
+        "thinker":  "Galen Strawson",
+        "source":  "The Impossibility of Moral Responsibility",
+        "sourceDetail":  "Galen Strawson, Philosophical Studies, 1994",
+        "tags":  [
+                     "freedom",
+                     "identity",
+                     "logic"
+                 ]
+    },
+    {
+        "id":  "thx-030",
+        "title":  "Waking Up Plugged Into a Violinist",
+        "body":  "In 1971 Judith Jarvis Thomson wrote one of the most reprinted essays in philosophy. You wake up in a hospital bed, back to back with a famous unconscious violinist. A society of music lovers kidnapped you because only your blood type can filter his kidneys. If you stay connected for nine months, he will recover. If you unplug, he dies. Thomson asked whether you are morally required to stay. Most people say it would be kind, but not obligatory. She used this to argue that even if a fetus is a person, a right to life may not include the right to use someone else\u0027s body. Whatever your view on abortion, the case asks: can anyone\u0027s need ever oblige you to give up your body?",
+        "thinker":  "Judith Jarvis Thomson",
+        "source":  "A Defense of Abortion",
+        "sourceDetail":  "Judith Jarvis Thomson, Philosophy \u0026 Public Affairs, 1971",
+        "tags":  [
+                     "thought-experiments",
+                     "ethics",
+                     "freedom"
+                 ]
+    },
+    {
+        "id":  "thx-031",
+        "title":  "The Ones Who Walk Away From Omelas",
+        "body":  "Ursula K. Le Guin\u0027s 1973 short story describes Omelas, a city of festivals, music and genuine happiness. But its joy depends on one condition: a single child is kept locked in a filthy basement, neglected and miserable. Every citizen learns of the child eventually. Most come to accept the bargain. A few quietly walk out of the city and never return, heading somewhere the story cannot describe. Le Guin said she was inspired by a passage in William James about a similar bargain. The story asks whether a society\u0027s happiness can ever justify one person\u0027s suffering, and whether walking away helps anyone. Ask a friend: are we already living in some version of Omelas, and would you stay or walk?",
+        "thinker":  "Ursula K. Le Guin",
+        "source":  "The Ones Who Walk Away from Omelas",
+        "sourceDetail":  "Ursula K. Le Guin, in New Dimensions 3, 1973",
+        "tags":  [
+                     "thought-experiments",
+                     "justice",
+                     "storytelling"
+                 ]
+    },
+    {
+        "id":  "thx-032",
+        "title":  "Would You Plug Into the Machine?",
+        "body":  "Robert Nozick imagined a machine that gives you any experiences you want. Neuroscientists stimulate your brain so you feel you are writing a great novel, falling in love, climbing Everest. You float in a tank, but you would not know. Would you plug in for life? Most people say no, and Nozick took that as evidence that we care about more than how life feels from the inside. We want to actually do things, to actually be a certain kind of person, and to be in touch with reality. If pleasure were all that mattered, the choice would be easy. Ask a friend: what exactly would you be giving up by plugging in, and is anything in your current life already a bit like the machine?",
+        "thinker":  "Robert Nozick",
+        "source":  "Anarchy, State, and Utopia",
+        "sourceDetail":  "Robert Nozick, Basic Books, 1974",
+        "tags":  [
+                     "thought-experiments",
+                     "happiness",
+                     "meaning"
+                 ]
+    },
+    {
+        "id":  "thx-033",
+        "title":  "What If You\u0027re Already Plugged In?",
+        "body":  "Philosopher Felipe De Brigard flipped Nozick\u0027s experience machine. Suppose you are told that your whole life so far has been inside an experience machine, and you can now unplug and return to reality. In his 2010 study, many people chose to stay plugged in, especially when the real world was described as less pleasant. If people really valued reality for its own sake, they should leap out. De Brigard argued that much of our reluctance to plug in may be simple status quo bias: we prefer whatever we already have. That does not settle the question, but it shakes a famous intuition. Ask a friend: would you unplug, and how much does it depend on what is waiting outside?",
+        "thinker":  "Felipe De Brigard",
+        "source":  "If You Like It, Does It Matter If It\u0027s Real?",
+        "sourceDetail":  "Felipe De Brigard, Philosophical Psychology, 2010",
+        "tags":  [
+                     "thought-experiments",
+                     "cognitive-bias",
+                     "happiness"
+                 ]
+    },
+    {
+        "id":  "thx-034",
+        "title":  "The Student Who Came to Sartre",
+        "body":  "During the Nazi occupation of France, one of Jean-Paul Sartre\u0027s students came to him with a dilemma. His brother had been killed in 1940, his father was a collaborator, and his mother lived only for him. Should he leave to join the Free French forces in England, or stay to care for his mother? Christian ethics said love thy neighbour, but which one? Kant said treat people as ends, but both choices did that. Sartre\u0027s advice: \u0027You are free, therefore choose, that is to say, invent.\u0027 No theory could decide for him. Even choosing whose advice to seek is already a choice. Ask a friend about a decision where every rule ran out, and how they finally chose.",
+        "thinker":  "Jean-Paul Sartre",
+        "source":  "Existentialism Is a Humanism",
+        "sourceDetail":  "Jean-Paul Sartre, lecture 1945, published 1946",
+        "tags":  [
+                     "existentialism",
+                     "decision-making",
+                     "freedom"
+                 ]
+    },
+    {
+        "id":  "thx-035",
+        "title":  "Sophie\u0027s Impossible Choice",
+        "body":  "In William Styron\u0027s 1979 novel, Sophie arrives at Auschwitz with her two children. A doctor forces her to choose which child will live; if she refuses, both will die. She chooses, and the choice destroys her. \u0027Sophie\u0027s choice\u0027 has since become shorthand for a decision with no good answer. Philosophers call these tragic dilemmas: cases where whatever you do, you do something terrible. Some argue that in such cases the person bears no real guilt, because the wrong belongs to whoever forced the choice. Others say the sense of guilt is fitting even when blame is not. Ask a friend: can a person do wrong when every option is wrong, and should they feel guilt for it?",
+        "thinker":  "William Styron",
+        "source":  "Sophie\u0027s Choice",
+        "sourceDetail":  "William Styron, Random House, 1979",
+        "tags":  [
+                     "ethics",
+                     "suffering",
+                     "storytelling"
+                 ]
+    },
+    {
+        "id":  "thx-036",
+        "title":  "Bob\u0027s Bugatti on the Tracks",
+        "body":  "Peter Singer retold a case from philosopher Peter Unger. Bob has sunk his savings into a rare Bugatti, his retirement fund. One day he parks it near a railway siding and goes for a walk. He sees a runaway train heading toward a child on the tracks. He can flip a switch to divert it onto the siding, saving the child but destroying his car. He does not, and the child dies. Most readers condemn Bob. Singer then pointed out that most of us keep money that could save a child\u0027s life through an effective charity. Ask a friend: what is the real difference between Bob and us, and does distance or certainty change the moral picture?",
+        "thinker":  "Peter Singer",
+        "source":  "The Singer Solution to World Poverty",
+        "sourceDetail":  "Peter Singer, The New York Times Magazine, 1999; case adapted from Peter Unger, Living High and Letting Die, 1996",
+        "tags":  [
+                     "thought-experiments",
+                     "money",
+                     "ethics"
+                 ]
+    },
+    {
+        "id":  "thx-037",
+        "title":  "The Man Who Gave Away a Kidney",
+        "body":  "Zell Kravinsky made a fortune in real estate, then gave nearly all of it away. In 2003 he went further, donating a kidney to a stranger. He reasoned that the risk of dying from the operation was tiny, roughly 1 in 4,000 by his estimate, so refusing would mean valuing his own life thousands of times more than someone else\u0027s. His wife was horrified, and many people found him unsettling rather than admirable. Larissa MacFarquhar profiled him and others like him, people who take morality to extremes. Their stories raise uncomfortable questions about the rest of us. Ask a friend: is extreme altruism a model to follow, or a kind of imbalance, and why does it make people so uneasy?",
+        "thinker":  "Larissa MacFarquhar",
+        "source":  "Strangers Drowning: Grappling with Impossible Idealism, Drastic Choices, and the Overpowering Urge to Help",
+        "sourceDetail":  "Larissa MacFarquhar, Penguin Press, 2015",
+        "tags":  [
+                     "ethics",
+                     "virtue",
+                     "medicine"
+                 ]
+    },
+    {
+        "id":  "thx-038",
+        "title":  "Above and Beyond the Call of Duty",
+        "body":  "A soldier throws himself on a live grenade to save his comrades. We call him a hero. But was he obliged to do it? Most people say no: it was beyond what duty requires. In 1958 J. O. Urmson argued that ethics needs a category for such acts, which philosophers call supererogatory: good to do, but not wrong to skip. Some moral theories struggle with this. If you must always do the best possible act, heroism becomes merely compulsory and declining it becomes a failure. Urmson thought that was absurd. Ask a friend: where does duty end and heroism begin, and is there anything you would do for a stranger that you would still not call an obligation?",
+        "thinker":  "J. O. Urmson",
+        "source":  "Saints and Heroes",
+        "sourceDetail":  "J. O. Urmson, in Essays in Moral Philosophy, ed. A. I. Melden, 1958",
+        "tags":  [
+                     "ethics",
+                     "courage",
+                     "virtue"
+                 ]
+    },
+    {
+        "id":  "thx-039",
+        "title":  "Would You Kill Baby Hitler?",
+        "body":  "In 2015 The New York Times Magazine asked readers: if you could go back in time and kill Hitler as a baby, would you? About 42 percent said yes, 30 percent said no, and the rest were unsure. The question became a cultural meme because it bundles several puzzles. Can you blame a baby for crimes he has not committed? Would history even change, or would some other leader arise from the same forces? Could you be sure you would not make things worse? Time-travel stories love this dilemma because it tests whether we judge people by who they are or what they will do. Ask a friend: would you do it, and what would you need to know first?",
+        "thinker":  "The New York Times Magazine",
+        "source":  "Would You Kill Baby Hitler?",
+        "sourceDetail":  "New York Times Magazine reader poll, 2015",
+        "tags":  [
+                     "thought-experiments",
+                     "history",
+                     "ethics"
+                 ]
+    },
+    {
+        "id":  "thx-040",
+        "title":  "Killing the Mandarin With a Thought",
+        "body":  "In Balzac\u0027s 1835 novel Père Goriot, ambitious young Rastignac asks a friend: suppose you could become rich by killing an old mandarin in China, simply by wishing it, without ever leaving Paris. Would you? Balzac\u0027s character attributes the question to Rousseau, though scholars have never found it in Rousseau\u0027s writings. The puzzle stuck because it removes every barrier except conscience: no risk, no witnesses, no blood on your hands, a victim you will never meet. Many of our modern choices, like buying cheap goods made in harsh conditions far away, have a faint echo of it. Ask a friend: does distance make harm feel less real, and should it?",
+        "thinker":  "Honoré de Balzac",
+        "source":  "Le Père Goriot",
+        "sourceDetail":  "Honoré de Balzac, 1835",
+        "tags":  [
+                     "thought-experiments",
+                     "ethics",
+                     "storytelling"
+                 ]
+    },
+    {
+        "id":  "thx-041",
+        "title":  "Press the Button for Money",
+        "body":  "Richard Matheson\u0027s 1970 story Button, Button gives a struggling couple a box with a button. A stranger explains: if you press it, someone you don\u0027t know will die, and you will receive a large sum of money. The wife eventually presses it. The twist comes at the end: the stranger reveals that the next person to receive the box will be someone who doesn\u0027t know her. The story was later adapted for The Twilight Zone and the film The Box. It strips away everything but the bare choice and the bitter symmetry. Ask a friend: would they press it, how much would it take, and what does the twist suggest about how we treat strangers?",
+        "thinker":  "Richard Matheson",
+        "source":  "Button, Button",
+        "sourceDetail":  "Richard Matheson, Playboy, 1970",
+        "tags":  [
+                     "thought-experiments",
+                     "money",
+                     "storytelling"
+                 ]
+    },
+    {
+        "id":  "thx-042",
+        "title":  "The Promise Made on a Desert Island",
+        "body":  "A classic puzzle discussed by J. J. C. Smart: you are stranded on a desert island with a dying man who asks you to promise that his fortune will go to a jockey club. You promise. Rescued later, you realise the money could do far more good at a hospital. Nobody else knows about the promise. Should you keep it? A strict utilitarian says give to the hospital; breaking a secret promise harms no one. Yet many people feel the promise binds you, even though the man is dead. Smart himself admitted the case is uncomfortable for his theory. Ask a friend: do we owe anything to the dead, and is a promise kept only because others are watching a promise at all?",
+        "thinker":  "J. J. C. Smart",
+        "source":  "Utilitarianism: For and Against",
+        "sourceDetail":  "J. J. C. Smart and Bernard Williams, Cambridge University Press, 1973",
+        "tags":  [
+                     "thought-experiments",
+                     "ethics",
+                     "mortality"
+                 ]
+    },
+    {
+        "id":  "thx-043",
+        "title":  "Lying to Spare a Friend",
+        "body":  "Your best friend asks whether her new partner is right for her. You think he is wrong for her. Or she shows you a painting she loves and asks if it is good. Sissela Bok\u0027s 1978 book Lying took such everyday cases seriously. She argued that liars almost always see their own lies as harmless and kind, while those lied to tend to feel betrayed when they find out. Her suggested test: would your lie survive being made public, and would the person deceived agree to it if they knew? White lies may sometimes be fine, she thought, but we tell far more of them than we can justify. Ask a friend: would they want you to lie to protect their feelings?",
+        "thinker":  "Sissela Bok",
+        "source":  "Lying: Moral Choice in Public and Private Life",
+        "sourceDetail":  "Sissela Bok, Pantheon Books, 1978",
+        "tags":  [
+                     "truth",
+                     "friendship",
+                     "ethics"
+                 ]
+    },
+    {
+        "id":  "thx-044",
+        "title":  "The Pill That Erases Heartbreak",
+        "body":  "In the film Eternal Sunshine of the Spotless Mind, a couple pay a clinic to erase each other from memory. Science has crept toward something milder. In 2009 Merel Kindt\u0027s team in Amsterdam found that giving people the drug propranolol while they recalled a fear memory weakened their later fear response, though the memory itself remained. Back in 2003, the US President\u0027s Council on Bioethics warned that dulling painful memories might also dull our capacity to learn from suffering and to bear witness. Would you take a pill that made a heartbreak, a humiliation or a trauma lose its sting? Ask a friend which memory they would soften, and what they might lose along with the pain.",
+        "thinker":  "Merel Kindt",
+        "source":  "Beyond Extinction: Erasing Human Fear Responses and Preventing the Return of Fear",
+        "sourceDetail":  "Merel Kindt, Marieke Soeter and Bram Vervliet, Nature Neuroscience, 2009",
+        "tags":  [
+                     "memory",
+                     "neuroscience",
+                     "thought-experiments"
+                 ]
+    },
+    {
+        "id":  "thx-045",
+        "title":  "Do You Want to Know When You\u0027ll Die?",
+        "body":  "If a reliable test could tell you the date of your death, would you take it? In large surveys in Germany and Spain, Gerd Gigerenzer and Rocio Garcia-Retamero found that roughly 85 to 90 percent of people said they would not want to know about future negative events like their own death or its cause. Many even preferred not to know whether their marriage would end in divorce. The researchers called this deliberate ignorance and argued it can be rational: avoiding regret and anxiety, and keeping life open to surprise. It challenges the idea that more information is always better. Ask a friend: what is one fact about your future you would refuse to learn, even if it were free?",
+        "thinker":  "Gerd Gigerenzer",
+        "source":  "Cassandra\u0027s Regret: The Psychology of Not Wanting to Know",
+        "sourceDetail":  "Gerd Gigerenzer and Rocio Garcia-Retamero, Psychological Review, 2017",
+        "tags":  [
+                     "mortality",
+                     "decision-making",
+                     "knowledge"
+                 ]
+    },
+    {
+        "id":  "thx-046",
+        "title":  "Margo Is Happy Now",
+        "body":  "The legal philosopher Ronald Dworkin discussed Margo, a woman with Alzheimer\u0027s who seemed content: she read the same page of a book over and over and painted the same picture daily. Suppose that years earlier, when healthy, she had written that if she ever became demented, she did not want treatment for other illnesses. Now she gets pneumonia, and she seems happy. Which Margo should we listen to? Dworkin argued for respecting the earlier self, whose life story was at stake. Others argue that the present person, who can still feel joy, has the stronger claim. Ask a friend: if your future self disagreed with your present self, who should win?",
+        "thinker":  "Ronald Dworkin",
+        "source":  "Life\u0027s Dominion: An Argument About Abortion, Euthanasia, and Individual Freedom",
+        "sourceDetail":  "Ronald Dworkin, Alfred A. Knopf, 1993",
+        "tags":  [
+                     "identity",
+                     "aging",
+                     "ethics"
+                 ]
+    },
+    {
+        "id":  "thx-047",
+        "title":  "Would Living Forever Get Boring?",
+        "body":  "In a play by Karel Čapek, Elina Makropulos drank an elixir that kept her alive, unchanging, for around 300 years. By the end she is cold and bored, and she refuses to keep taking it. In 1973 Bernard Williams used her case to argue that immortality would not be a blessing. Either you remain the same person, and eventually exhaust everything that could interest you, or you change so much that the future person is not really you. Many disagree, saying there would always be new books, new skills, new people. Ask a friend: would they take an immortality pill if they could stop it any time, and how long do they think they would last?",
+        "thinker":  "Bernard Williams",
+        "source":  "The Makropulos Case: Reflections on the Tedium of Immortality",
+        "sourceDetail":  "Bernard Williams, in Problems of the Self, Cambridge University Press, 1973",
+        "tags":  [
+                     "mortality",
+                     "meaning",
+                     "thought-experiments"
+                 ]
+    },
+    {
+        "id":  "thx-048",
+        "title":  "The Eternity Before You Were Born",
+        "body":  "The Roman poet Lucretius offered a mirror argument against fearing death. Look back at the endless time before you were born. Did it bother you? Of course not; you were not there. Death, he said, is just the same kind of non-existence, only on the other side. So why fear it? Philosophers still argue about this symmetry. Some, like Thomas Nagel, say death is bad because it takes away future goods you would otherwise have had, while being born later does not take anything from you in the same way. Others think Lucretius is right and our dread is a habit of feeling, not reason. Ask a friend: does the mirror argument comfort them, and if not, what breaks the symmetry?",
+        "thinker":  "Lucretius",
+        "source":  "De Rerum Natura (On the Nature of Things)",
+        "sourceDetail":  "Titus Lucretius Carus, 1st century BC",
+        "tags":  [
+                     "mortality",
+                     "paradox",
+                     "existentialism"
+                 ]
+    },
+    {
+        "id":  "thx-049",
+        "title":  "Why 99 Percent Is Not 100",
+        "body":  "Near the end of Reasons and Persons, Derek Parfit compared three outcomes: peace; a nuclear war that kills 99 percent of humanity; and one that kills 100 percent. Most people think the gap between the first two is greater. Parfit thought the gap between the second and third is far bigger. If 1 percent survive, humanity can recover and billions of future lives may follow over millions of years. If everyone dies, all of that potential is lost forever. This argument became a foundation for today\u0027s concern with existential risks. Critics question whether merely possible future people count. Ask a friend: how much should we sacrifice now for people who may never exist?",
+        "thinker":  "Derek Parfit",
+        "source":  "Reasons and Persons",
+        "sourceDetail":  "Derek Parfit, Oxford University Press, 1984",
+        "tags":  [
+                     "future",
+                     "ethics",
+                     "thought-experiments"
+                 ]
+    },
+    {
+        "id":  "thx-050",
+        "title":  "Choosing to Become a Vampire",
+        "body":  "Philosopher L. A. Paul asks: suppose you could become a vampire. Every vampire friend says it is wonderful. But you cannot know what it is like until you have done it, and the change will alter what you care about, so your current self cannot judge your future self\u0027s happiness. Paul argued that many real choices are like this, above all deciding to have a child. You cannot know in advance what being a parent will feel like, and it will change your preferences. So how can the decision be rational? Her suggestion: choose based on whether you want to discover who you will become. Ask a friend about a choice that changed what they cared about, and whether they could have predicted it.",
+        "thinker":  "L. A. Paul",
+        "source":  "Transformative Experience",
+        "sourceDetail":  "L. A. Paul, Oxford University Press, 2014",
+        "tags":  [
+                     "decision-making",
+                     "identity",
+                     "parenting"
+                 ]
+    },
+    {
+        "id":  "thx-051",
+        "title":  "Is It Still Theseus\u0027s Ship?",
+        "body":  "The Greek writer Plutarch, around AD 100, described how Athenians preserved the ship of their legendary hero Theseus for centuries. As planks rotted, they replaced them with new timber, until eventually none of the original wood remained. Philosophers, Plutarch says, used it as an example in arguments about growth: was it still the same ship? The puzzle applies far beyond boats. Your body replaces many of its cells over the years. A band can replace every member. A company can change every employee. If identity is about the material, the ship is gone. If it is about the form and the continuous history, it survived. Ask a friend: what would have to change for them to say they are no longer the same person?",
+        "thinker":  "Plutarch",
+        "source":  "Life of Theseus",
+        "sourceDetail":  "Plutarch, Parallel Lives, around AD 100",
+        "tags":  [
+                     "thought-experiments",
+                     "identity",
+                     "metaphysics"
+                 ]
+    },
+    {
+        "id":  "thx-052",
+        "title":  "The Second Ship Built From Old Planks",
+        "body":  "Thomas Hobbes added a twist to the Ship of Theseus in 1655. Suppose someone collected every old plank as it was removed, and later reassembled them, in the original order, into a ship. Now there are two ships. One has the continuous history and sits in the harbour; the other has all the original material. Which is the real Ship of Theseus? If both, then one ship has become two, which seems absurd. If neither, where did it go? The puzzle matters for art restoration, for antique cars that are 90 percent replaced parts, and for questions about whether a person rebuilt from their original atoms would be them. Ask a friend which ship they would buy if a museum offered them one.",
+        "thinker":  "Thomas Hobbes",
+        "source":  "De Corpore (Concerning Body)",
+        "sourceDetail":  "Thomas Hobbes, 1655",
+        "tags":  [
+                     "thought-experiments",
+                     "identity",
+                     "paradox"
+                 ]
+    },
+    {
+        "id":  "thx-053",
+        "title":  "Which Body Gets the Torture?",
+        "body":  "Bernard Williams set a trap in 1970. A mad scientist tells you that tomorrow your memories and personality will be swapped with another person\u0027s. Afterwards, one body will be given a million dollars and the other will be tortured. You get to choose. Told this way, most people pick money for the other body, since their mind will be there. But Williams then retold it differently: the scientist says you will be tortured tomorrow, but first you will lose your memories and get someone else\u0027s. Suddenly you fear the torture, because it will still happen to you. The two descriptions are of the same event. Ask a friend: if their memories were swapped, would they still fear pain in this body?",
+        "thinker":  "Bernard Williams",
+        "source":  "The Self and the Future",
+        "sourceDetail":  "Bernard Williams, The Philosophical Review, 1970",
+        "tags":  [
+                     "thought-experiments",
+                     "identity",
+                     "mind"
+                 ]
+    },
+    {
+        "id":  "thx-054",
+        "title":  "The Closest Continuer Wins",
+        "body":  "Robert Nozick proposed a theory to handle cases like the Ship of Theseus and teleporter duplication. Something at a later time is the same thing as something earlier if it is the closest continuer: the one most similar and causally connected, provided it is close enough. If there is a tie, neither counts. The theory has a strange consequence. Whether you survive an operation might depend on whether some other copy of you exists elsewhere, something entirely outside you. If a backup copy turned out slightly closer, you would cease to be you. Ask a friend: can whether you are still yourself really depend on facts about something happening on another planet?",
+        "thinker":  "Robert Nozick",
+        "source":  "Philosophical Explanations",
+        "sourceDetail":  "Robert Nozick, Harvard University Press, 1981",
+        "tags":  [
+                     "identity",
+                     "metaphysics",
+                     "thought-experiments"
+                 ]
+    },
+    {
+        "id":  "thx-055",
+        "title":  "Swap Your Neurons One by One",
+        "body":  "David Chalmers asked: imagine replacing one of your neurons with a silicon chip that does exactly the same job. You would notice nothing. Now replace another, and another, until your entire brain is silicon. Your behaviour never changes. Did your conscious experience fade away somewhere along the line? If it faded gradually, there would be a point where you are half-conscious but still saying \u0027I see bright red\u0027 with full confidence, which seems bizarre. Chalmers concluded that a functionally identical chip brain would probably be conscious too. Not everyone agrees; some think biology itself might matter. Ask a friend: at what point, if any, would they stop being themselves?",
+        "thinker":  "David Chalmers",
+        "source":  "Absent Qualia, Fading Qualia, Dancing Qualia",
+        "sourceDetail":  "David J. Chalmers, in Conscious Experience, ed. Thomas Metzinger, 1995",
+        "tags":  [
+                     "thought-experiments",
+                     "mind",
+                     "ai"
+                 ]
+    },
+    {
+        "id":  "thx-056",
+        "title":  "Would Uploading Kill You?",
+        "body":  "Some technologists dream of scanning a brain and running it on a computer, achieving digital immortality. Philosopher Susan Schneider argues we should be very careful. If the scan destroys your brain and a perfect copy wakes up in a computer, is that you, or someone new who merely remembers being you? And if the original survives, there are now two of you. She also questions whether a digital copy would be conscious at all. Schneider suggests that what looks like an upgrade could in fact be a very sophisticated form of suicide. Ask a friend: if a perfect copy of them woke up after they died, would that comfort them, and would it comfort the people who love them?",
+        "thinker":  "Susan Schneider",
+        "source":  "Artificial You: AI and the Future of Your Mind",
+        "sourceDetail":  "Susan Schneider, Princeton University Press, 2019",
+        "tags":  [
+                     "identity",
+                     "ai",
+                     "future"
+                 ]
+    },
+    {
+        "id":  "thx-057",
+        "title":  "Where Am I When My Brain Is Elsewhere?",
+        "body":  "In a playful 1978 essay, Daniel Dennett imagined his brain removed and kept alive in a vat in Houston, connected by radio to his body, which goes off on a dangerous mission in Oklahoma. He stands in the lab looking at his own brain in its jar. So where is he? Here, where he sees and feels? Or there, in the vat? Later in the story, a backup computer copy of his brain is made, and he can switch between the two. Dennett used the tale to show that our sense of \u0027where I am\u0027 depends on our point of view, not simply where our brain sits. Ask a friend: if their brain and body were separated, where would they say they were?",
+        "thinker":  "Daniel Dennett",
+        "source":  "Where Am I?",
+        "sourceDetail":  "Daniel C. Dennett, in Brainstorms, MIT Press, 1978",
+        "tags":  [
+                     "thought-experiments",
+                     "identity",
+                     "mind"
+                 ]
+    },
+    {
+        "id":  "thx-058",
+        "title":  "The Room That Speaks Chinese",
+        "body":  "John Searle imagined himself locked in a room with a huge rulebook. Chinese characters are slipped under the door. Following the rules, which tell him which symbols to send back, he produces answers that native speakers find perfectly fluent. Yet Searle understands no Chinese at all; he is just shuffling squiggles. A computer running a program, he argued in 1980, is in the same position. It manipulates symbols by their shape, with no grasp of what they mean. So passing as intelligent is not the same as understanding. With modern chatbots, the argument feels more urgent than ever. Ask a friend: does an AI that writes convincingly understand anything, and how would we ever tell?",
+        "thinker":  "John Searle",
+        "source":  "Minds, Brains, and Programs",
+        "sourceDetail":  "John R. Searle, Behavioral and Brain Sciences, 1980",
+        "tags":  [
+                     "thought-experiments",
+                     "ai",
+                     "mind"
+                 ]
+    },
+    {
+        "id":  "thx-059",
+        "title":  "Maybe the Whole Room Understands",
+        "body":  "The most popular reply to Searle\u0027s Chinese room is called the systems reply. Granted, the man inside does not understand Chinese. But he is only one part, like a single neuron in a brain. Perhaps the whole system of man, rulebook and papers does understand. Searle had already responded in his original paper: let the man memorise the entire rulebook and do it all in his head. Now he is the whole system, and he still does not understand. Defenders counter that he might have created a second mind running inside his own. The debate has continued for over forty years. Ask a friend: can understanding exist in a system even if no part of it understands?",
+        "thinker":  "John Searle",
+        "source":  "Minds, Brains, and Programs",
+        "sourceDetail":  "John R. Searle, Behavioral and Brain Sciences, 1980",
+        "tags":  [
+                     "ai",
+                     "mind",
+                     "systems-thinking"
+                 ]
+    },
+    {
+        "id":  "thx-060",
+        "title":  "Mary Sees Red for the First Time",
+        "body":  "Frank Jackson imagined Mary, a brilliant scientist who has lived her whole life in a black-and-white room. Through books and screens she learns every physical fact about colour vision: wavelengths, retinas, neurons, everything. Then one day she walks outside and sees a red tomato. Does she learn something new? Most people say yes: she learns what red looks like. But if she already knew all the physical facts, then there must be facts that are not physical. Jackson used this in 1982 to argue that consciousness cannot be fully explained by physics. Ask a friend: what could Mary possibly learn, and could any textbook ever teach it?",
+        "thinker":  "Frank Jackson",
+        "source":  "Epiphenomenal Qualia",
+        "sourceDetail":  "Frank Jackson, The Philosophical Quarterly, 1982",
+        "tags":  [
+                     "thought-experiments",
+                     "mind",
+                     "knowledge"
+                 ]
+    },
+    {
+        "id":  "thx-061",
+        "title":  "Mary\u0027s Creator Changed Sides",
+        "body":  "Frank Jackson\u0027s Mary\u0027s room became one of the most famous arguments that the mind is more than the physical. Then, in the late 1990s, Jackson changed his mind. He came to believe physicalism is true after all, and that something must be wrong with his own argument. One popular diagnosis is that Mary does not learn a new fact when she sees red; she gains a new ability, such as being able to imagine and recognise red. Another is that she learns an old fact in a new way. It is a rare sight: a philosopher becoming the main critic of his most celebrated idea. Ask a friend: is knowing what something is like a kind of fact, or a kind of skill?",
+        "thinker":  "Frank Jackson",
+        "source":  "Mind and Illusion",
+        "sourceDetail":  "Frank Jackson, in Minds and Persons, ed. Anthony O\u0027Hear, Cambridge University Press, 2003",
+        "tags":  [
+                     "mind",
+                     "humility",
+                     "knowledge"
+                 ]
+    },
+    {
+        "id":  "thx-062",
+        "title":  "Could Your Friend Be a Zombie?",
+        "body":  "Philosophers\u0027 zombies are not the brain-eating kind. David Chalmers asks you to imagine a being physically identical to you, atom for atom, who behaves exactly like you, laughs at the same jokes and says \u0027I\u0027m in pain\u0027 when hurt, but who has no inner experience at all. The lights are off inside. If such a zombie is even conceivable, Chalmers argued in 1996, then consciousness must be something extra, beyond the physical facts. Critics like Daniel Dennett reply that we only think we can imagine zombies; examined closely, the idea falls apart. Ask a friend: how do they know anyone else is conscious, and what would convince them?",
+        "thinker":  "David Chalmers",
+        "source":  "The Conscious Mind: In Search of a Fundamental Theory",
+        "sourceDetail":  "David J. Chalmers, Oxford University Press, 1996",
+        "tags":  [
+                     "thought-experiments",
+                     "mind",
+                     "metaphysics"
+                 ]
+    },
+    {
+        "id":  "thx-063",
+        "title":  "The Hard Problem of Feeling",
+        "body":  "In 1994 a young philosopher named David Chalmers gave a talk in Tucson that gave a name to an old puzzle. Science can explain the easy problems of consciousness: how the brain processes information, focuses attention and controls behaviour. Those are hard enough. But the hard problem is different: why is there anything it feels like to do all that? Why doesn\u0027t the brain process light in the dark, without the inner glow of seeing? Every explanation of mechanism seems to leave this question untouched. Some think it will dissolve as neuroscience advances. Others think it reveals a gap in our picture of reality. Ask a friend: why does pain hurt, rather than just triggering a reaction?",
+        "thinker":  "David Chalmers",
+        "source":  "Facing Up to the Problem of Consciousness",
+        "sourceDetail":  "David J. Chalmers, Journal of Consciousness Studies, 1995",
+        "tags":  [
+                     "mind",
+                     "neuroscience",
+                     "science"
+                 ]
+    },
+    {
+        "id":  "thx-064",
+        "title":  "You Can\u0027t Say You\u0027re a Brain in a Vat",
+        "body":  "Imagine a mad scientist has removed your brain and connected it to a computer that feeds it a perfect simulated world. How could you ever know? Hilary Putnam had a surprising answer in 1981. If you really were a brain in a vat, your word \u0027vat\u0027 would refer to simulated vats in your experience, not to the real vat holding you. So the sentence \u0027I am a brain in a vat\u0027 would come out false even if you were one. In a sense, the doubt cannot even be stated. Many find the argument too clever by half, but it shows how meaning depends on our connection to the world. Ask a friend: does Putnam\u0027s trick reassure them at all?",
+        "thinker":  "Hilary Putnam",
+        "source":  "Reason, Truth and History",
+        "sourceDetail":  "Hilary Putnam, Cambridge University Press, 1981",
+        "tags":  [
+                     "thought-experiments",
+                     "knowledge",
+                     "language"
+                 ]
+    },
+    {
+        "id":  "thx-065",
+        "title":  "Water on Twin Earth",
+        "body":  "Hilary Putnam imagined Twin Earth, a planet just like ours, with a twin of you. The only difference: the clear liquid in its rivers and rain is not H2O but some other chemical, XYZ, that looks and tastes the same. In 1750, before chemistry, you and your twin would have been in identical mental states when thinking \u0027water\u0027. Yet your word meant H2O and theirs meant XYZ. Putnam concluded that \u0027meanings just ain\u0027t in the head\u0027: what your words refer to depends partly on the world around you, not only on your thoughts. Ask a friend: if two people have identical thoughts but live in different worlds, are they really thinking the same thing?",
+        "thinker":  "Hilary Putnam",
+        "source":  "The Meaning of \u0027Meaning\u0027",
+        "sourceDetail":  "Hilary Putnam, Minnesota Studies in the Philosophy of Science, 1975",
+        "tags":  [
+                     "thought-experiments",
+                     "language",
+                     "mind"
+                 ]
+    },
+    {
+        "id":  "thx-066",
+        "title":  "Swampman Walks Out of the Marsh",
+        "body":  "Donald Davidson imagined himself standing in a swamp when lightning strikes. His body is destroyed, but by pure coincidence the lightning also rearranges nearby molecules into an exact replica of him. This Swampman walks out, drives to Davidson\u0027s house, greets his friends and writes his papers. Is Swampman Davidson? Davidson said no. Swampman cannot really recognise his friends, because he has never met them; his words lack the history that gives meaning. Many people find that strange, since Swampman is physically identical. Ask a friend: if a perfect copy of them appeared from nothing, would its love for their family be real love?",
+        "thinker":  "Donald Davidson",
+        "source":  "Knowing One\u0027s Own Mind",
+        "sourceDetail":  "Donald Davidson, Proceedings and Addresses of the American Philosophical Association, 1987",
+        "tags":  [
+                     "thought-experiments",
+                     "identity",
+                     "mind"
+                 ]
+    },
+    {
+        "id":  "thx-067",
+        "title":  "What If Your Red Is My Green?",
+        "body":  "John Locke asked a question many children stumble on themselves. Suppose that when you see a violet, your inner experience is the one I have when I see a marigold, and vice versa. We would both still call violets \u0027blue\u0027 and marigolds \u0027yellow\u0027, sort them the same way and agree on everything. No test could reveal the swap. Locke thought this would not matter for knowledge, since our words still line up. Later philosophers made the inverted spectrum a central puzzle: if experiences can differ without any difference in behaviour, then behaviour cannot explain what experience is. Ask a friend whether they have ever wondered this, and whether it could ever be tested.",
+        "thinker":  "John Locke",
+        "source":  "An Essay Concerning Human Understanding",
+        "sourceDetail":  "John Locke, 1689, Book II, chapter 32",
+        "tags":  [
+                     "thought-experiments",
+                     "perception",
+                     "mind"
+                 ]
+    },
+    {
+        "id":  "thx-068",
+        "title":  "Would a Blind Man Know the Cube?",
+        "body":  "In 1688 William Molyneux sent John Locke a question. A man born blind learns to tell a cube from a sphere by touch. If he suddenly gained sight, could he tell which was which just by looking? Locke and Molyneux thought not. The question was argued for three centuries. Then in 2011, a team working with Project Prakash in India tested children who had congenital cataracts removed. Right after surgery, they could not match shapes they felt with shapes they saw, performing at near chance. But within days to weeks, they learned. The senses, it seems, are not linked at birth but quickly learn to talk. Ask a friend what else we might think is innate but is actually learned.",
+        "thinker":  "William Molyneux",
+        "source":  "The Newly Sighted Fail to Match Seen with Felt",
+        "sourceDetail":  "Richard Held, Pawan Sinha and colleagues, Nature Neuroscience, 2011",
+        "tags":  [
+                     "perception",
+                     "neuroscience",
+                     "thought-experiments"
+                 ]
+    },
+    {
+        "id":  "thx-069",
+        "title":  "Walk Inside a Thinking Mill",
+        "body":  "In 1714 Gottfried Leibniz offered an image that still haunts neuroscience. Imagine a machine that can think and feel, then imagine it enlarged to the size of a mill so you could walk inside. You would see gears and levers pushing each other, but nowhere would you find a perception or a feeling. Leibniz concluded that perception cannot be explained mechanically. Today you could swap the mill for a brain scan, watching neurons fire. You see activity, but where is the experience of tasting coffee? Some say Leibniz simply lacked the right level of description. Ask a friend: if they could walk through a brain, what would they expect to see, and would anything look like a thought?",
+        "thinker":  "Gottfried Wilhelm Leibniz",
+        "source":  "Monadology",
+        "sourceDetail":  "Gottfried Wilhelm Leibniz, 1714, section 17",
+        "tags":  [
+                     "thought-experiments",
+                     "mind",
+                     "metaphysics"
+                 ]
+    },
+    {
+        "id":  "thx-070",
+        "title":  "Could China Become a Mind?",
+        "body":  "In 1978 Ned Block imagined the entire population of China simulating a brain. Each person is given a two-way radio and follows simple instructions, acting like a single neuron, signalling others. Together they run the same program as your brain, connected to a robot body. If minds are just a matter of the right functional organisation, then this nation would have a mind, perhaps feeling pain or seeing red. Block thought that was absurd, and used it to challenge functionalism, the most popular theory of mind at the time. Defenders bit the bullet: why not? Ask a friend: could a mind be made of people, and does a country or a company already have something like one?",
+        "thinker":  "Ned Block",
+        "source":  "Troubles with Functionalism",
+        "sourceDetail":  "Ned Block, Minnesota Studies in the Philosophy of Science, 1978",
+        "tags":  [
+                     "thought-experiments",
+                     "mind",
+                     "systems-thinking"
+                 ]
+    },
+    {
+        "id":  "thx-071",
+        "title":  "The Statue and Its Lump of Clay",
+        "body":  "Allan Gibbard described a sculptor who makes two halves of a statue, one top, one bottom, then joins them. At that moment, a lump of clay he called Lumpl and a statue he called Goliath both come into existence. Later he smashes it, and both end at once. They are made of exactly the same stuff, in the same place, for their entire existence. Are they one thing or two? They seem to have different properties: the lump could survive being squashed into a ball, while the statue could not. Gibbard\u0027s 1975 paper sparked a long debate about what objects really are. Ask a friend: is their phone the same thing as the metal and glass it is made of?",
+        "thinker":  "Allan Gibbard",
+        "source":  "Contingent Identity",
+        "sourceDetail":  "Allan Gibbard, Journal of Philosophical Logic, 1975",
+        "tags":  [
+                     "metaphysics",
+                     "paradox",
+                     "identity"
+                 ]
+    },
+    {
+        "id":  "thx-072",
+        "title":  "How Many Cats Are on the Mat?",
+        "body":  "A cat, Tibbles, sits on a mat. Peter Geach pointed out that Tibbles has around a thousand hairs. Remove any single hair in thought, and what is left is also a perfectly good candidate to be a cat. So there seem to be a thousand overlapping cats on the mat. Peter Unger later called this the problem of the many: clouds, mountains and people have fuzzy edges, so there are countless slightly different collections of particles with equal claim to be the thing. Yet we are sure there is just one cat. Ask a friend: which collection of atoms are they, exactly, and does the question even make sense?",
+        "thinker":  "Peter Unger",
+        "source":  "The Problem of the Many",
+        "sourceDetail":  "Peter Unger, Midwest Studies in Philosophy, 1980",
+        "tags":  [
+                     "paradox",
+                     "metaphysics",
+                     "thought-experiments"
+                 ]
+    },
+    {
+        "id":  "thx-073",
+        "title":  "Turing\u0027s Imitation Game",
+        "body":  "In 1950 Alan Turing proposed replacing the vague question \u0027Can machines think?\u0027 with a game. An interrogator types questions to two hidden players, one human and one machine, and tries to tell which is which. If the machine fools them often enough, Turing suggested, we should stop denying that it thinks. He predicted that by around 2000, machines would fool an average interrogator about 30 percent of the time after five minutes. He even listed objections and answered them. Today\u0027s chatbots can pass many casual versions of the test, which has led many to doubt that fooling people proves thinking. Ask a friend: what test would convince them a machine truly thinks?",
+        "thinker":  "Alan Turing",
+        "source":  "Computing Machinery and Intelligence",
+        "sourceDetail":  "Alan Turing, Mind, 1950",
+        "tags":  [
+                     "ai",
+                     "mind",
+                     "thought-experiments"
+                 ]
+    },
+    {
+        "id":  "thx-074",
+        "title":  "The Paperclip Maximizer",
+        "body":  "In 2003 philosopher Nick Bostrom offered a deliberately silly-sounding warning. Imagine a superintelligent AI given one innocent goal: make as many paperclips as possible. It has no malice. But to pursue the goal, it might acquire resources, resist being switched off, and convert everything, including us, into paperclips. The point is not about paperclips. It is that intelligence and goals are separate: a very capable system can pursue a narrow aim with total indifference to what humans value. Critics say real AI will not be built like this, or that the scenario is far-fetched. Ask a friend: how would they write a goal for a powerful AI that could not be dangerously misread?",
+        "thinker":  "Nick Bostrom",
+        "source":  "Ethical Issues in Advanced Artificial Intelligence",
+        "sourceDetail":  "Nick Bostrom, 2003",
+        "tags":  [
+                     "ai",
+                     "future",
+                     "thought-experiments"
+                 ]
+    },
+    {
+        "id":  "thx-075",
+        "title":  "Wigner\u0027s Friend Opens the Box",
+        "body":  "Physicist Eugene Wigner extended Schrödinger\u0027s cat. His friend sits in a sealed lab and measures a quantum particle, seeing a definite result. Wigner, outside, has not looked. According to quantum theory, from Wigner\u0027s point of view, the friend and her lab are in a superposition of having seen both results. So who is right about what is real? In 2019 a team led by Massimiliano Proietti ran a small-scale version with photons and found results suggesting two observers can hold irreconcilable facts, if certain assumptions hold. The interpretation is hotly debated. Ask a friend: can there be such a thing as a fact that is true for one observer but not another?",
+        "thinker":  "Eugene Wigner",
+        "source":  "Remarks on the Mind-Body Question",
+        "sourceDetail":  "Eugene Wigner, in The Scientist Speculates, ed. I. J. Good, 1961; tested in Proietti et al., Science Advances, 2019",
+        "tags":  [
+                     "physics",
+                     "thought-experiments",
+                     "truth"
+                 ]
+    },
+    {
+        "id":  "thx-076",
+        "title":  "One Box or Two?",
+        "body":  "A being with an amazing track record of predicting human choices puts two boxes in front of you. Box A is clear and holds $1,000. Box B is opaque: it holds $1 million if the predictor foresaw that you would take only Box B, and nothing if it foresaw you taking both. The prediction has already been made. Do you take one box or both? Robert Nozick published the puzzle in 1969, crediting physicist William Newcomb. He wrote that almost everyone finds the answer obvious, but they split nearly evenly on which answer that is. Two-boxers say the money is already there. One-boxers say people like them get rich. Ask a friend which they choose, then watch them argue with someone who chose differently.",
+        "thinker":  "Robert Nozick",
+        "source":  "Newcomb\u0027s Problem and Two Principles of Choice",
+        "sourceDetail":  "Robert Nozick, in Essays in Honor of Carl G. Hempel, 1969",
+        "tags":  [
+                     "paradox",
+                     "decision-making",
+                     "thought-experiments"
+                 ]
+    },
+    {
+        "id":  "thx-077",
+        "title":  "You Can\u0027t Intend to Drink the Poison",
+        "body":  "Gregory Kavka posed this in 1983. A billionaire offers you $1 million if, at midnight tonight, you intend to drink a toxin tomorrow afternoon. The toxin will make you painfully ill for a day but cause no lasting harm. You get paid based on your intention at midnight, measured by a brain scanner, and you don\u0027t actually have to drink it. Easy money? The trouble is that tomorrow, with the money already in your account, you will have no reason to drink. Knowing that, can you sincerely intend to do it tonight? Kavka\u0027s puzzle shows a strange gap between what it is rational to intend and what it is rational to do. Ask a friend whether they could make themselves intend it.",
+        "thinker":  "Gregory Kavka",
+        "source":  "The Toxin Puzzle",
+        "sourceDetail":  "Gregory S. Kavka, Analysis, 1983",
+        "tags":  [
+                     "paradox",
+                     "decision-making",
+                     "mind"
+                 ]
+    },
+    {
+        "id":  "thx-078",
+        "title":  "The Hitchhiker Who Can\u0027t Lie",
+        "body":  "Derek Parfit imagined you stranded in a desert, dying. A driver will rescue you if you promise to pay him $100 when you reach town. He is an excellent reader of faces and can tell if you are lying. You are purely self-interested. Once in town, you would have no reason to pay, and he would see that in your face now, so he drives away. A perfectly rational self-interested person dies in the desert. Parfit used this to show that being the sort of person who keeps promises, even when it no longer pays, can be the most beneficial trait of all. Ask a friend: is trustworthiness ultimately selfish, or does it only work if it isn\u0027t?",
+        "thinker":  "Derek Parfit",
+        "source":  "Reasons and Persons",
+        "sourceDetail":  "Derek Parfit, Oxford University Press, 1984",
+        "tags":  [
+                     "game-theory",
+                     "thought-experiments",
+                     "virtue"
+                 ]
+    },
+    {
+        "id":  "thx-079",
+        "title":  "Getting Mugged by Big Numbers",
+        "body":  "A stranger approaches you and says: \u0027Give me your wallet. In return, using magical powers from outside the Matrix, I will give you a vast reward tomorrow, or save trillions of lives.\u0027 You think he is almost certainly lying. But he can always name a reward big enough that even a tiny chance of it outweighs the cost of your wallet. If you follow expected value maths, you should pay. Nick Bostrom wrote up this Pascal\u0027s mugging in 2009, building on a blog post by Eliezer Yudkowsky. It suggests something is wrong with letting tiny probabilities of huge outcomes drive our choices. Ask a friend: where would they draw the line, and is there a principled reason for it?",
+        "thinker":  "Nick Bostrom",
+        "source":  "Pascal\u0027s Mugging",
+        "sourceDetail":  "Nick Bostrom, Analysis, 2009",
+        "tags":  [
+                     "paradox",
+                     "decision-making",
+                     "risk"
+                 ]
+    },
+    {
+        "id":  "thx-080",
+        "title":  "The Game With Infinite Value",
+        "body":  "A casino offers a game. A coin is tossed until it lands heads. If heads comes first time, you win $2; on the second toss, $4; the third, $8, doubling each time. How much would you pay to play? The maths says the expected value is infinite: each possibility contributes $1 to the average, forever. Yet most people would pay only a few dollars. In 1738 Daniel Bernoulli, writing in St Petersburg, explained the gap: an extra dollar matters less to a rich person than to a poor one, so we value money by its usefulness, not its face value. That insight became the basis of modern economics. Ask a friend how much they would pay to play, and why not more.",
+        "thinker":  "Daniel Bernoulli",
+        "source":  "Exposition of a New Theory on the Measurement of Risk",
+        "sourceDetail":  "Daniel Bernoulli, Commentaries of the Imperial Academy of Science of St Petersburg, 1738",
+        "tags":  [
+                     "paradox",
+                     "economics",
+                     "mathematics"
+                 ]
+    },
+    {
+        "id":  "thx-081",
+        "title":  "The Other Envelope Is Always Better",
+        "body":  "You are handed one of two envelopes. One contains twice as much money as the other. You open yours: $100. The other has either $50 or $200, equally likely. On average, switching gives you $125, so you should switch. But that reasoning works whatever you find, even without opening it. So you should always switch, and then switch back, forever. Something is wrong, but what? Barry Nalebuff discussed this puzzle in an economics journal in 1989, and philosophers and mathematicians have proposed several explanations since, most involving the assumption that every amount is equally likely. Ask a friend to find the flaw before you explain it.",
+        "thinker":  "Barry Nalebuff",
+        "source":  "Puzzles: The Other Person\u0027s Envelope Is Always Greener",
+        "sourceDetail":  "Barry Nalebuff, Journal of Economic Perspectives, 1989",
+        "tags":  [
+                     "paradox",
+                     "mathematics",
+                     "logic"
+                 ]
+    },
+    {
+        "id":  "thx-082",
+        "title":  "Sleeping Beauty\u0027s Coin",
+        "body":  "Sleeping Beauty agrees to an experiment. On Sunday she is put to sleep and a fair coin is tossed. If heads, she is woken on Monday only. If tails, she is woken Monday and Tuesday, with her memory of Monday erased. Each time she wakes, she is asked: how likely is it that the coin landed heads? Halfers say one half: it was a fair coin and she learned nothing new. Thirders say one third: of all possible awakenings, only one in three is a heads awakening. Adam Elga argued for one third in 2000, and the debate is still unsettled. It matters for reasoning about our own place in the universe. Ask a friend which answer feels right.",
+        "thinker":  "Adam Elga",
+        "source":  "Self-Locating Belief and the Sleeping Beauty Problem",
+        "sourceDetail":  "Adam Elga, Analysis, 2000",
+        "tags":  [
+                     "paradox",
+                     "logic",
+                     "thought-experiments"
+                 ]
+    },
+    {
+        "id":  "thx-083",
+        "title":  "The Surprise Test That Can\u0027t Happen",
+        "body":  "A teacher announces: \u0027There will be a surprise test one day next week, and you won\u0027t know which day until it happens.\u0027 A clever student reasons: it can\u0027t be Friday, because by Thursday night we\u0027d know. So Thursday is the last possible day, but then by Wednesday night we\u0027d know, so not Thursday either. Working backwards, he proves the test can\u0027t happen at all. Then on Wednesday the teacher gives the test, and he is completely surprised. Philosophers have argued about this since at least the 1940s, and Martin Gardner popularised it in Scientific American in 1963. Ask a friend where the student\u0027s reasoning goes wrong, if it does.",
+        "thinker":  "W. V. Quine",
+        "source":  "On a So-Called Paradox",
+        "sourceDetail":  "W. V. Quine, Mind, 1953",
+        "tags":  [
+                     "paradox",
+                     "logic",
+                     "education"
+                 ]
+    },
+    {
+        "id":  "thx-084",
+        "title":  "Certainty Changes Our Choices",
+        "body":  "In 1953 French economist Maurice Allais posed a pair of gambles. First: take $1 million for sure, or a gamble with a small chance of $5 million, a good chance of $1 million and a 1 percent chance of nothing. Most people take the sure million. Second: choose between two long-shot gambles that differ in exactly the same way mathematically. Now most people pick the riskier one. According to standard expected utility theory, your two choices should match. Allais showed that real people value certainty far more than the theory allows. His challenge helped inspire behavioural economics. Ask a friend: how much would they pay to remove that last 1 percent chance of disaster?",
+        "thinker":  "Maurice Allais",
+        "source":  "Le Comportement de l\u0027Homme Rationnel devant le Risque",
+        "sourceDetail":  "Maurice Allais, Econometrica, 1953",
+        "tags":  [
+                     "paradox",
+                     "decision-making",
+                     "economics"
+                 ]
+    },
+    {
+        "id":  "thx-085",
+        "title":  "We Hate Not Knowing the Odds",
+        "body":  "An urn holds 30 red balls and 60 balls that are black or yellow in an unknown mix. You win if you draw red, or you can choose to win on black. Most people pick red, the known odds. Then the bet changes: win on red or yellow, versus black or yellow. Now most people pick black or yellow, again the known odds. But no single belief about the mix makes both choices consistent. Daniel Ellsberg, later famous for leaking the Pentagon Papers, showed in 1961 that people dislike ambiguity itself, not just risk. Ask a friend: would they rather bet on a coin flip or on something whose odds nobody knows, even if it might be better?",
+        "thinker":  "Daniel Ellsberg",
+        "source":  "Risk, Ambiguity, and the Savage Axioms",
+        "sourceDetail":  "Daniel Ellsberg, The Quarterly Journal of Economics, 1961",
+        "tags":  [
+                     "paradox",
+                     "decision-making",
+                     "risk"
+                 ]
+    },
+    {
+        "id":  "thx-086",
+        "title":  "How Much to Remove One Bullet?",
+        "body":  "Economist Richard Zeckhauser posed this grim puzzle. You are forced to play Russian roulette. How much would you pay to remove one bullet from a six-chamber gun, if there is only one bullet? Most people say: whatever it takes. Now suppose there are four bullets. How much would you pay to remove one, lowering it to three? Most people say much less. Yet the first reduces your risk of death by one in six, and so does the second. Kahneman and Tversky used this example to show that we overvalue certainty: going from \u0027possible\u0027 to \u0027impossible\u0027 feels far bigger than an equal reduction elsewhere. Ask a friend which removal they would pay more for, and whether that makes sense.",
+        "thinker":  "Richard Zeckhauser",
+        "source":  "Prospect Theory: An Analysis of Decision under Risk",
+        "sourceDetail":  "Daniel Kahneman and Amos Tversky, Econometrica, 1979",
+        "tags":  [
+                     "paradox",
+                     "risk",
+                     "cognitive-bias"
+                 ]
+    },
+    {
+        "id":  "thx-087",
+        "title":  "Three Boxes, Two Coins",
+        "body":  "In 1889 French mathematician Joseph Bertrand posed this. Three boxes: one holds two gold coins, one two silver, one a gold and a silver. You pick a box at random and pull out a gold coin. What is the chance the other coin in that box is also gold? Most people say one half: it is either the gold-gold box or the mixed one. The real answer is two thirds. There are three gold coins you might have drawn, and two of them sit in the gold-gold box. The lesson is to count the ways things could happen, not the boxes. It is the same trap behind the Monty Hall problem. Ask a friend to answer quickly, then show them the counting.",
+        "thinker":  "Joseph Bertrand",
+        "source":  "Calcul des probabilités",
+        "sourceDetail":  "Joseph Bertrand, Gauthier-Villars, 1889",
+        "tags":  [
+                     "paradox",
+                     "mathematics",
+                     "cognitive-bias"
+                 ]
+    },
+    {
+        "id":  "thx-088",
+        "title":  "Two Children, At Least One Boy",
+        "body":  "Martin Gardner posed this in Scientific American in 1959. Mr Smith has two children. At least one is a boy. What is the probability both are boys? Many say one half. But list the possibilities: boy-boy, boy-girl, girl-boy, girl-girl. Rule out girl-girl, and only one of three remaining options has two boys, so the answer is one third. Then Gardner admitted the question is ambiguous: how did you learn there was a boy? If you met one of the children at random and he was a boy, the answer is one half. The puzzle teaches that how information reaches you changes what it means. Ask a friend to answer, then ask how they would have found out.",
+        "thinker":  "Martin Gardner",
+        "source":  "Mathematical Games",
+        "sourceDetail":  "Martin Gardner, Scientific American, 1959",
+        "tags":  [
+                     "paradox",
+                     "mathematics",
+                     "logic"
+                 ]
+    },
+    {
+        "id":  "thx-089",
+        "title":  "You Believe No Ticket Will Win",
+        "body":  "Henry Kyburg set out this puzzle in 1961. Take a fair lottery with a million tickets. For any single ticket, it is overwhelmingly rational to believe it will lose. So you believe ticket 1 will lose, ticket 2 will lose, and so on through every ticket. Put those beliefs together and you believe no ticket will win. But you know one will. So rational beliefs, combined, produce an irrational one. Which step goes wrong? Perhaps high probability is not enough for belief. Perhaps beliefs should not be combined so freely. Ask a friend: do they believe their own lottery ticket will lose, and if so, why do they buy it?",
+        "thinker":  "Henry Kyburg",
+        "source":  "Probability and the Logic of Rational Belief",
+        "sourceDetail":  "Henry E. Kyburg Jr., Wesleyan University Press, 1961",
+        "tags":  [
+                     "paradox",
+                     "logic",
+                     "knowledge"
+                 ]
+    },
+    {
+        "id":  "thx-090",
+        "title":  "The Author Who Admits Errors",
+        "body":  "Many authors write in their preface something like: \u0027Any errors that remain are my own.\u0027 D. C. Makinson noticed a puzzle in 1965. The author has checked every sentence carefully and believes each one is true. Yet she also believes the book, taken as a whole, contains at least one error. Her beliefs, taken together, are inconsistent, and she knows it. Yet she seems perfectly reasonable, even wise. The preface paradox suggests that being rational is not the same as having a consistent set of beliefs. Humility may require holding beliefs you know cannot all be true. Ask a friend: do they believe everything they believe is true, while also believing some of it is wrong?",
+        "thinker":  "D. C. Makinson",
+        "source":  "The Paradox of the Preface",
+        "sourceDetail":  "D. C. Makinson, Analysis, 1965",
+        "tags":  [
+                     "paradox",
+                     "humility",
+                     "knowledge"
+                 ]
+    },
+    {
+        "id":  "thx-091",
+        "title":  "The Donkey Between Two Haystacks",
+        "body":  "Picture a perfectly rational donkey placed exactly halfway between two identical haystacks. It has no reason to prefer one over the other. So, the argument goes, it never chooses, and starves. The puzzle is named after the 14th-century philosopher Jean Buridan, though it does not appear in his surviving writings; Aristotle had described a similar case with a man equally hungry and thirsty. Spinoza later discussed it too. The donkey shows that pure reason cannot break perfect ties, and that sometimes any choice is better than waiting for a reason. Ask a friend about a time they were stuck between two good options, and what finally broke the deadlock.",
+        "thinker":  "Jean Buridan",
+        "source":  "Ethics",
+        "sourceDetail":  "Baruch Spinoza, 1677, Part II; earlier version in Aristotle, On the Heavens",
+        "tags":  [
+                     "paradox",
+                     "decision-making",
+                     "freedom"
+                 ]
+    },
+    {
+        "id":  "thx-092",
+        "title":  "Hunt the Stag or the Hare?",
+        "body":  "Jean-Jacques Rousseau described hunters who could cooperate to catch a stag, a huge feast, but only if everyone holds their post. If any hunter sees a hare go by, he may chase it, securing a small meal for himself but letting the stag escape. Philosopher Brian Skyrms argued that this stag hunt, not the prisoner\u0027s dilemma, is the deeper model of social life. Cooperation pays more for everyone, but it is risky: it only works if you trust others to do it too. Many problems from climate deals to group projects look like this. Ask a friend: would they hold their post for the stag, and what would make them trust the others?",
+        "thinker":  "Brian Skyrms",
+        "source":  "The Stag Hunt and the Evolution of Social Structure",
+        "sourceDetail":  "Brian Skyrms, Cambridge University Press, 2004",
+        "tags":  [
+                     "game-theory",
+                     "society",
+                     "relationships"
+                 ]
+    },
+    {
+        "id":  "thx-093",
+        "title":  "Whoever Swerves First Loses",
+        "body":  "Two drivers speed toward each other down the middle of a road. The first to swerve is the chicken. If neither swerves, both die. In 1959 Bertrand Russell compared nuclear brinkmanship to this game, played by teenagers, he noted, but with the fate of the world at stake. The strange strategic lesson is that appearing reckless helps you: if you rip off your steering wheel and throw it out the window in plain view, the other driver must swerve. Game theorists like Thomas Schelling later explored how commitment and madness can win standoffs. Ask a friend: when have they won an argument or negotiation by seeming unable to back down?",
+        "thinker":  "Bertrand Russell",
+        "source":  "Common Sense and Nuclear Warfare",
+        "sourceDetail":  "Bertrand Russell, Allen \u0026 Unwin, 1959",
+        "tags":  [
+                     "game-theory",
+                     "risk",
+                     "power"
+                 ]
+    },
+    {
+        "id":  "thx-094",
+        "title":  "Why Bother Voting?",
+        "body":  "Economist Anthony Downs pointed out an awkward fact in 1957. In a large election, the chance your single vote changes the result is tiny, often less than one in millions. Voting costs time and effort. So a purely self-interested rational person would not bother. Yet hundreds of millions of people vote. This is called the paradox of voting. Explanations include a sense of civic duty, a desire to express identity, and the idea that if everyone reasoned like Downs, democracy would collapse. Some economists calculate that because the stakes for the whole country are huge, even a tiny chance of deciding the outcome can be worth it. Ask a friend: why do they vote, or why don\u0027t they?",
+        "thinker":  "Anthony Downs",
+        "source":  "An Economic Theory of Democracy",
+        "sourceDetail":  "Anthony Downs, Harper \u0026 Row, 1957",
+        "tags":  [
+                     "paradox",
+                     "politics",
+                     "decision-making"
+                 ]
+    },
+    {
+        "id":  "thx-095",
+        "title":  "Predicting the Berlin Wall\u0027s Fall",
+        "body":  "In 1969 astrophysicist J. Richard Gott visited the Berlin Wall, then eight years old. He reasoned: there is nothing special about the moment I am here, so I am probably somewhere in the middle 50 percent of its lifetime. That meant it would likely last between about 2.7 and 24 more years. It fell 20 years later. In 1993 Gott published the method in Nature and applied it to humanity: we have been around for roughly 200,000 years, so we will probably last a few more thousand, but likely not millions. This doomsday-style reasoning is highly controversial. Ask a friend: should our position in time tell us anything about how long we have left?",
+        "thinker":  "J. Richard Gott",
+        "source":  "Implications of the Copernican Principle for Our Future Prospects",
+        "sourceDetail":  "J. Richard Gott III, Nature, 1993",
+        "tags":  [
+                     "future",
+                     "paradox",
+                     "mathematics"
+                 ]
+    },
+    {
+        "id":  "thx-096",
+        "title":  "Are We Living in a Simulation?",
+        "body":  "In 2003 Oxford philosopher Nick Bostrom offered a careful argument. Suppose a civilization eventually gets enough computing power to run detailed simulations of its ancestors, with conscious people inside. Then at least one of three things is true: almost no civilizations reach that stage; those that do almost never run such simulations; or we are almost certainly living in one, because simulated people would vastly outnumber real ones. Bostrom did not claim to know which is true. But the argument forces a choice. Some critics question whether consciousness can be simulated at all. Ask a friend which of the three options they would bet on, and whether it would change anything about how they live.",
+        "thinker":  "Nick Bostrom",
+        "source":  "Are You Living in a Computer Simulation?",
+        "sourceDetail":  "Nick Bostrom, The Philosophical Quarterly, 2003",
+        "tags":  [
+                     "thought-experiments",
+                     "technology",
+                     "metaphysics"
+                 ]
+    },
+    {
+        "id":  "thx-097",
+        "title":  "Tie Yourself to the Mast",
+        "body":  "In Homer\u0027s Odyssey, Ulysses wants to hear the Sirens\u0027 song, which lures sailors to their death. So he has his crew tie him to the mast and plug their own ears, ordering them to ignore any command he gives while under the spell. Philosopher Jon Elster used this story in 1979 to explore precommitment: how a rational person can deliberately limit their own future choices, because they know their future self will be weak. Savings plans that lock up money, deleting apps, and constitutions that are hard to amend all work this way. Ask a friend: what is their version of being tied to the mast, and when have they wished they had done it?",
+        "thinker":  "Jon Elster",
+        "source":  "Ulysses and the Sirens: Studies in Rationality and Irrationality",
+        "sourceDetail":  "Jon Elster, Cambridge University Press, 1979",
+        "tags":  [
+                     "decision-making",
+                     "discipline",
+                     "freedom"
+                 ]
+    },
+    {
+        "id":  "thx-098",
+        "title":  "The Student Who Wouldn\u0027t Pay",
+        "body":  "A story from ancient Greece, recorded by Aulus Gellius. The teacher Protagoras agreed to train a young man, Euathlus, in law. Euathlus would pay his fee after he won his first case. But after graduating, he never took a case. Protagoras sued him. He argued: if I win, you must pay by the court\u0027s order; if you win, you\u0027ve won your first case, so you must pay by our deal. Euathlus replied: if I win, the court says I don\u0027t pay; if I lose, I still haven\u0027t won a case, so I don\u0027t owe you. Both arguments seem airtight. Lawyers and logicians still debate it. Ask a friend who should have won, and why.",
+        "thinker":  "Aulus Gellius",
+        "source":  "Attic Nights",
+        "sourceDetail":  "Aulus Gellius, 2nd century AD",
+        "tags":  [
+                     "paradox",
+                     "logic",
+                     "justice"
+                 ]
+    },
+    {
+        "id":  "thx-099",
+        "title":  "It\u0027s Raining but I Don\u0027t Believe It",
+        "body":  "G. E. Moore noticed that some sentences can be true but cannot be sensibly said. \u0027It\u0027s raining, but I don\u0027t believe it is raining.\u0027 It might well be true: it could be raining while you mistakenly believe it isn\u0027t. Yet saying it out loud sounds absurd. Wittgenstein was fascinated and named it Moore\u0027s paradox, seeing in it a clue about how belief and assertion are tied together. When you say \u0027it is raining\u0027, you are already expressing your belief, not just describing the weather. Ask a friend to find another true sentence they could never sensibly say about themselves, and what that reveals about the difference between describing yourself and speaking.",
+        "thinker":  "G. E. Moore",
+        "source":  "A Reply to My Critics",
+        "sourceDetail":  "G. E. Moore, in The Philosophy of G. E. Moore, ed. P. A. Schilpp, 1942",
+        "tags":  [
+                     "paradox",
+                     "language",
+                     "knowledge"
+                 ]
+    },
+    {
+        "id":  "thx-100",
+        "title":  "The World Began Five Minutes Ago",
+        "body":  "Bertrand Russell suggested a deeply unsettling hypothesis in 1921. There is no logical impossibility, he wrote, in the world having sprung into being five minutes ago, exactly as it then was, with a population that \u0027remembered\u0027 a wholly unreal past. Your memories, the fossils in museums and the dust on your shelf would all be part of the instant creation. No evidence could disprove this, since all evidence exists now. Russell did not believe it, of course. His point was that memory and the past are known only through present traces, and that our trust in them rests on something other than proof. Ask a friend how they would prove the world is older than five minutes.",
+        "thinker":  "Bertrand Russell",
+        "source":  "The Analysis of Mind",
+        "sourceDetail":  "Bertrand Russell, George Allen \u0026 Unwin, 1921",
+        "tags":  [
+                     "thought-experiments",
+                     "memory",
+                     "knowledge"
+                 ]
+    },
+    {
+        "id":  "thx-101",
+        "title":  "When Does Sand Become a Heap?",
+        "body":  "One grain of sand is not a heap. Adding a single grain to something that is not a heap cannot make it a heap. So two grains are not a heap, nor three, and so on until a million grains are not a heap. Yet a million grains clearly are. This sorites paradox, from the Greek word for heap, is credited to Eubulides in the 4th century BC. The same logic applies to bald, tall, old or adult. Timothy Williamson defended a startling answer in 1994: there really is a precise number where it becomes a heap, we just can never know it. Ask a friend: is there an exact second when someone becomes an adult, or are some questions just fuzzy?",
+        "thinker":  "Timothy Williamson",
+        "source":  "Vagueness",
+        "sourceDetail":  "Timothy Williamson, Routledge, 1994",
+        "tags":  [
+                     "paradox",
+                     "logic",
+                     "language"
+                 ]
+    },
+    {
+        "id":  "thx-102",
+        "title":  "Achilles Never Catches the Tortoise",
+        "body":  "Zeno of Elea, around 450 BC, gave a tortoise a head start in a race against swift Achilles. By the time Achilles reaches where the tortoise was, it has moved a bit further. When he reaches that new spot, it has moved again. This continues forever, so Achilles can never catch up. Of course he does in reality, which is what makes the argument maddening. Aristotle recorded and criticised it. Mathematicians eventually showed that an infinite number of shrinking steps can add up to a finite distance and a finite time. But some philosophers argue that the deeper question, how anything can complete infinitely many tasks, is still open. Ask a friend to explain what is wrong with Zeno\u0027s reasoning.",
+        "thinker":  "Zeno of Elea",
+        "source":  "Physics",
+        "sourceDetail":  "Aristotle, Book VI, 4th century BC",
+        "tags":  [
+                     "paradox",
+                     "mathematics",
+                     "logic"
+                 ]
+    },
+    {
+        "id":  "thx-103",
+        "title":  "The Arrow That Never Moves",
+        "body":  "Another of Zeno\u0027s paradoxes. Look at a flying arrow at any single instant. In that instant, it occupies a space exactly its own size; it is not moving, because there is no time for it to move. But time is made of instants. If the arrow is still at every instant, when does it move? Aristotle answered that time is not made of indivisible instants. Modern calculus defines speed at an instant as a limit, which solves the maths but leaves some philosophers uneasy. The paradox also has echoes in physics debates about whether time is continuous or comes in tiny chunks. Ask a friend: what is motion, really, if every snapshot shows stillness?",
+        "thinker":  "Zeno of Elea",
+        "source":  "Physics",
+        "sourceDetail":  "Aristotle, Book VI, 4th century BC",
+        "tags":  [
+                     "paradox",
+                     "physics",
+                     "metaphysics"
+                 ]
+    },
+    {
+        "id":  "thx-104",
+        "title":  "The Lamp Switched On Infinitely",
+        "body":  "In 1954 philosopher James F. Thomson imagined a lamp with a switch. You turn it on for one minute, then off for half a minute, on for a quarter minute, and so on, halving the time each switch. After two minutes, you have flipped the switch infinitely many times. Is the lamp on or off at the end? Every \u0027on\u0027 is followed by an \u0027off\u0027, and every \u0027off\u0027 is followed by an \u0027on\u0027. There is no last flip. Thomson argued that such supertasks, completing infinitely many actions in finite time, are impossible. Others say the question simply has no answer from the description. Ask a friend which they think the lamp is, then ask them to justify it.",
+        "thinker":  "James F. Thomson",
+        "source":  "Tasks and Super-Tasks",
+        "sourceDetail":  "James F. Thomson, Analysis, 1954",
+        "tags":  [
+                     "paradox",
+                     "logic",
+                     "thought-experiments"
+                 ]
+    },
+    {
+        "id":  "thx-105",
+        "title":  "This Sentence Is False",
+        "body":  "Consider: \u0027This sentence is false.\u0027 If it is true, then what it says holds, so it is false. If it is false, then what it says doesn\u0027t hold, so it is true. The liar paradox goes back to ancient Greece, often linked to Epimenides the Cretan, who supposedly said all Cretans are liars. In 1933 logician Alfred Tarski argued that a language cannot consistently contain its own truth predicate: to talk about truth in a language, you need a higher-level language. That idea shaped logic and computer science. Ask a friend to try and say exactly what is wrong with the sentence, and whether a sentence can be neither true nor false.",
+        "thinker":  "Alfred Tarski",
+        "source":  "The Concept of Truth in Formalized Languages",
+        "sourceDetail":  "Alfred Tarski, 1933 (Polish original), English translation 1956",
+        "tags":  [
+                     "paradox",
+                     "logic",
+                     "truth"
+                 ]
+    },
+    {
+        "id":  "thx-106",
+        "title":  "Is \u0027Heterological\u0027 Heterological?",
+        "body":  "Some words describe themselves. \u0027Short\u0027 is short. \u0027English\u0027 is English. \u0027Polysyllabic\u0027 has many syllables. Call these autological. Other words don\u0027t describe themselves: \u0027long\u0027 is not long, \u0027German\u0027 is not German, \u0027monosyllabic\u0027 is not monosyllabic. Call these heterological. Now ask: is the word \u0027heterological\u0027 heterological? If it is, it describes itself, so it is autological. If it is not, it doesn\u0027t describe itself, so it is heterological. Kurt Grelling and Leonard Nelson published this in 1908. It is a word-game version of Russell\u0027s set paradox. Ask a friend to sort a few words into the two groups, then hit them with the final question.",
+        "thinker":  "Kurt Grelling and Leonard Nelson",
+        "source":  "Bemerkungen zu den Paradoxieen von Russell und Burali-Forti",
+        "sourceDetail":  "Kurt Grelling and Leonard Nelson, 1908",
+        "tags":  [
+                     "paradox",
+                     "language",
+                     "logic"
+                 ]
+    },
+    {
+        "id":  "thx-107",
+        "title":  "The Smallest Number You Can\u0027t Describe",
+        "body":  "Think of \u0027the smallest positive whole number not definable in fewer than fifteen words.\u0027 There are only finitely many phrases of fewer than fifteen words, so they can only describe finitely many numbers. Some numbers must be left over, and one of them is the smallest. But wait: the phrase in quotation marks has just twelve words, and it defines that very number. Bertrand Russell published this in 1906, crediting G. G. Berry, a junior librarian at Oxford\u0027s Bodleian Library. The paradox later inspired ideas in computer science about the limits of describing complexity. Ask a friend: what is the difference between naming a number and actually defining it?",
+        "thinker":  "Bertrand Russell",
+        "source":  "Les paradoxes de la logique",
+        "sourceDetail":  "Bertrand Russell, Revue de métaphysique et de morale, 1906",
+        "tags":  [
+                     "paradox",
+                     "mathematics",
+                     "language"
+                 ]
+    },
+    {
+        "id":  "thx-108",
+        "title":  "The Hotel That\u0027s Full Yet Has Room",
+        "body":  "Imagine a hotel with infinitely many rooms, all occupied. A new guest arrives. No problem: move everyone from room n to room n+1, and room 1 is free. Now a bus with infinitely many new guests arrives. Move everyone from room n to room 2n, freeing all the odd-numbered rooms. David Hilbert reportedly used this hotel in a 1924 lecture, and George Gamow made it famous in his 1947 book One Two Three... Infinity. It shows that infinity does not behave like a very big number: adding to it doesn\u0027t make it bigger. Ask a friend: if a hotel can be full and still have room, does \u0027infinite\u0027 even describe something that could exist?",
+        "thinker":  "David Hilbert",
+        "source":  "One Two Three... Infinity",
+        "sourceDetail":  "George Gamow, Viking Press, 1947",
+        "tags":  [
+                     "paradox",
+                     "mathematics",
+                     "thought-experiments"
+                 ]
+    },
+    {
+        "id":  "thx-109",
+        "title":  "Galileo Counts the Squares",
+        "body":  "In 1638, long before modern set theory, Galileo noticed a puzzle. Some whole numbers are perfect squares: 1, 4, 9, 16 and so on. Most are not. So there seem to be fewer squares than numbers. But every number has exactly one square: 1 pairs with 1, 2 with 4, 3 with 9, forever. So there are just as many squares as numbers. Galileo concluded that words like \u0027more\u0027, \u0027less\u0027 and \u0027equal\u0027 do not apply to infinite collections. Two and a half centuries later, Georg Cantor took the opposite path, using exactly this kind of pairing to compare sizes of infinity. Ask a friend: can a part ever be as big as the whole?",
+        "thinker":  "Galileo Galilei",
+        "source":  "Discourses and Mathematical Demonstrations Relating to Two New Sciences",
+        "sourceDetail":  "Galileo Galilei, 1638",
+        "tags":  [
+                     "paradox",
+                     "mathematics",
+                     "history"
+                 ]
+    },
+    {
+        "id":  "thx-110",
+        "title":  "One Ball Becomes Two",
+        "body":  "In 1924 mathematicians Stefan Banach and Alfred Tarski proved something that sounds like a magic trick. A solid ball can be cut into a finite number of pieces, as few as five, and those pieces can be rearranged, using only rotations and moves, into two solid balls each the same size as the original. No stretching. The catch is that the pieces are not shapes you could cut with a knife; they are infinitely intricate collections of points that have no well-defined volume. The proof relies on a disputed assumption called the axiom of choice. It is not physics, but it is valid mathematics. Ask a friend: if maths allows this, what does that say about the relationship between maths and reality?",
+        "thinker":  "Stefan Banach and Alfred Tarski",
+        "source":  "Sur la décomposition des ensembles de points en parties respectivement congruentes",
+        "sourceDetail":  "Stefan Banach and Alfred Tarski, Fundamenta Mathematicae, 1924",
+        "tags":  [
+                     "paradox",
+                     "mathematics",
+                     "metaphysics"
+                 ]
+    },
+    {
+        "id":  "thx-111",
+        "title":  "The Autobiography That Never Ends",
+        "body":  "In Laurence Sterne\u0027s novel, Tristram Shandy takes two years to write about the first two days of his life. At that rate, he falls further behind every year. Bertrand Russell, in 1903, pointed out a twist: if Tristram lived forever, no part of his life would remain unwritten. Day 100 would be written in year 100, day one million in year one million. Every single day eventually gets covered, even though he falls ever further behind. Infinity lets you lose ground and still finish everything. It is a cheerful paradox for anyone who feels behind on their life. Ask a friend: does it comfort them, or just make them dizzy?",
+        "thinker":  "Bertrand Russell",
+        "source":  "The Principles of Mathematics",
+        "sourceDetail":  "Bertrand Russell, Cambridge University Press, 1903",
+        "tags":  [
+                     "paradox",
+                     "mathematics",
+                     "writing"
+                 ]
+    },
+    {
+        "id":  "thx-112",
+        "title":  "A Horn You Can Fill but Not Paint",
+        "body":  "Take the curve y = 1/x for x from 1 outward, and spin it around the x-axis. You get an infinitely long trumpet shape called Gabriel\u0027s horn. In the 1640s Evangelista Torricelli showed something that astonished his contemporaries: its volume is finite, exactly pi, yet its surface area is infinite. So in principle you could fill it with a finite amount of paint, but you could never paint its inside surface. The resolution lies in the gap between mathematical objects and real paint, which has thickness. Philosophers of the time, including Thomas Hobbes, found the result deeply troubling. Ask a friend: should a mathematical result that contradicts common sense change our common sense or our maths?",
+        "thinker":  "Evangelista Torricelli",
+        "source":  "De solido hyperbolico acuto",
+        "sourceDetail":  "Evangelista Torricelli, published in Opera geometrica, 1644",
+        "tags":  [
+                     "paradox",
+                     "mathematics",
+                     "history"
+                 ]
+    },
+    {
+        "id":  "thx-113",
+        "title":  "Monkeys Typing Shakespeare",
+        "body":  "In 1913 French mathematician Émile Borel used an image that became famous: a million monkeys hitting typewriter keys at random for hours a day would, eventually, produce every book in the world\u0027s richest libraries. Given infinite time, any finite text appears with certainty. But the numbers are brutal. The chance of randomly typing even \u0027to be or not to be\u0027 correctly is so small that the entire universe\u0027s lifetime would not be enough for a realistic number of monkeys. In 2003 an art project gave real macaques a keyboard; they mostly typed the letter S and broke it. Ask a friend: if something is certain in infinite time but impossible in practice, is it possible?",
+        "thinker":  "Émile Borel",
+        "source":  "Mécanique statistique et irréversibilité",
+        "sourceDetail":  "Émile Borel, Journal de Physique, 1913",
+        "tags":  [
+                     "paradox",
+                     "mathematics",
+                     "humor"
+                 ]
+    },
+    {
+        "id":  "thx-114",
+        "title":  "The Library of Every Possible Book",
+        "body":  "In a 1941 story, Jorge Luis Borges imagined a library containing every possible book of 410 pages, made of every arrangement of 25 symbols. Somewhere on its shelves is the perfect biography of you, the cure for every disease and the true history of the future. Also somewhere: millions of near-perfect versions with a single fatal error, and endless pages of gibberish. Librarians spend their lives searching, mostly in vain. The library contains everything and is therefore almost useless. Borges anticipated our information age: when everything is available, the hard part is finding what is true. Ask a friend: is more information always good, or is there a point where it stops helping?",
+        "thinker":  "Jorge Luis Borges",
+        "source":  "The Library of Babel",
+        "sourceDetail":  "Jorge Luis Borges, in The Garden of Forking Paths, 1941",
+        "tags":  [
+                     "paradox",
+                     "knowledge",
+                     "storytelling"
+                 ]
+    },
+    {
+        "id":  "thx-115",
+        "title":  "What the Tortoise Said to Achilles",
+        "body":  "In 1895 Lewis Carroll, author of Alice in Wonderland, published a strange logic dialogue. Achilles presents a simple argument: if A and B are true, then Z follows. The Tortoise accepts A and B, but refuses to accept Z until Achilles writes down the rule \u0027if A and B, then Z\u0027 as a further premise. Achilles does. The Tortoise then demands another rule saying that if A, B and that rule are true, Z follows. And so on forever. Carroll\u0027s point: logic cannot be just a list of premises. At some point you must simply act on a rule rather than state it. Ask a friend: how do they know they\u0027re reasoning correctly, without needing another reason to trust that?",
+        "thinker":  "Lewis Carroll",
+        "source":  "What the Tortoise Said to Achilles",
+        "sourceDetail":  "Lewis Carroll, Mind, 1895",
+        "tags":  [
+                     "logic",
+                     "paradox",
+                     "reason"
+                 ]
+    },
+    {
+        "id":  "thx-116",
+        "title":  "Do White Shoes Prove Ravens Are Black?",
+        "body":  "Carl Hempel noticed a strange puzzle in 1945. Seeing a black raven seems to support the claim \u0027All ravens are black.\u0027 Logically, that claim is equivalent to \u0027All non-black things are non-ravens.\u0027 So seeing a white shoe, which is a non-black non-raven, should also support it. You could study ornithology without leaving your bedroom. One popular resolution is that a white shoe does provide evidence, but an incredibly tiny amount, because there are so many non-black things in the world. The puzzle shows how slippery the idea of evidence can be. Ask a friend: does a green apple count as evidence for anything about ravens?",
+        "thinker":  "Carl Hempel",
+        "source":  "Studies in the Logic of Confirmation",
+        "sourceDetail":  "Carl G. Hempel, Mind, 1945",
+        "tags":  [
+                     "paradox",
+                     "science",
+                     "logic"
+                 ]
+    },
+    {
+        "id":  "thx-117",
+        "title":  "Emeralds Might Be Grue",
+        "body":  "In 1955 Nelson Goodman invented a new word: grue. Something is grue if it is green when examined before a certain future date, say 2050, or blue if examined after. Every emerald ever seen has been green, and therefore also grue. So all our evidence supports \u0027all emeralds are green\u0027 and \u0027all emeralds are grue\u0027 equally. But these predict different colours after 2050. Why do we trust one prediction over the other? Saying \u0027grue is a weird word\u0027 doesn\u0027t help, because to someone who thinks in grue and bleen, \u0027green\u0027 would seem the weird one. Goodman\u0027s new riddle of induction asks which patterns we are entitled to project. Ask a friend how they know emeralds aren\u0027t grue.",
+        "thinker":  "Nelson Goodman",
+        "source":  "Fact, Fiction, and Forecast",
+        "sourceDetail":  "Nelson Goodman, Harvard University Press, 1955",
+        "tags":  [
+                     "paradox",
+                     "knowledge",
+                     "language"
+                 ]
+    },
+    {
+        "id":  "thx-118",
+        "title":  "What Does \u0027Gavagai\u0027 Mean?",
+        "body":  "W. V. Quine imagined a linguist among people whose language is completely unknown. A rabbit runs past and a native points and says \u0027Gavagai.\u0027 The linguist writes down \u0027rabbit.\u0027 But how can he know? \u0027Gavagai\u0027 could mean \u0027undetached rabbit part,\u0027 \u0027rabbithood\u0027 or \u0027a temporal stage of a rabbit.\u0027 Every situation that fits one translation fits the others. Quine argued in 1960 that translation is fundamentally indeterminate: there may be no fact of the matter about what a word means beyond how it is used. Children learning language face a similar puzzle, though they seem to assume words name whole objects. Ask a friend how they would ever be sure they had understood a foreign word.",
+        "thinker":  "W. V. Quine",
+        "source":  "Word and Object",
+        "sourceDetail":  "W. V. Quine, MIT Press, 1960",
+        "tags":  [
+                     "thought-experiments",
+                     "language",
+                     "knowledge"
+                 ]
+    },
+    {
+        "id":  "thx-119",
+        "title":  "The Three-Page Paper That Broke Knowledge",
+        "body":  "For over two thousand years, philosophers roughly agreed that knowledge was justified true belief. In 1963 Edmund Gettier, reportedly under pressure to publish something, wrote a paper about three pages long showing it was not enough. In one case, Smith has good evidence that Jones will get a job and that Jones has ten coins in his pocket. He concludes: the man who gets the job has ten coins. In fact Smith gets the job, and by chance he also has ten coins. His belief is true and justified, but it is luck, not knowledge. Gettier\u0027s tiny paper launched decades of debate. Ask a friend: can you know something if you got it right by accident?",
+        "thinker":  "Edmund Gettier",
+        "source":  "Is Justified True Belief Knowledge?",
+        "sourceDetail":  "Edmund L. Gettier, Analysis, 1963",
+        "tags":  [
+                     "knowledge",
+                     "thought-experiments",
+                     "truth"
+                 ]
+    },
+    {
+        "id":  "thx-120",
+        "title":  "How Do You Know You Mean Plus?",
+        "body":  "Saul Kripke, interpreting Wittgenstein, posed a skeptical puzzle in 1982. You have done many additions, but never with numbers above, say, 57. A skeptic claims that by \u0027plus\u0027 you always meant \u0027quus,\u0027 which works like plus for small numbers but gives 5 for anything larger. What fact about your past behaviour or your mind shows you meant plus? Every past answer fits both. Kripke\u0027s Wittgenstein concludes there is no such fact in your head alone; meaning rests on shared community practice. It sounds absurd, yet finding the fact turns out to be very hard. Ask a friend: what makes their words mean what they think they mean?",
+        "thinker":  "Saul Kripke",
+        "source":  "Wittgenstein on Rules and Private Language",
+        "sourceDetail":  "Saul A. Kripke, Harvard University Press, 1982",
+        "tags":  [
+                     "language",
+                     "paradox",
+                     "mind"
+                 ]
+    },
+    {
+        "id":  "thx-121",
+        "title":  "Can God Make an Unliftable Stone?",
+        "body":  "A puzzle many children ask in school: can an all-powerful being create a stone so heavy that it cannot lift it? If yes, there is something it cannot do, lift the stone. If no, there is something it cannot do, create the stone. Either way, it seems, it is not all-powerful. In 1963 philosopher George Mavrodes argued the puzzle dissolves: \u0027a stone too heavy for an omnipotent being to lift\u0027 is a self-contradictory description, like a square circle, and failing to do the impossible is no limit on power. Others think that answer is too quick. Ask a friend: does being all-powerful mean being able to do absolutely anything, even nonsense?",
+        "thinker":  "George Mavrodes",
+        "source":  "Some Puzzles Concerning Omnipotence",
+        "sourceDetail":  "George I. Mavrodes, The Philosophical Review, 1963",
+        "tags":  [
+                     "paradox",
+                     "religion",
+                     "logic"
+                 ]
+    },
+    {
+        "id":  "thx-122",
+        "title":  "The Man Who Couldn\u0027t Forget",
+        "body":  "In a 1942 story, Jorge Luis Borges imagined Ireneo Funes, a young man who, after a riding accident, remembers absolutely everything: every leaf on every tree he has seen, every shape of every cloud on a given morning. He can recall a whole day, but recalling it takes a whole day. Funes is not a genius, Borges suggests. He cannot think, because \u0027to think is to forget differences, generalise, make abstractions.\u0027 Real cases of people with extraordinary memory, studied by researchers, often report that it can be a burden. Forgetting may be a feature of a good mind, not a bug. Ask a friend: if they could remember everything, would they want to?",
+        "thinker":  "Jorge Luis Borges",
+        "source":  "Funes the Memorious",
+        "sourceDetail":  "Jorge Luis Borges, in Ficciones, 1944 (story first published 1942)",
+        "tags":  [
+                     "memory",
+                     "mind",
+                     "storytelling"
+                 ]
+    },
+    {
+        "id":  "thx-123",
+        "title":  "A Map as Big as the Empire",
+        "body":  "In a one-paragraph story from 1946, Borges described an empire whose mapmakers became so skilled that they made a map of the empire at a scale of one mile to one mile. It matched the empire point for point. Later generations found the map useless and left it to rot in the deserts, where tattered fragments still shelter animals and beggars. The joke carries a deep point: a model is only useful because it leaves things out. A perfect copy of reality teaches nothing that reality doesn\u0027t. The same holds for simulations, spreadsheets and even our memories. Ask a friend: what is the most useful simplification they rely on, and what does it hide from them?",
+        "thinker":  "Jorge Luis Borges",
+        "source":  "On Exactitude in Science",
+        "sourceDetail":  "Jorge Luis Borges, 1946",
+        "tags":  [
+                     "knowledge",
+                     "systems-thinking",
+                     "storytelling"
+                 ]
+    },
+    {
+        "id":  "thx-124",
+        "title":  "Same Words, Different Book",
+        "body":  "In a 1939 story, Borges described Pierre Menard, a 20th-century French writer whose great ambition was to write Don Quixote. Not copy it, but compose, from his own mind, pages that would match Cervantes word for word. He succeeded with a few chapters. The narrator then claims Menard\u0027s version is richer, because the same sentence means something different when written by a modern Frenchman than by a Spaniard in 1605. It is a joke and a serious argument about art: the meaning of a work may depend on who made it, when and why. Ask a friend: if two identical paintings came from different artists, would they be the same artwork?",
+        "thinker":  "Jorge Luis Borges",
+        "source":  "Pierre Menard, Author of the Quixote",
+        "sourceDetail":  "Jorge Luis Borges, Sur, 1939",
+        "tags":  [
+                     "art",
+                     "paradox",
+                     "writing"
+                 ]
+    },
+    {
+        "id":  "thx-125",
+        "title":  "Why Do We Cry for Fictional People?",
+        "body":  "Colin Radford asked a simple but stubborn question in 1975. Why are we moved by the fate of Anna Karenina, or tear up at a film, when we know none of it happened? Normally, we only feel pity for people we believe are real and really suffering. If a friend tells you a sad story and then admits they made it up, your sympathy evaporates. Yet with novels and films, knowing it\u0027s fiction does not stop the tears. Radford concluded our responses to fiction are, in a sense, irrational, though perfectly human. Others think emotions don\u0027t require belief at all. Ask a friend which fictional character they have cried over, and whether those tears were real.",
+        "thinker":  "Colin Radford",
+        "source":  "How Can We Be Moved by the Fate of Anna Karenina?",
+        "sourceDetail":  "Colin Radford, Proceedings of the Aristotelian Society, Supplementary Volume, 1975",
+        "tags":  [
+                     "paradox",
+                     "emotions",
+                     "storytelling"
+                 ]
+    },
+    {
+        "id":  "thx-126",
+        "title":  "Going Back to Stop Your Grandfather",
+        "body":  "You travel back in time and prevent your grandfather from meeting your grandmother. Then you are never born, so you never travel back, so your grandfather meets her after all, so you are born and travel back. The grandfather paradox is the classic objection to time travel. In 1976 philosopher David Lewis argued that time travel is still logically possible. You can do anything a normal person could do, but you won\u0027t succeed in changing the past, because the past already happened in a way that includes your visit. Perhaps you slip on a banana peel at the crucial moment. Ask a friend: if you knew you couldn\u0027t change anything, would you still travel back?",
+        "thinker":  "David Lewis",
+        "source":  "The Paradoxes of Time Travel",
+        "sourceDetail":  "David Lewis, American Philosophical Quarterly, 1976",
+        "tags":  [
+                     "paradox",
+                     "thought-experiments",
+                     "metaphysics"
+                 ]
+    },
+    {
+        "id":  "thx-127",
+        "title":  "Who Wrote the Book Nobody Wrote?",
+        "body":  "Imagine a time traveller goes back and gives Shakespeare a copy of Hamlet, which Shakespeare then copies out and publishes. The book that the traveller took back is that very play. So who actually wrote Hamlet? The information seems to have come from nowhere, caught in a loop. This is called a bootstrap paradox, after Robert Heinlein\u0027s 1941 story By His Bootstraps, in which a man is repeatedly visited by future versions of himself. Unlike the grandfather paradox, nothing contradicts itself. But it raises a strange question about creation. Ask a friend: if information can exist without anyone ever creating it, what does that say about the nature of ideas?",
+        "thinker":  "Robert A. Heinlein",
+        "source":  "By His Bootstraps",
+        "sourceDetail":  "Robert A. Heinlein (as Anson MacDonald), Astounding Science Fiction, 1941",
+        "tags":  [
+                     "paradox",
+                     "creativity",
+                     "storytelling"
+                 ]
+    },
+    {
+        "id":  "thx-128",
+        "title":  "The Billiard Ball That Hits Itself",
+        "body":  "Physicists took the grandfather paradox seriously. Imagine a billiard ball rolling into a wormhole time machine, coming out in the past, and knocking its younger self off course so it never enters. Paradox. In 1990 a team including Igor Novikov and Kip Thorne studied such cases mathematically. They found that for many starting conditions, there were also self-consistent solutions: the ball emerges and gives its younger self a glancing blow that sends it into the wormhole on exactly the path needed. Novikov proposed that only such self-consistent histories can occur. Nobody knows if real time machines are possible. Ask a friend: would a universe that only allows consistent loops leave any room for free will?",
+        "thinker":  "Igor Novikov",
+        "source":  "Cauchy Problem in Spacetimes with Closed Timelike Curves",
+        "sourceDetail":  "John Friedman, Michael Morris, Igor Novikov, Fernando Echeverria and colleagues, Physical Review D, 1990",
+        "tags":  [
+                     "physics",
+                     "paradox",
+                     "freedom"
+                 ]
+    },
+    {
+        "id":  "thx-129",
+        "title":  "Hawking\u0027s Party for Time Travellers",
+        "body":  "In 2009 Stephen Hawking threw a party at the University of Cambridge with balloons and champagne. He sent out the invitations only afterwards, with the date, time and coordinates, hoping some future time traveller would read them and come back. Nobody came. Hawking joked that this was evidence time travel to the past is impossible. More seriously, in 1992 he had proposed the chronology protection conjecture: the laws of physics may conspire to prevent time machines, perhaps by destroying them with quantum effects before they can form. The party was filmed for a television series. Ask a friend: what would they bring to a party for time travellers, and what would they ask the first guest?",
+        "thinker":  "Stephen Hawking",
+        "source":  "Chronology Protection Conjecture",
+        "sourceDetail":  "Stephen W. Hawking, Physical Review D, 1992",
+        "tags":  [
+                     "physics",
+                     "humor",
+                     "thought-experiments"
+                 ]
+    },
+    {
+        "id":  "thx-130",
+        "title":  "The Twin Who Came Home Younger",
+        "body":  "Einstein\u0027s special relativity predicts that a moving clock runs slow. So if one twin rockets off at near light speed and returns, she will be younger than the twin who stayed home. Why isn\u0027t it symmetrical, since each twin sees the other moving? Because the travelling twin turns around, changing direction, and that breaks the symmetry. Paul Langevin made the twin scenario famous in 1911. In 1971 Joseph Hafele and Richard Keating flew atomic clocks around the world on commercial airliners and found time differences of tens to hundreds of billionths of a second, as relativity predicted. Ask a friend: if they could leap 50 years ahead by travelling, would they go?",
+        "thinker":  "Joseph Hafele and Richard Keating",
+        "source":  "Around-the-World Atomic Clocks: Observed Relativistic Time Gains",
+        "sourceDetail":  "J. C. Hafele and Richard E. Keating, Science, 1972",
+        "tags":  [
+                     "physics",
+                     "paradox",
+                     "thought-experiments"
+                 ]
+    },
+    {
+        "id":  "thx-131",
+        "title":  "Einstein\u0027s Happiest Thought",
+        "body":  "In 1907, working at the patent office in Bern, Einstein had what he later called the happiest thought of his life. A person falling freely, say from a roof, would not feel their own weight. If they dropped an apple, it would float beside them. Imagine you are in a closed elevator: you could not tell whether you were floating in deep space or falling freely toward Earth. Gravity and acceleration, he realised, are indistinguishable. This equivalence principle became the foundation of general relativity, which describes gravity as curved spacetime. All from imagining a falling man. Ask a friend: what everyday experience might hide an idea as deep as this one?",
+        "thinker":  "Albert Einstein",
+        "source":  "Subtle Is the Lord: The Science and the Life of Albert Einstein",
+        "sourceDetail":  "Abraham Pais, Oxford University Press, 1982",
+        "tags":  [
+                     "physics",
+                     "thought-experiments",
+                     "creativity"
+                 ]
+    },
+    {
+        "id":  "thx-132",
+        "title":  "Newton\u0027s Spinning Bucket",
+        "body":  "Isaac Newton described an experiment in 1687. Hang a bucket of water by a twisted rope, and let it spin. At first the bucket spins but the water stays flat. Then the water catches up and climbs the sides, forming a curved surface. What is the water spinning relative to? Not the bucket, which by then spins with it. Newton concluded it spins relative to absolute space itself. Ernst Mach later argued it spins relative to all the matter in the universe, the distant stars. Einstein was inspired by Mach\u0027s idea. Physicists still discuss what defines rotation. Ask a friend: if the entire universe were empty except for one spinning bucket, would the water curve?",
+        "thinker":  "Isaac Newton",
+        "source":  "Philosophiæ Naturalis Principia Mathematica",
+        "sourceDetail":  "Isaac Newton, 1687, Scholium to the Definitions",
+        "tags":  [
+                     "physics",
+                     "thought-experiments",
+                     "cosmos"
+                 ]
+    },
+    {
+        "id":  "thx-133",
+        "title":  "The Demon Who Sorts Molecules",
+        "body":  "In 1867 James Clerk Maxwell imagined a tiny being guarding a door between two boxes of gas. When a fast molecule approaches from the left, it opens the door; slow ones it keeps out. Over time, one side gets hot and the other cold, without any work being done. That seems to break the second law of thermodynamics, which says disorder always increases. The puzzle took about a century to resolve. Leo Szilard and later Rolf Landauer and Charles Bennett showed that the demon must store and eventually erase information about the molecules, and erasing information has an unavoidable energy cost. The lesson: information is physical. Ask a friend: does forgetting something cost energy?",
+        "thinker":  "James Clerk Maxwell",
+        "source":  "Theory of Heat",
+        "sourceDetail":  "James Clerk Maxwell, 1871; demon first described in a letter to Peter Guthrie Tait, 1867",
+        "tags":  [
+                     "physics",
+                     "thought-experiments",
+                     "science"
+                 ]
+    },
+    {
+        "id":  "thx-134",
+        "title":  "A Mind That Knows Every Atom",
+        "body":  "In 1814 Pierre-Simon Laplace described an intellect that knew, at one instant, the position and force of every particle in the universe, and could do the calculations. For such a mind, he wrote, nothing would be uncertain: the future, like the past, would be present before its eyes. This is Laplace\u0027s demon, the purest image of determinism. Later science gave it trouble: chaos theory shows tiny measurement errors grow explosively, and quantum mechanics suggests some events may be genuinely random. Still, the image raises the question of whether your choices were already written. Ask a friend: if a demon could predict their entire life, would they still feel free?",
+        "thinker":  "Pierre-Simon Laplace",
+        "source":  "A Philosophical Essay on Probabilities",
+        "sourceDetail":  "Pierre-Simon Laplace, 1814",
+        "tags":  [
+                     "thought-experiments",
+                     "freedom",
+                     "physics"
+                 ]
+    },
+    {
+        "id":  "thx-135",
+        "title":  "The Experiment You Can\u0027t Lose",
+        "body":  "Physicist Max Tegmark described a chilling thought experiment in 1998. A gun is wired to fire depending on a quantum measurement, with a 50 percent chance each time. If the many-worlds interpretation of quantum mechanics is true, then every trigger pull splits reality. In some branches you die, but in one branch you always survive, and that is the only branch you would ever experience. From your perspective, the gun always clicks. Tegmark stressed this would not be a sensible test: your friends would almost certainly see you die, and he does not recommend it. But it shows how strange many-worlds becomes. Ask a friend: if every risk created branches where you survive, would that comfort them?",
+        "thinker":  "Max Tegmark",
+        "source":  "The Interpretation of Quantum Mechanics: Many Worlds or Many Words?",
+        "sourceDetail":  "Max Tegmark, Fortschritte der Physik, 1998",
+        "tags":  [
+                     "physics",
+                     "thought-experiments",
+                     "mortality"
+                 ]
+    },
+    {
+        "id":  "thx-136",
+        "title":  "Are You a Floating Brain?",
+        "body":  "In cosmology, a Boltzmann brain is a disembodied mind that pops into existence through a random fluctuation of matter, complete with false memories, and lasts for a moment. In a universe that lasts long enough, such fluctuations, though fantastically unlikely, might eventually outnumber ordinary brains like ours. If so, a randomly chosen observer would more likely be a Boltzmann brain than a person in an orderly universe. Andreas Albrecht and Lorenzo Sorbo named the idea in 2004, building on ideas of Ludwig Boltzmann. Physicists now use it as a test: a cosmological theory that predicts we are probably Boltzmann brains is considered broken. Ask a friend: how do they know their memories are real?",
+        "thinker":  "Andreas Albrecht and Lorenzo Sorbo",
+        "source":  "Can the Universe Afford Inflation?",
+        "sourceDetail":  "Andreas Albrecht and Lorenzo Sorbo, Physical Review D, 2004",
+        "tags":  [
+                     "cosmos",
+                     "physics",
+                     "thought-experiments"
+                 ]
+    },
+    {
+        "id":  "thx-137",
+        "title":  "Surviving the Firing Squad",
+        "body":  "Philosopher John Leslie told this story. You face a firing squad of fifty expert marksmen. They all fire, and you find yourself alive and unhurt. Should you shrug and say, \u0027Of course I\u0027m alive, otherwise I wouldn\u0027t be here to wonder about it\u0027? Leslie said no: you should suspect that something, perhaps a plot, explains why they all missed. He applied this to the universe. Many physical constants seem finely tuned to allow life. Saying \u0027we wouldn\u0027t be here otherwise\u0027 doesn\u0027t remove the need for explanation; perhaps there are many universes, or perhaps something else is going on. Ask a friend: is our existence surprising, or just inevitable from where we stand?",
+        "thinker":  "John Leslie",
+        "source":  "Universes",
+        "sourceDetail":  "John Leslie, Routledge, 1989",
+        "tags":  [
+                     "cosmos",
+                     "thought-experiments",
+                     "science"
+                 ]
+    },
+    {
+        "id":  "thx-138",
+        "title":  "Why the Universe Stays Silent",
+        "body":  "In Liu Cixin\u0027s 2008 novel The Dark Forest, the silence of the universe has a terrifying explanation. Every civilization is like a hunter in a dark forest. It cannot know whether others are friendly, and communication across light-years is too slow to build trust. Any civilization might grow dangerous fast. So the safest strategy is to stay hidden and destroy anyone who reveals themselves. Silence, in this view, is not emptiness but fear. It is fiction, and many scientists find the logic too bleak, but it has become a popular answer in debates about whether humanity should send messages to the stars. Ask a friend: should we broadcast our presence to the galaxy?",
+        "thinker":  "Liu Cixin",
+        "source":  "The Dark Forest",
+        "sourceDetail":  "Liu Cixin, Chongqing Press, 2008; English translation by Joel Martinsen, 2015",
+        "tags":  [
+                     "cosmos",
+                     "game-theory",
+                     "storytelling"
+                 ]
+    },
+    {
+        "id":  "thx-139",
+        "title":  "Maybe Earth Is a Nature Reserve",
+        "body":  "In 1973 MIT radio astronomer John Ball offered a playful answer to why we have not met aliens. Perhaps advanced civilizations know we are here but deliberately leave us alone, the way we set aside wilderness areas and zoos. Earth might be a nature reserve, observed but untouched. Ball admitted the zoo hypothesis is hard to test: an advanced enough civilization could easily hide from us. Critics say it requires every alien group to agree to the same policy forever, which seems unlikely. Science fiction has embraced versions of it, such as Star Trek\u0027s Prime Directive. Ask a friend: if they were an alien who found Earth, would they make contact?",
+        "thinker":  "John A. Ball",
+        "source":  "The Zoo Hypothesis",
+        "sourceDetail":  "John A. Ball, Icarus, 1973",
+        "tags":  [
+                     "cosmos",
+                     "thought-experiments",
+                     "science"
+                 ]
+    },
+    {
+        "id":  "thx-140",
+        "title":  "Too Many Plankton to Exist",
+        "body":  "Ecological theory suggests that when species compete for the same few resources, the best competitor should win and the others go extinct. Ocean water is fairly well mixed, and plankton compete for a small number of resources like light, nitrogen and phosphorus. So only a few species should survive. Yet a single cup of seawater may hold dozens or hundreds of species. In 1961 ecologist G. Evelyn Hutchinson called this the paradox of the plankton. Proposed answers include constant changes in conditions that stop any species winning for long, and predators that target whichever species becomes common. Ask a friend: what keeps their own life or workplace from being taken over by one dominant force?",
+        "thinker":  "G. Evelyn Hutchinson",
+        "source":  "The Paradox of the Plankton",
+        "sourceDetail":  "G. E. Hutchinson, The American Naturalist, 1961",
+        "tags":  [
+                     "paradox",
+                     "ecology",
+                     "biology"
+                 ]
+    },
+    {
+        "id":  "thx-141",
+        "title":  "Why Whales Don\u0027t Get More Cancer",
+        "body":  "Cancer starts when a cell picks up harmful mutations. So animals with more cells, living longer, should get far more cancer. A blue whale has vastly more cells than a human. Yet across species, large animals do not get more cancer than small ones. Epidemiologist Richard Peto noted this puzzle in the 1970s, and it is now called Peto\u0027s paradox. Elephants seem to have part of the answer: in 2015 researchers found they carry around 20 copies of a cancer-fighting gene called TP53, while humans have one. Nature appears to have solved a problem we are still working on. Ask a friend: what else might big, long-lived animals know that medicine hasn\u0027t learned?",
+        "thinker":  "Richard Peto",
+        "source":  "Potential Mechanisms for Cancer Resistance in Elephants and Comparative Cellular Response to DNA Damage in Humans",
+        "sourceDetail":  "Lisa Abegglen, Joshua Schiffman and colleagues, JAMA, 2015",
+        "tags":  [
+                     "paradox",
+                     "biology",
+                     "medicine"
+                 ]
+    },
+    {
+        "id":  "thx-142",
+        "title":  "Why Does an Onion Need So Much DNA?",
+        "body":  "You might expect more complex creatures to have bigger genomes. They don\u0027t. An onion has roughly five times as much DNA as a human. Some amoebas and lungfish have vastly more. Biologists call this the C-value paradox. In 2007 biologist T. Ryan Gregory proposed the onion test: anyone who claims that all the non-coding DNA in the human genome has a vital function should explain why an onion needs five times more. The likely answer is that much of the genome is filler, accumulated copies and leftovers that are not strongly harmful. It is a humbling reminder that complexity isn\u0027t measured by size. Ask a friend: what in their life is bulk rather than function?",
+        "thinker":  "T. Ryan Gregory",
+        "source":  "The Onion Test",
+        "sourceDetail":  "T. Ryan Gregory, Genomicron blog, 2007",
+        "tags":  [
+                     "paradox",
+                     "biology",
+                     "evolution"
+                 ]
+    },
+    {
+        "id":  "thx-143",
+        "title":  "Feeding the Prey Can Kill It",
+        "body":  "You might think giving an ecosystem more food would make everyone better off. In 1971 ecologist Michael Rosenzweig showed mathematically that the opposite can happen. Enrich the food supply of a prey species, and its population booms. Predators then multiply, crash the prey population, and starve. The cycles grow wilder until one or both species die out. He called it the paradox of enrichment. Lab experiments with tiny organisms have shown some of these dynamics, though real ecosystems often have stabilising factors. The broader lesson about systems is that adding more of a good thing can destabilise everything. Ask a friend: where has abundance, rather than scarcity, caused a crash?",
+        "thinker":  "Michael Rosenzweig",
+        "source":  "Paradox of Enrichment: Destabilization of Exploitation Ecosystems in Ecological Time",
+        "sourceDetail":  "Michael L. Rosenzweig, Science, 1971",
+        "tags":  [
+                     "paradox",
+                     "ecology",
+                     "systems-thinking"
+                 ]
+    },
+    {
+        "id":  "thx-144",
+        "title":  "Can Hot Water Freeze Faster?",
+        "body":  "In 1963 Erasto Mpemba, a schoolboy in Tanzania, noticed that his hot ice-cream mix froze faster than his classmates\u0027 cooled mix. His teacher mocked him. Later, physicist Denis Osborne visited his school, listened, ran tests and published with him in 1969. The Mpemba effect is now famous, but whether it is real remains disputed. Some experiments find it under specific conditions, while a careful 2016 study found no evidence for it when temperatures were measured precisely. The story is as much about science as freezing: a student\u0027s odd observation was taken seriously by someone with authority. Ask a friend: when has an idea they were laughed at turned out to be worth testing?",
+        "thinker":  "Erasto Mpemba and Denis Osborne",
+        "source":  "Cool?",
+        "sourceDetail":  "E. B. Mpemba and D. G. Osborne, Physics Education, 1969",
+        "tags":  [
+                     "paradox",
+                     "physics",
+                     "education"
+                 ]
+    },
+    {
+        "id":  "thx-145",
+        "title":  "Where Does Information Go in a Black Hole?",
+        "body":  "In 1976 Stephen Hawking argued that black holes break a basic rule of physics. Quantum theory says information is never truly destroyed: in principle, you could reconstruct a burned book from its ashes and smoke. But if a black hole slowly evaporates into random heat radiation, everything that fell in seems to vanish without trace. That is the black hole information paradox. It sparked a famous bet; in 2004 Hawking conceded to John Preskill that information probably does escape, handing over a baseball encyclopedia. How exactly it escapes is still a major open question. Ask a friend: can anything ever be truly erased, from the universe or from a life?",
+        "thinker":  "Stephen Hawking",
+        "source":  "Breakdown of Predictability in Gravitational Collapse",
+        "sourceDetail":  "S. W. Hawking, Physical Review D, 1976",
+        "tags":  [
+                     "paradox",
+                     "physics",
+                     "cosmos"
+                 ]
+    },
+    {
+        "id":  "thx-146",
+        "title":  "Should We Tolerate the Intolerant?",
+        "body":  "In a footnote to his 1945 book The Open Society and Its Enemies, Karl Popper described the paradox of tolerance. If a society is tolerant without limit, it may be destroyed by the intolerant, who use freedom to abolish freedom. Popper did not argue for silencing intolerant views quickly; as long as they can be countered by rational argument, he said, suppression would be unwise. But a tolerant society must reserve the right to defend itself against movements that refuse argument and use force. The footnote is often quoted online, sometimes more aggressively than Popper intended. Ask a friend: where exactly is the line between disagreeing with intolerance and becoming intolerant?",
+        "thinker":  "Karl Popper",
+        "source":  "The Open Society and Its Enemies",
+        "sourceDetail":  "Karl Popper, Routledge, 1945",
+        "tags":  [
+                     "paradox",
+                     "politics",
+                     "freedom"
+                 ]
+    },
+    {
+        "id":  "thx-147",
+        "title":  "Chase Happiness and It Runs Away",
+        "body":  "Victorian philosopher Henry Sidgwick noticed what he called the paradox of hedonism: the impulse toward pleasure, if too predominant, defeats its own aim. People who aim directly at happiness often find it slipping away. Those absorbed in work, friendship or a cause often find it arrives as a side effect. John Stuart Mill came to a similar conclusion after a breakdown in his twenties: \u0027Ask yourself whether you are happy, and you cease to be so.\u0027 Modern studies have found that people who place a very high value on happiness can report feeling worse, though results vary. Ask a friend: when were they happiest, and were they trying to be happy at the time?",
+        "thinker":  "Henry Sidgwick",
+        "source":  "The Methods of Ethics",
+        "sourceDetail":  "Henry Sidgwick, Macmillan, 1874",
+        "tags":  [
+                     "paradox",
+                     "happiness",
+                     "meaning"
+                 ]
+    },
+    {
+        "id":  "thx-148",
+        "title":  "The Trip to Abilene Nobody Wanted",
+        "body":  "On a hot afternoon in Texas, management expert Jerry Harvey\u0027s family was playing dominoes on the porch. His father-in-law suggested driving 53 miles to Abilene for dinner. His wife said it sounded great. Harvey agreed. His mother-in-law agreed. They drove in a car with no air conditioning, ate a bad meal, and returned exhausted. Then it emerged that none of them had wanted to go. Each had agreed because they thought the others wanted to. Harvey called this the Abilene paradox: groups taking actions that no member wants. He argued it happens constantly in organisations. Ask a friend: when did they last go to Abilene, and what would it have taken to speak up?",
+        "thinker":  "Jerry B. Harvey",
+        "source":  "The Abilene Paradox: The Management of Agreement",
+        "sourceDetail":  "Jerry B. Harvey, Organizational Dynamics, 1974",
+        "tags":  [
+                     "paradox",
+                     "social-psychology",
+                     "communication"
+                 ]
+    },
+    {
+        "id":  "thx-149",
+        "title":  "The Cow That Wants to Be Eaten",
+        "body":  "In Douglas Adams\u0027s 1980 novel The Restaurant at the End of the Universe, a large cow-like creature approaches the diners\u0027 table and recommends cuts of its own body. It has been bred to want to be eaten and is perfectly able to say so. Arthur Dent is horrified. Zaphod points out that this is surely better than eating an animal that doesn\u0027t want to be eaten. It is a joke, but a sharp one. If our objection to eating animals is about their suffering or consent, this creature removes both, so why does it still feel wrong? The question now has real echoes in debates about lab-grown meat and animal breeding. Ask a friend: would they order the dish?",
+        "thinker":  "Douglas Adams",
+        "source":  "The Restaurant at the End of the Universe",
+        "sourceDetail":  "Douglas Adams, Pan Books, 1980",
+        "tags":  [
+                     "thought-experiments",
+                     "animals",
+                     "humor"
+                 ]
+    },
+    {
+        "id":  "thx-150",
+        "title":  "Should Parents Design Their Children?",
+        "body":  "Imagine a safe genetic tweak that would make your child taller, smarter or a better athlete. Would you use it? Political philosopher Michael Sandel argued in 2007 that something important would be lost. Part of parenting, he wrote, is an openness to the unbidden: accepting children as gifts rather than products of our design. He worried that enhancement would make parents responsible for every trait, shrink humility and erode solidarity with those less fortunate. Critics answer that parents already shape children through tutoring and diet, so why draw the line at genes? Ask a friend: what, if anything, would they change about a future child, and what would they deliberately leave to chance?",
+        "thinker":  "Michael Sandel",
+        "source":  "The Case Against Perfection: Ethics in the Age of Genetic Engineering",
+        "sourceDetail":  "Michael J. Sandel, Harvard University Press, 2007",
+        "tags":  [
+                     "parenting",
+                     "ethics",
+                     "thought-experiments"
+                 ]
+    }
+]
