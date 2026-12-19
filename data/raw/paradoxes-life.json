@@ -1,0 +1,2101 @@
+[
+    {
+        "id":  "pdx-001",
+        "title":  "Why Oil Can Make a Country Poorer",
+        "body":  "In 1976 Venezuela was among the richest countries in Latin America, swimming in oil money. Decades later it was a byword for collapse. Political scientist Terry Lynn Karl studied oil booms in Venezuela, Nigeria, Iran, Algeria and Indonesia and found a pattern she called the paradox of plenty. A windfall from the ground means a government no longer needs to tax its citizens, so it no longer needs to listen to them. Money flows to whoever controls the wells, corruption grows, and when prices crash the state has built nothing else. Norway and Botswana seem to have escaped the trap, which suggests it is not destiny. But it leaves a strange question hanging: is a gift that frees you from depending on others always a blessing, for a country or for a person?",
+        "thinker":  "Terry Lynn Karl",
+        "source":  "The Paradox of Plenty: Oil Booms and Petro-States",
+        "sourceDetail":  "Terry Lynn Karl, 1997, University of California Press",
+        "tags":  [
+                     "paradox",
+                     "economics",
+                     "politics",
+                     "power"
+                 ]
+    },
+    {
+        "id":  "pdx-002",
+        "title":  "The Gas Field That Hurt the Dutch",
+        "body":  "In 1959 a vast natural gas field was found near Groningen in the Netherlands. Exports soared and money poured in. Yet over the following years Dutch factories struggled and manufacturing jobs drained away. In 1977 The Economist named the effect \u0027Dutch disease\u0027, and economists Max Corden and Peter Neary later explained the mechanism. A booming export pushes up the currency and wages, which makes every other export more expensive and less competitive. The lucky sector quietly starves the rest. The idea travels well beyond gas. A company with one hit product can neglect everything else. A gifted student who coasts on talent may never build the habits that struggling classmates are forced to learn. When does a single great strength become the thing that weakens everything around it?",
+        "thinker":  "W. Max Corden and J. Peter Neary",
+        "source":  "Booming Sector and De-Industrialisation in a Small Open Economy",
+        "sourceDetail":  "W. Max Corden and J. Peter Neary, 1982, The Economic Journal",
+        "tags":  [
+                     "paradox",
+                     "economics",
+                     "systems-thinking"
+                 ]
+    },
+    {
+        "id":  "pdx-003",
+        "title":  "Why Money Won\u0027t Flow to the Poor",
+        "body":  "Basic economics says capital should rush from rich countries to poor ones. Where machines and factories are scarce, each new one should earn a far higher return. In 1990 Robert Lucas did the sums for India and the United States and found that, on this logic, an investment in India should pay something like 58 times more. Investors should be stampeding there. They were not. Most money flowed between rich countries, and in some decades it even flowed from poor to rich. Explanations pile up: weak property rights, risk of expropriation, poor infrastructure, the value of skilled workers who cluster together. None fully settles the puzzle. It hints that what makes a place productive is not just stuff but invisible things like trust and law. How would you even measure those?",
+        "thinker":  "Robert E. Lucas Jr.",
+        "source":  "Why Doesn\u0027t Capital Flow from Rich to Poor Countries?",
+        "sourceDetail":  "Robert E. Lucas Jr., 1990, American Economic Review",
+        "tags":  [
+                     "paradox",
+                     "economics",
+                     "finance",
+                     "society"
+                 ]
+    },
+    {
+        "id":  "pdx-004",
+        "title":  "Water Is Priceless and Nearly Free",
+        "body":  "In 1776 Adam Smith pointed out something odd. Nothing is more useful than water, yet it buys almost nothing. A diamond is almost useless, yet it trades for a fortune. Economists later resolved this paradox of value with the idea of the margin: price reflects the value of one more unit, and since water is usually plentiful, the next glass is worth little. Diamonds are scarce, so the next one is worth a lot. Neat. But the puzzle lingers in a different form. The things that keep us alive, like clean air, care for children, or a stable climate, often carry no price at all, and so they get used up or ignored. If markets only see the next unit, who is watching the whole supply?",
+        "thinker":  "Adam Smith",
+        "source":  "An Inquiry into the Nature and Causes of the Wealth of Nations",
+        "sourceDetail":  "Adam Smith, 1776, Book I, Chapter 4",
+        "tags":  [
+                     "paradox",
+                     "economics",
+                     "ethics",
+                     "nature"
+                 ]
+    },
+    {
+        "id":  "pdx-005",
+        "title":  "When Rice Got Cheaper, the Poor Bought Less",
+        "body":  "Textbooks say that when a price rises, people buy less. Economists Robert Jensen and Nolan Miller tested the rare exception in Hunan, China, in 2006. They gave poor households vouchers that cut the price of rice, their staple. Bizarrely, many households bought less rice. The reason: rice was the cheap way to avoid hunger, and the subsidy made families feel slightly richer, so they swapped some rice for meat, a food they valued more. When rice prices went up, the reverse happened, and they bought more rice. This is called Giffen behaviour, named after a Victorian claim about bread. It reveals that for the very poor, choices are less about the price of one thing and more about surviving the whole budget. What looks irrational from outside may be perfectly sensible from within.",
+        "thinker":  "Robert Jensen and Nolan Miller",
+        "source":  "Giffen Behavior and Subsistence Consumption",
+        "sourceDetail":  "Robert T. Jensen and Nolan H. Miller, 2008, American Economic Review",
+        "tags":  [
+                     "paradox",
+                     "economics",
+                     "money",
+                     "decision-making"
+                 ]
+    },
+    {
+        "id":  "pdx-006",
+        "title":  "Your Commute Can\u0027t Beat the Train",
+        "body":  "Transport researcher J. Michael Thomson and economist Anthony Downs noticed a frustrating balance in big cities. When a road is improved, it briefly gets faster. Then people who used to take the train switch to driving, until the drive is no faster than the train trip. Average car speed ends up tied to the speed of public transport. So if a new motorway pulls riders off the trains, the rail service may lose money, cut frequency, and get slower, which pushes even more people onto the road. The result can be that everyone ends up slower than before the road was built. It suggests a counterintuitive way to speed up driving: improve the trains. What other systems in your life only get better when you fix the alternative?",
+        "thinker":  "J. Michael Thomson and Anthony Downs",
+        "source":  "Stuck in Traffic: Coping with Peak-Hour Traffic Congestion",
+        "sourceDetail":  "Anthony Downs, 1992, Brookings Institution; building on J. M. Thomson, Great Cities and Their Traffic, 1977",
+        "tags":  [
+                     "paradox",
+                     "cities",
+                     "systems-thinking",
+                     "decision-making"
+                 ]
+    },
+    {
+        "id":  "pdx-007",
+        "title":  "More Seats, and Alabama Lost One",
+        "body":  "After the 1880 US census, the chief clerk of the Census Office calculated how many House seats each state would get under different total sizes. With 299 seats, Alabama got 8. With 300 seats, Alabama got 7. Adding a seat to the whole House took one away from Alabama. This became known as the Alabama paradox, and it came from the rounding method then in use. Mathematicians Michel Balinski and H. Peyton Young later proved something unsettling: there is no method of apportionment that avoids every such paradox while also staying within the fair rounded share. Every system has to pick which unfairness to live with. If perfect fairness is mathematically impossible, who should choose which imperfection we accept, and how would you know it was chosen honestly?",
+        "thinker":  "Michel Balinski and H. Peyton Young",
+        "source":  "Fair Representation: Meeting the Ideal of One Man, One Vote",
+        "sourceDetail":  "Michel L. Balinski and H. Peyton Young, 1982, Yale University Press",
+        "tags":  [
+                     "paradox",
+                     "mathematics",
+                     "politics",
+                     "justice"
+                 ]
+    },
+    {
+        "id":  "pdx-008",
+        "title":  "Oklahoma Joins, New York Loses",
+        "body":  "When Oklahoma became a US state in 1907, it was given five seats in the House, and the total grew by five to make room. Nothing else should have changed. But when the numbers were rerun under the method of the time, New York would have lost a seat to Maine. Balinski and Young call this the new states paradox. Bringing in a newcomer, with seats added just for them, reshuffled the shares of people who had nothing to do with it. It is a tidy mathematical quirk, but it rhymes with life. Add a new child to a family, a new member to a team, a new friend to a group, and the old balance among everyone else can shift in ways no one intended. Is any arrangement ever really just between two parties?",
+        "thinker":  "Michel Balinski and H. Peyton Young",
+        "source":  "Fair Representation: Meeting the Ideal of One Man, One Vote",
+        "sourceDetail":  "Michel L. Balinski and H. Peyton Young, 1982, Yale University Press",
+        "tags":  [
+                     "paradox",
+                     "mathematics",
+                     "politics",
+                     "systems-thinking"
+                 ]
+    },
+    {
+        "id":  "pdx-009",
+        "title":  "Most Heart Attacks Come From Low-Risk People",
+        "body":  "Epidemiologist Geoffrey Rose noticed something awkward about heart disease. People with very high blood pressure or cholesterol are at the greatest individual risk. But there are so few of them, and so many people with slightly raised levels, that most heart attacks actually happen in the large middle group at moderate risk. That leads to his prevention paradox: a measure that brings large benefits to the community offers little to each individual. Cutting salt a bit for everyone may save thousands of lives, yet almost any one person who does it gains almost nothing they will ever notice. That makes public health a hard sell. Would you change a daily habit for a benefit you will almost certainly never personally feel, because it helps people you will never meet?",
+        "thinker":  "Geoffrey Rose",
+        "source":  "Sick Individuals and Sick Populations",
+        "sourceDetail":  "Geoffrey Rose, 1985, International Journal of Epidemiology",
+        "tags":  [
+                     "paradox",
+                     "health",
+                     "medicine",
+                     "society"
+                 ]
+    },
+    {
+        "id":  "pdx-010",
+        "title":  "The Hero Who Prevented Nothing Visible",
+        "body":  "Nassim Taleb imagines a lawmaker who, before September 11, 2001, forces every airline to install locked, bulletproof cockpit doors. Airlines complain about the cost. Passengers grumble. Nothing happens, because the attack that would have happened never does. Nobody can point to the disaster that was avoided, so the lawmaker gets no statue, only resentment. Meanwhile, the people who respond heroically after a catastrophe become famous. This is the trap of prevention: success is invisible, and invisible success looks like waste. Something similar is often said about the Year 2000 computer bug, where huge effort meant little went wrong, and many people concluded it was a hoax. How many quiet saves happen around you every day, and how would anyone know to thank the people who did them?",
+        "thinker":  "Nassim Nicholas Taleb",
+        "source":  "The Black Swan: The Impact of the Highly Improbable",
+        "sourceDetail":  "Nassim Nicholas Taleb, 2007, Random House",
+        "tags":  [
+                     "paradox",
+                     "risk",
+                     "society",
+                     "leadership"
+                 ]
+    },
+    {
+        "id":  "pdx-011",
+        "title":  "Vaccines Become Victims of Their Success",
+        "body":  "Robert Chen of the US Centers for Disease Control sketched how immunisation programmes tend to evolve. At first, a disease is terrifying, so people line up for the vaccine. Cases plummet. Then something odd happens. Few people now remember the disease, but everyone hears about side effects, real or imagined. Fear shifts from the illness to the shot. Uptake falls, the disease returns, and confidence is slowly rebuilt. Measles comebacks in several wealthy countries have followed roughly this arc. The paradox is that the better a protection works, the less anyone believes they need it. It is not only true of vaccines. Seatbelts, fire codes, and even good manners can feel pointless precisely because they work. What protections in your life have you stopped noticing because the danger vanished?",
+        "thinker":  "Robert T. Chen",
+        "source":  "Vaccine Risks: Real, Perceived and Unknown",
+        "sourceDetail":  "Robert T. Chen, 1999, Vaccine",
+        "tags":  [
+                     "paradox",
+                     "medicine",
+                     "risk",
+                     "health"
+                 ]
+    },
+    {
+        "id":  "pdx-012",
+        "title":  "The Optimists Died First",
+        "body":  "Admiral James Stockdale was held and tortured in a Vietnamese prison camp for over seven years. When writer Jim Collins asked him who did not make it out, Stockdale answered: the optimists. They were the ones who said, we\u0027ll be out by Christmas. Christmas came and went, then Easter, then Thanksgiving, and they died of a broken heart. Stockdale\u0027s own stance combined two things that seem to contradict each other: unwavering faith that he would prevail in the end, and brutal honesty about how bad things currently were. Collins called it the Stockdale paradox. It raises a real question about hope. Is the comfort of a specific, hopeful deadline actually a trap? And can you believe in a good ending without lying to yourself about the middle?",
+        "thinker":  "James Stockdale and Jim Collins",
+        "source":  "Good to Great: Why Some Companies Make the Leap... and Others Don\u0027t",
+        "sourceDetail":  "Jim Collins, 2001, HarperBusiness",
+        "tags":  [
+                     "paradox",
+                     "resilience",
+                     "courage",
+                     "suffering"
+                 ]
+    },
+    {
+        "id":  "pdx-013",
+        "title":  "Nobody Reads the Manual, Even When It Helps",
+        "body":  "In the 1980s IBM researchers John Carroll and Mary Beth Rosson watched office workers learning new computer systems. The manuals were carefully written. Almost nobody read them. People jumped straight in, tried things, got stuck, and muddled on, often for years, using clumsy methods they had stumbled into first. Carroll and Rosson called this the paradox of the active user. People are so motivated to get real work done that they skip the learning that would make the work faster. Their eagerness keeps them slow. Anyone who has used one spreadsheet trick for a decade knows the feeling. The study changed how software is designed, but the human puzzle remains. Where in your own life are you too busy doing a thing to ever learn to do it better?",
+        "thinker":  "John M. Carroll and Mary Beth Rosson",
+        "source":  "Paradox of the Active User",
+        "sourceDetail":  "John M. Carroll and Mary Beth Rosson, 1987, in Interfacing Thought: Cognitive Aspects of Human-Computer Interaction, MIT Press",
+        "tags":  [
+                     "paradox",
+                     "technology",
+                     "habits",
+                     "productivity"
+                 ]
+    },
+    {
+        "id":  "pdx-014",
+        "title":  "Rest That Dulls the Mind",
+        "body":  "Retirement is meant to be the reward: no more alarms, no more deadlines. Economists Susann Rohwedder and Robert Willis compared memory test scores of people in their early sixties across the United States, England and several European countries. In countries where people tended to retire early, often because pension rules encouraged it, scores on simple word-recall tests were noticeably lower. Where people kept working longer, memory held up better. Because pension rules, not personal health, drove the timing, the authors argued that retiring itself might speed cognitive decline. They called it mental retirement. Later studies have found mixed results, and much depends on what people do once they stop working. But it is an unsettling thought. Could the freedom we work all our lives for quietly take something from us, unless we fill it with challenge?",
+        "thinker":  "Susann Rohwedder and Robert J. Willis",
+        "source":  "Mental Retirement",
+        "sourceDetail":  "Susann Rohwedder and Robert J. Willis, 2010, Journal of Economic Perspectives",
+        "tags":  [
+                     "paradox",
+                     "aging",
+                     "work",
+                     "mind"
+                 ]
+    },
+    {
+        "id":  "pdx-015",
+        "title":  "Rich Countries Grew Their Forests Back",
+        "body":  "For most of history, as populations grew, forests fell to make room for farms and fuel. Geographer Alexander Mather noticed that many countries eventually reversed course. France, Scotland, Denmark and the north-eastern United States all cleared huge areas of forest, then saw it return as farming became more efficient, people moved to cities and coal replaced wood. In New England, stone walls now run through thick woods that were open pasture in the 1800s. Mather called this the forest transition. It is hopeful, but troubling too. Some richer countries may have regrown their forests partly by importing timber, beef and soy from places still clearing theirs. Did these nations solve deforestation, or simply move it overseas? And can every country follow the same path if someone always needs to be the supplier?",
+        "thinker":  "Alexander S. Mather",
+        "source":  "The Forest Transition",
+        "sourceDetail":  "Alexander S. Mather, 1992, Area",
+        "tags":  [
+                     "paradox",
+                     "ecology",
+                     "history",
+                     "nature"
+                 ]
+    },
+    {
+        "id":  "pdx-016",
+        "title":  "Extra Safety Devices Can Cause Accidents",
+        "body":  "Political scientist Scott Sagan dug through records of America\u0027s nuclear weapons during the Cold War and found a frightening list of near misses. One of his most unsettling points was that safety measures sometimes created new dangers. Redundant systems made operators overconfident. Extra alarms produced so many false alerts that people learned to ignore them. Backup layers added complexity that no single person fully understood. Each fix was sensible on its own, but together they could make the system harder to predict. Sagan argued that more safety equipment is not the same as more safety. That idea applies to hospitals, aircraft and even parenting rules. When you pile on protections, are you making things safer, or just making yourself feel safer while hidden risks multiply?",
+        "thinker":  "Scott D. Sagan",
+        "source":  "The Limits of Safety: Organizations, Accidents, and Nuclear Weapons",
+        "sourceDetail":  "Scott D. Sagan, 1993, Princeton University Press",
+        "tags":  [
+                     "paradox",
+                     "risk",
+                     "systems-thinking",
+                     "technology"
+                 ]
+    },
+    {
+        "id":  "pdx-017",
+        "title":  "More Cars, Fewer Deaths per Car",
+        "body":  "In 1949 British statistician Reuben Smeed looked at road deaths across many countries and found a surprisingly tidy formula. As the number of vehicles rose, deaths per vehicle fell steadily, so total deaths grew far more slowly than traffic. Countries with few cars had terrible death rates per car; crowded countries had much lower ones. One interpretation was unsettling: societies seem to tolerate a certain level of carnage, and as roads grow busier, people adapt, drive more carefully, and build safety rules until deaths settle at a level they will accept. From the 1970s, many countries dropped well below Smeed\u0027s curve thanks to seatbelts, drink-driving laws and better roads. So was his law about physics, or about what people are willing to put up with? What risks has your society silently agreed to accept?",
+        "thinker":  "R. J. Smeed",
+        "source":  "Some Statistical Aspects of Road Safety Research",
+        "sourceDetail":  "R. J. Smeed, 1949, Journal of the Royal Statistical Society, Series A",
+        "tags":  [
+                     "paradox",
+                     "risk",
+                     "society",
+                     "mathematics"
+                 ]
+    },
+    {
+        "id":  "pdx-018",
+        "title":  "Better Brakes, Same Crashes",
+        "body":  "In Munich in the 1980s, part of a taxi fleet was fitted with anti-lock brakes and part was not. Researchers then watched what happened. The cars with better brakes were not involved in fewer accidents. Hidden observers reported that their drivers tended to tailgate more, brake harder and corner faster. Psychologist Gerald Wilde used findings like this to argue for risk homeostasis: people have a target level of risk they are comfortable with, and when technology makes things safer, they spend the extra safety on speed or convenience. The strong version of his theory is heavily disputed, since many safety measures clearly do save lives. But the milder lesson lingers. If you feel safer, you probably act bolder. What safety net in your life has quietly made you more reckless?",
+        "thinker":  "Gerald J. S. Wilde",
+        "source":  "Target Risk: Dealing with the Danger of Death, Disease and Damage in Everyday Decisions",
+        "sourceDetail":  "Gerald J. S. Wilde, 1994, PDE Publications",
+        "tags":  [
+                     "paradox",
+                     "risk",
+                     "decision-making",
+                     "technology"
+                 ]
+    },
+    {
+        "id":  "pdx-019",
+        "title":  "Removing the Signs Slowed the Cars",
+        "body":  "Dutch traffic engineer Hans Monderman did something that sounds reckless. In towns like Drachten he removed traffic lights, signs, kerbs and painted lines, mixing cars, cyclists and pedestrians in a single shared space. His reasoning was that signs tell drivers they are in a road built for cars, so they stop paying attention to people. Without signs, drivers feel uncertain, slow down and make eye contact. Journalist Tom Vanderbilt describes how crash numbers in some of these schemes fell. Results elsewhere are mixed, and blind and partially sighted people have raised real concerns about losing kerbs and crossings. Still, the idea is provocative. Rules can make us stop thinking. Do clear instructions make people more careful, or simply more obedient and less alert?",
+        "thinker":  "Hans Monderman",
+        "source":  "Traffic: Why We Drive the Way We Do (and What It Says About Us)",
+        "sourceDetail":  "Tom Vanderbilt, 2008, Alfred A. Knopf",
+        "tags":  [
+                     "paradox",
+                     "cities",
+                     "risk",
+                     "design"
+                 ]
+    },
+    {
+        "id":  "pdx-020",
+        "title":  "More Cyclists, Safer Cycling",
+        "body":  "You might expect that the more people walk and cycle, the more of them get hit. Public health consultant Peter Jacobsen compared towns in California, European countries and data across years, and found the opposite pattern. Where more people walked or cycled, each individual walker or cyclist was less likely to be struck by a car. Doubling cycling did not double injuries; the risk per rider fell. He called it safety in numbers. The likely reason is that drivers who often see cyclists expect them and adjust. Critics note the arrow could point the other way: safer places attract more cyclists. But the possibility is striking. Sometimes a risky activity gets safer when more people do it. What other behaviours might only become safe once enough people are brave enough to start?",
+        "thinker":  "Peter L. Jacobsen",
+        "source":  "Safety in Numbers: More Walkers and Bicyclists, Safer Walking and Bicycling",
+        "sourceDetail":  "Peter L. Jacobsen, 2003, Injury Prevention",
+        "tags":  [
+                     "paradox",
+                     "cities",
+                     "risk",
+                     "health"
+                 ]
+    },
+    {
+        "id":  "pdx-021",
+        "title":  "Flood Walls That Invite Floods",
+        "body":  "In the 1940s geographer Gilbert White studied why America\u0027s flood losses kept rising even as the government spent heavily on dams and levees. His answer became known as the levee effect. Once a levee was built, people felt safe and built homes, factories and shops right behind it. Floods became rarer, but when a big one finally overtopped the wall, there was far more to destroy. Protection encouraged exposure. White\u0027s famous line was that floods are \u0027acts of God, but flood losses are largely acts of man\u0027. Hurricane Katrina in 2005 echoed his warning. The pattern shows up elsewhere too: insurance, bailouts and safety nets can all invite people to take bigger risks. How do you build protection without teaching people to stop respecting the danger?",
+        "thinker":  "Gilbert F. White",
+        "source":  "Human Adjustment to Floods",
+        "sourceDetail":  "Gilbert F. White, 1945, University of Chicago, Department of Geography Research Paper No. 29",
+        "tags":  [
+                     "paradox",
+                     "risk",
+                     "nature",
+                     "systems-thinking"
+                 ]
+    },
+    {
+        "id":  "pdx-022",
+        "title":  "Putting Out Fires Made Fires Worse",
+        "body":  "For much of the twentieth century, American forest policy aimed to put out every wildfire, famously by 10 a.m. the next day. Smokey Bear told children that only they could prevent forest fires. Fire historian Stephen Pyne has chronicled how this success created a deeper problem. Many forests had evolved with frequent small fires that cleared undergrowth. Without them, fuel piled up for decades. When fires did escape, they burned hotter, bigger and more destructively. Today land managers deliberately set controlled burns to undo the damage. It is a lesson that seems to reach into other areas: preventing every small crisis can store up a big one. Could the same be true of shielding children from every setback, or markets from every small crash?",
+        "thinker":  "Stephen J. Pyne",
+        "source":  "Fire in America: A Cultural History of Wildland and Rural Fire",
+        "sourceDetail":  "Stephen J. Pyne, 1982, Princeton University Press",
+        "tags":  [
+                     "paradox",
+                     "nature",
+                     "ecology",
+                     "risk"
+                 ]
+    },
+    {
+        "id":  "pdx-023",
+        "title":  "Killing More Can Mean More of Them",
+        "body":  "Ecologist Peter Abrams reviewed a strange finding that has turned up in lab populations and mathematical models for decades: increasing the death rate of a species can sometimes increase how many of them there are. He called it the hydra effect, after the monster that grew two heads for every one cut off. How? Killing some individuals can reduce competition for food, so the survivors breed faster or survive better, more than replacing the losses. Timing matters too. Culls at the wrong moment can shift a population into faster growth. The effect is not universal, and it is hard to prove in wild populations. Yet it unsettles a basic intuition behind pest control and fisheries. If removing something can make it grow, how sure are we about what any intervention will do?",
+        "thinker":  "Peter A. Abrams",
+        "source":  "When Does Greater Mortality Increase Population Size? The Long History and Diverse Mechanisms Underlying the Hydra Effect",
+        "sourceDetail":  "Peter A. Abrams, 2009, Ecology Letters",
+        "tags":  [
+                     "paradox",
+                     "ecology",
+                     "biology",
+                     "systems-thinking"
+                 ]
+    },
+    {
+        "id":  "pdx-024",
+        "title":  "Culling Badgers Spread Cattle TB",
+        "body":  "In Britain, badgers carry the bacteria that cause bovine tuberculosis in cattle. In a large trial published in 2006, Christl Donnelly and colleagues compared areas where badgers were culled with areas where they were not. Inside the culled zones, cattle TB fell somewhat. But on farms just outside, it rose. The researchers\u0027 explanation was \u0027perturbation\u0027: culling broke up badger social groups, and the survivors roamed further, carrying infection to new herds. Killing animals to stop a disease ended up moving the disease around. Later studies and policy fights continue, and the long-term balance is still argued over. But the core surprise remains a warning about tinkering with living systems. When you disrupt a social group, do you contain a problem or scatter it?",
+        "thinker":  "Christl A. Donnelly",
+        "source":  "Positive and Negative Effects of Widespread Badger Culling on Tuberculosis in Cattle",
+        "sourceDetail":  "Christl A. Donnelly and colleagues, 2006, Nature",
+        "tags":  [
+                     "paradox",
+                     "ecology",
+                     "animals",
+                     "systems-thinking"
+                 ]
+    },
+    {
+        "id":  "pdx-025",
+        "title":  "The War That Helped the Sharks",
+        "body":  "During the First World War, fishing in the Adriatic almost stopped. Biologist Umberto D\u0027Ancona noticed that in the fish markets, the share of sharks and other predators had jumped. Why would less fishing help predators more than prey? He asked his future father-in-law, the mathematician Vito Volterra, who built equations showing that fishing pressure hits predators harder because they depend on abundant prey. Reduce fishing and the predators boom. The flip side became known as the Volterra principle, sometimes called the pesticide paradox: spraying a pest that has natural enemies can kill off the enemies too, and the pest bounces back worse than before. Farmers have seen it happen. Before you remove what you hate, do you know what it is quietly holding in check?",
+        "thinker":  "Vito Volterra and Umberto D\u0027Ancona",
+        "source":  "Fluctuations in the Abundance of a Species Considered Mathematically",
+        "sourceDetail":  "Vito Volterra, 1926, Nature",
+        "tags":  [
+                     "paradox",
+                     "ecology",
+                     "mathematics",
+                     "animals"
+                 ]
+    },
+    {
+        "id":  "pdx-026",
+        "title":  "Miracle Drugs That Undo Themselves",
+        "body":  "Penicillin reached patients in the 1940s and seemed to end the age of deadly infections. Microbiologist Stuart Levy spent his career warning that the miracle carried its own undoing. Every dose of antibiotic kills the susceptible bacteria and leaves the resistant ones to multiply. The more we use the drugs, the faster they stop working. Levy called it the antibiotic paradox. It is made worse by a tragedy of incentives: your sore throat feels like a good reason to take antibiotics, but the cost of resistance is spread across everyone, including people not yet born. Antibiotics are also used heavily in livestock. Some resistant infections now have few or no treatments left. How do you ration something that works brilliantly today but grows weaker every time anyone uses it?",
+        "thinker":  "Stuart B. Levy",
+        "source":  "The Antibiotic Paradox: How Miracle Drugs Are Destroying the Miracle",
+        "sourceDetail":  "Stuart B. Levy, 1992, Plenum Press",
+        "tags":  [
+                     "paradox",
+                     "medicine",
+                     "evolution",
+                     "risk"
+                 ]
+    },
+    {
+        "id":  "pdx-027",
+        "title":  "Strangers Who Thrive Where They Don\u0027t Belong",
+        "body":  "Ecology long held that species are finely adapted to their home ranges, outcompeting newcomers. Yet introduced species often thrive spectacularly far from home: rabbits in Australia, starlings in North America, kudzu in the American South. Dov Sax and James Brown called this the paradox of invasion. If natives are so well adapted, why do outsiders so often do better? Explanations include escape from the predators and diseases that kept them in check at home, and arriving in places reshaped by humans. Most introductions actually fail, which complicates the picture. But the puzzle cuts deep. Perhaps being \u0027native\u0027 does not mean being the best possible fit, just the one that happened to arrive first. How much of what seems natural and settled anywhere is really just historical accident?",
+        "thinker":  "Dov F. Sax and James H. Brown",
+        "source":  "The Paradox of Invasion",
+        "sourceDetail":  "Dov F. Sax and James H. Brown, 2000, Global Ecology and Biogeography",
+        "tags":  [
+                     "paradox",
+                     "ecology",
+                     "evolution",
+                     "nature"
+                 ]
+    },
+    {
+        "id":  "pdx-028",
+        "title":  "The Helper Who Creates Dependence",
+        "body":  "Economist James Buchanan described a trap he called the Samaritan\u0027s dilemma. A kind person wants to help someone in need. The needy person, knowing help will come, has less reason to work hard, save or avoid risks. The helper can see this coming but cannot credibly threaten to withhold help, because when the moment arrives, they will feel compelled to give. So the generosity itself shapes the behaviour it was meant to relieve. Buchanan applied it to welfare and parenting alike. Critics point out that most people on the receiving end of help do not behave this way, and that harsh withholding has its own costs. Yet any parent who has rescued a child from the same forgotten homework knows the feeling. When does kindness stop being kind?",
+        "thinker":  "James M. Buchanan",
+        "source":  "The Samaritan\u0027s Dilemma",
+        "sourceDetail":  "James M. Buchanan, 1975, in Altruism, Morality, and Economic Theory, ed. Edmund S. Phelps, Russell Sage Foundation",
+        "tags":  [
+                     "paradox",
+                     "economics",
+                     "ethics",
+                     "parenting"
+                 ]
+    },
+    {
+        "id":  "pdx-029",
+        "title":  "Fixing One Flaw Can Make Things Worse",
+        "body":  "In 1956 economists Richard Lipsey and Kelvin Lancaster proved an unsettling theorem. If an economy has several distortions, removing just one of them does not necessarily make things better. It can make them worse. Ideal conditions only work as a package. When some are missing, the best you can do might require deliberately breaking others. For example, cutting a tariff on one product might push buyers toward another product that is even more distorted by pollution or monopoly. This \u0027theory of the second best\u0027 haunts policy debates, and it applies far beyond trade. Someone who quits one vice may lean harder on another. A school that fixes one rule may expose a worse one. If perfection is unavailable, how do you know which imperfections are holding the rest together?",
+        "thinker":  "Richard Lipsey and Kelvin Lancaster",
+        "source":  "The General Theory of Second Best",
+        "sourceDetail":  "R. G. Lipsey and Kelvin Lancaster, 1956, The Review of Economic Studies",
+        "tags":  [
+                     "paradox",
+                     "economics",
+                     "systems-thinking",
+                     "decision-making"
+                 ]
+    },
+    {
+        "id":  "pdx-030",
+        "title":  "Everyone Helped, So No One Is to Blame",
+        "body":  "Political philosopher Dennis Thompson named a problem that haunts modern institutions: the problem of many hands. When a disaster comes out of a large organisation, a bridge collapse, a financial crash, a botched public programme, so many people contributed in small ways that it becomes almost impossible to say who is responsible. Each person can honestly say they only did their part, followed procedures, or did not know the full picture. Yet something terrible happened. Thompson argued that we cannot let responsibility simply evaporate, but assigning it fairly is genuinely hard. Should we blame the leader who did not know, the engineer who followed orders, or the system itself? And in your own life, how many harms do you share a sliver of, without ever feeling guilty?",
+        "thinker":  "Dennis F. Thompson",
+        "source":  "Moral Responsibility of Public Officials: The Problem of Many Hands",
+        "sourceDetail":  "Dennis F. Thompson, 1980, American Political Science Review",
+        "tags":  [
+                     "paradox",
+                     "ethics",
+                     "society",
+                     "politics"
+                 ]
+    },
+    {
+        "id":  "pdx-031",
+        "title":  "Freedom Lives on What It Can\u0027t Command",
+        "body":  "In 1967 German judge and legal scholar Ernst-Wolfgang Böckenförde wrote a sentence that is still quoted in debates about democracy: the liberal, secular state lives on preconditions that it cannot itself guarantee. A free state relies on citizens who are honest, tolerant, willing to compromise and loyal to the common good. But a free state cannot force anyone to have those virtues without ceasing to be free. It has to hope that families, communities, religions and cultures produce them. If those sources dry up, the law alone cannot replace them. Böckenförde\u0027s dilemma has never been solved, only argued about. Where do the habits that hold your society together actually come from today, and what would happen if they quietly disappeared?",
+        "thinker":  "Ernst-Wolfgang Böckenförde",
+        "source":  "Die Entstehung des Staates als Vorgang der Säkularisation (The Rise of the State as a Process of Secularisation)",
+        "sourceDetail":  "Ernst-Wolfgang Böckenförde, 1967",
+        "tags":  [
+                     "paradox",
+                     "politics",
+                     "freedom",
+                     "society"
+                 ]
+    },
+    {
+        "id":  "pdx-032",
+        "title":  "The More They Fear, the Less They Know",
+        "body":  "Economist Ronald Wintrobe described the dictator\u0027s dilemma. A ruler who uses fear to stay in power gets obedience, but loses information. Nobody dares to tell the truth, report problems, or disagree. Officials say what the leader wants to hear. So the more repressive a regime becomes, the less it knows about what its people really think, and the more likely it is to be blindsided by a revolt it never saw coming. Dictators try to fix this with spies, which only adds to the fear. The dilemma is not limited to tyrants. Bosses who punish bad news, and parents who explode at confessions, can end up in the same place. Who in your life has stopped telling you the truth, and how would you know?",
+        "thinker":  "Ronald Wintrobe",
+        "source":  "The Political Economy of Dictatorship",
+        "sourceDetail":  "Ronald Wintrobe, 1998, Cambridge University Press",
+        "tags":  [
+                     "paradox",
+                     "power",
+                     "politics",
+                     "communication"
+                 ]
+    },
+    {
+        "id":  "pdx-033",
+        "title":  "Nuclear Peace Invites Smaller Wars",
+        "body":  "In 1965 political scientist Glenn Snyder described what became known as the stability-instability paradox. When two rivals both have nuclear weapons, all-out war becomes unthinkable, because it would destroy both. That stability at the top should be good news. But it can make lower-level conflict more likely. Each side may feel free to push, probe and fight small wars, confident the other will not risk escalation to the ultimate level. Some scholars point to clashes between India and Pakistan as a possible example. The same logic can show up in families or workplaces. When a total break is unthinkable, people sometimes feel freer to snipe and needle endlessly. Does knowing that the worst will never happen make us behave better, or worse?",
+        "thinker":  "Glenn H. Snyder",
+        "source":  "The Balance of Power and the Balance of Terror",
+        "sourceDetail":  "Glenn H. Snyder, 1965, in The Balance of Power, ed. Paul Seabury, Chandler",
+        "tags":  [
+                     "paradox",
+                     "politics",
+                     "game-theory",
+                     "power"
+                 ]
+    },
+    {
+        "id":  "pdx-034",
+        "title":  "Arming for Safety Makes You Less Safe",
+        "body":  "Political scientist Robert Jervis explored a tragic trap called the security dilemma. A country builds up its army purely to defend itself. Its neighbour cannot be sure of those intentions, so it builds up its own army in response. The first country now feels threatened and arms further. Neither wanted conflict; both end up less secure than when they started. Jervis showed the dilemma is worst when attack and defence look the same. When defensive weapons are clearly different from offensive ones, the spiral can be broken. Historians debate how much this explains the First World War and the Cold War. It also maps onto neighbours, rival friends and colleagues. How often do your own defensive moves look, from the other side, exactly like an attack?",
+        "thinker":  "Robert Jervis",
+        "source":  "Cooperation Under the Security Dilemma",
+        "sourceDetail":  "Robert Jervis, 1978, World Politics",
+        "tags":  [
+                     "paradox",
+                     "politics",
+                     "game-theory",
+                     "relationships"
+                 ]
+    },
+    {
+        "id":  "pdx-035",
+        "title":  "Why Hockey Players Wanted Helmet Rules",
+        "body":  "Before helmets were mandatory in ice hockey, most players did not wear them, even though they knew helmets made them safer. Economist Thomas Schelling noticed something revealing: many of those same players said they would welcome a rule forcing everyone to wear one. Alone, wearing a helmet meant reduced vision, a slight disadvantage, and looking timid. But if everyone had to wear one, nobody lost out. Schelling used this to show how individuals can rationally want a rule that constrains their own choices. The same pattern appears with school uniforms, phone bans in classrooms and limits on working hours. People resist alone what they would gladly accept together. What freedoms are you holding onto only because giving them up alone would cost you?",
+        "thinker":  "Thomas C. Schelling",
+        "source":  "Hockey Helmets, Concealed Weapons, and Daylight Saving: A Study of Binary Choices with Externalities",
+        "sourceDetail":  "Thomas C. Schelling, 1973, Journal of Conflict Resolution",
+        "tags":  [
+                     "paradox",
+                     "game-theory",
+                     "freedom",
+                     "sport"
+                 ]
+    },
+    {
+        "id":  "pdx-036",
+        "title":  "The Danger Beyond Everyone\u0027s Horizon",
+        "body":  "In 2015, Bank of England governor Mark Carney gave a speech at Lloyd\u0027s of London titled \u0027Breaking the Tragedy of the Horizon\u0027. His point was that climate change will do most of its damage beyond the time horizons that matter to almost every decision-maker. Business cycles are a few years. Political terms are four or five. Central bank planning reaches perhaps a decade. By the time the costs become visible to these institutions, it may be too late to act cheaply. Everyone is acting sensibly within their own window, and the sum of all that sensible behaviour is a problem nobody owns. The idea stretches further: retirement, health and relationships all decay slowly. Which of your choices look fine on a one-year horizon but terrible on a thirty-year one?",
+        "thinker":  "Mark Carney",
+        "source":  "Breaking the Tragedy of the Horizon: Climate Change and Financial Stability",
+        "sourceDetail":  "Mark Carney, 2015, speech at Lloyd\u0027s of London, Bank of England",
+        "tags":  [
+                     "paradox",
+                     "future",
+                     "economics",
+                     "decision-making"
+                 ]
+    },
+    {
+        "id":  "pdx-037",
+        "title":  "Companies That Preach Merit Show More Bias",
+        "body":  "Sociologists Emilio Castilla and Stephen Benard ran experiments in which people played managers deciding bonuses for employees with identical performance records. Some participants were told their organisation strongly valued merit. Others were not. The surprise: in the \u0027meritocratic\u0027 condition, managers gave men larger bonuses than equally performing women. Castilla and Benard called this the paradox of meritocracy. One explanation is that believing you are in a fair system makes you feel objective, so you stop checking yourself. Feeling unbiased gives permission to be biased. This was a lab study with MBA students, and real workplaces are messier, but the finding has been widely discussed. It raises a personal question too: are the moments you feel most certain you are being fair the moments you check yourself least?",
+        "thinker":  "Emilio J. Castilla and Stephen Benard",
+        "source":  "The Paradox of Meritocracy in Organizations",
+        "sourceDetail":  "Emilio J. Castilla and Stephen Benard, 2010, Administrative Science Quarterly",
+        "tags":  [
+                     "paradox",
+                     "work",
+                     "cognitive-bias",
+                     "justice"
+                 ]
+    },
+    {
+        "id":  "pdx-038",
+        "title":  "Curtains Made the Workers Better",
+        "body":  "Harvard researcher Ethan Bernstein embedded observers in a huge Chinese mobile phone factory. The production lines were designed to be fully visible, so managers could see everything. Bernstein found that workers had developed hidden tricks to work faster, but hid them because any deviation from the official procedure could be punished. When some lines were screened off with curtains, productivity rose by around 10 to 15 percent. Privacy gave workers room to experiment, fix problems and learn. Bernstein called this the transparency paradox: being watched made people perform the \u0027correct\u0027 method rather than the best one. It is a challenge to modern offices, classrooms and parenting apps that promise total visibility. Does watching people closely make them better, or just better at looking good?",
+        "thinker":  "Ethan S. Bernstein",
+        "source":  "The Transparency Paradox: A Role for Privacy in Organizational Learning and Operational Control",
+        "sourceDetail":  "Ethan S. Bernstein, 2012, Administrative Science Quarterly",
+        "tags":  [
+                     "paradox",
+                     "work",
+                     "freedom",
+                     "productivity"
+                 ]
+    },
+    {
+        "id":  "pdx-039",
+        "title":  "Open Offices Made People Talk Less",
+        "body":  "Open-plan offices are sold as engines of collaboration: tear down the walls and people will talk. Ethan Bernstein and Stephen Turban tested this in two companies that switched to open layouts, using wearable sensors to measure real interactions. Face-to-face conversation dropped by roughly 70 percent. Emails and instant messages rose. Surrounded by colleagues, people put on headphones, hunched over screens, and avoided being overheard. When everyone can see you, you build invisible walls. The study involved only two firms, so it is not the final word, but it matches what many office workers feel. It raises a broader question about connection. Does being constantly near other people make us closer, or does closeness need a little distance and privacy to happen at all?",
+        "thinker":  "Ethan S. Bernstein and Stephen Turban",
+        "source":  "The Impact of the \u0027Open\u0027 Workspace on Human Collaboration",
+        "sourceDetail":  "Ethan S. Bernstein and Stephen Turban, 2018, Philosophical Transactions of the Royal Society B",
+        "tags":  [
+                     "paradox",
+                     "work",
+                     "communication",
+                     "design"
+                 ]
+    },
+    {
+        "id":  "pdx-040",
+        "title":  "We Say We Value Privacy, Then Click Accept",
+        "body":  "In surveys, people say they care deeply about their privacy. In practice, they hand over personal information to apps, shops and quizzes for tiny rewards. In 2007 Patricia Norberg and colleagues documented this gap, calling it the privacy paradox: people\u0027s stated intentions about disclosure barely predicted what they actually revealed. Explanations differ. Maybe the costs feel distant and abstract while the reward is instant. Maybe people feel resigned, believing their data is already out there. Maybe the choices are designed to be confusing. Some researchers argue it is not hypocrisy at all but a sensible response to systems that give no real option. Either way, the gap is huge. If your actions keep contradicting your stated values, which one shows what you truly care about?",
+        "thinker":  "Patricia A. Norberg",
+        "source":  "The Privacy Paradox: Personal Information Disclosure Intentions versus Behaviors",
+        "sourceDetail":  "Patricia A. Norberg, Daniel R. Horne and David A. Horne, 2007, Journal of Consumer Affairs",
+        "tags":  [
+                     "paradox",
+                     "internet",
+                     "technology",
+                     "decision-making"
+                 ]
+    },
+    {
+        "id":  "pdx-041",
+        "title":  "Life Got Better, People Felt Worse",
+        "body":  "Journalist Gregg Easterbrook gathered the evidence: in the decades after 1950, Americans grew richer, lived longer, had bigger homes, more education and cleaner air. Crime eventually fell. Yet surveys showed people felt no happier, and many believed the country was getting worse. He called it the progress paradox. Explanations include rising expectations, the anxiety of abundant choice, and news that focuses on what goes wrong. Easterbrook also suggested people suffer from \u0027collapse anxiety\u0027, a sense that prosperity is too good to last. The book does not fully explain the gap, and some later research finds more improvement in happiness than he did. But the riddle stands. If material progress does not reliably make us feel better, what exactly are we progressing toward?",
+        "thinker":  "Gregg Easterbrook",
+        "source":  "The Progress Paradox: How Life Gets Better While People Feel Worse",
+        "sourceDetail":  "Gregg Easterbrook, 2003, Random House",
+        "tags":  [
+                     "paradox",
+                     "happiness",
+                     "society",
+                     "history"
+                 ]
+    },
+    {
+        "id":  "pdx-042",
+        "title":  "Fewer Blue Dots, More Blue Dots",
+        "body":  "Harvard researchers led by David Levari showed people a series of dots ranging from purple to blue and asked them to say which were blue. Over time, the researchers quietly reduced how many blue dots appeared. People started calling purple dots blue. When the team showed faces, fewer threatening ones led people to see neutral faces as threatening. When they showed research proposals, fewer unethical ones led people to judge harmless ones unethical. They called it prevalence-induced concept change. When a problem becomes rarer, our idea of the problem expands to fill the gap. It may explain why progress often feels invisible: as a problem shrinks, we start counting smaller things as part of it. What problems in your life have gotten better while your definition of them quietly grew?",
+        "thinker":  "David Levari",
+        "source":  "Prevalence-Induced Concept Change in Human Judgment",
+        "sourceDetail":  "David E. Levari, Daniel T. Gilbert, Timothy D. Wilson and colleagues, 2018, Science",
+        "tags":  [
+                     "paradox",
+                     "perception",
+                     "cognitive-bias",
+                     "society"
+                 ]
+    },
+    {
+        "id":  "pdx-043",
+        "title":  "When Harm Keeps Getting Bigger",
+        "body":  "Psychologist Nick Haslam noticed that core ideas in psychology, such as abuse, bullying, trauma, prejudice and addiction, have stretched over recent decades. They now include milder experiences than they once did, and apply in more situations. He called this concept creep. Haslam was careful to say it is not simply good or bad. Expanding a concept can help people recognise real suffering that was once ignored. But it can also blur important distinctions and make people feel more fragile, seeing harm where earlier generations saw hardship. It is a live, heated debate. The paradox is that greater sensitivity to harm, a sign of moral progress, might also leave people feeling more harmed. Where do you draw the line, and who should get to draw it?",
+        "thinker":  "Nick Haslam",
+        "source":  "Concept Creep: Psychology\u0027s Expanding Concepts of Harm and Pathology",
+        "sourceDetail":  "Nick Haslam, 2016, Psychological Inquiry",
+        "tags":  [
+                     "paradox",
+                     "psychology",
+                     "society",
+                     "language"
+                 ]
+    },
+    {
+        "id":  "pdx-044",
+        "title":  "Happy Places, Dark Contrasts",
+        "body":  "Some of the world\u0027s happiest places, by survey measures, have surprisingly high suicide rates. Economists Mary Daly, Andrew Oswald, Daniel Wilson and Stephen Wu found the pattern among US states and across countries. Their explanation focused on comparison. If you are unhappy in a place where everyone around you seems content, your misery may feel sharper and more isolating. Being down when everyone else is down may be easier to bear than being down among smiling neighbours. Suicide has many causes, and cross-country comparisons are tricky, so this is one hypothesis rather than a settled fact. But the idea is sobering. A culture of happiness might quietly cast shadows on those who cannot share it. Could the pressure to appear happy make unhappiness lonelier?",
+        "thinker":  "Mary C. Daly and Andrew J. Oswald",
+        "source":  "Dark Contrasts: The Paradox of High Rates of Suicide in Happy Places",
+        "sourceDetail":  "Mary C. Daly, Andrew J. Oswald, Daniel Wilson and Stephen Wu, 2011, Journal of Economic Behavior and Organization",
+        "tags":  [
+                     "paradox",
+                     "happiness-science",
+                     "society",
+                     "emotions"
+                 ]
+    },
+    {
+        "id":  "pdx-045",
+        "title":  "More Freedom, Less Happiness for Women?",
+        "body":  "Since the 1970s, women in the United States have gained enormous ground in education, pay, career options and legal rights. Economists Betsey Stevenson and Justin Wolfers expected their happiness to rise too. Instead, surveys showed women\u0027s reported wellbeing had declined, both in absolute terms and relative to men\u0027s. They called it the paradox of declining female happiness. Possible explanations include higher expectations, more domains of life to be judged on, and the double burden of work and home. The decline is modest, and the way people answer happiness surveys may itself have changed. Still, the finding unsettles easy stories about progress. If more choices and more opportunities do not translate into feeling better, what does that tell us about what happiness is measuring?",
+        "thinker":  "Betsey Stevenson and Justin Wolfers",
+        "source":  "The Paradox of Declining Female Happiness",
+        "sourceDetail":  "Betsey Stevenson and Justin Wolfers, 2009, American Economic Journal: Economic Policy",
+        "tags":  [
+                     "paradox",
+                     "happiness-science",
+                     "society",
+                     "freedom"
+                 ]
+    },
+    {
+        "id":  "pdx-046",
+        "title":  "Equal Countries, Fewer Women Engineers",
+        "body":  "You might expect that the most gender-equal countries, like Finland and Norway, would have the most women studying science and engineering. Psychologists Gijsbert Stoet and David Geary reported the reverse pattern: the share of women among STEM graduates tended to be lower in more gender-equal countries. They suggested that in wealthy, secure societies people are freer to follow relative strengths and interests, while in poorer ones a well-paid technical career is a stronger draw. The paper became fiercely contested. A correction was issued, and other researchers argued the result depends heavily on how STEM and equality are measured. It remains an open argument. What does it mean if freedom does not lead to identical outcomes, and how would you tell choice apart from subtle pressure?",
+        "thinker":  "Gijsbert Stoet and David C. Geary",
+        "source":  "The Gender-Equality Paradox in Science, Technology, Engineering, and Mathematics Education",
+        "sourceDetail":  "Gijsbert Stoet and David C. Geary, 2018, Psychological Science (with later correction)",
+        "tags":  [
+                     "paradox",
+                     "society",
+                     "education",
+                     "freedom"
+                 ]
+    },
+    {
+        "id":  "pdx-047",
+        "title":  "Higher Pay, Less Time",
+        "body":  "You might expect people who earn more to feel more relaxed about time. They can buy help, take taxis and skip chores. Sanford DeVoe and Jeffrey Pfeffer found the opposite. In their studies, people who were paid more per hour, or who were simply prompted to think about their hourly wage, felt more pressed for time. When every hour has a clear price, every hour wasted feels costly, so time feels scarcer. Rising incomes can therefore make people feel poorer in the one resource money can\u0027t make more of. This may help explain why wealthy societies often feel more rushed than poorer ones. It is an odd trap: the more your time is worth, the less you may enjoy it. Do you think of your free hours in money, and if so, what does that do to how they feel?",
+        "thinker":  "Sanford E. DeVoe and Jeffrey Pfeffer",
+        "source":  "Time Is Tight: How Higher Economic Value of Time Increases Feelings of Time Pressure",
+        "sourceDetail":  "Sanford E. DeVoe and Jeffrey Pfeffer, 2011, Journal of Applied Psychology",
+        "tags":  [
+                     "paradox",
+                     "money",
+                     "work",
+                     "happiness-science"
+                 ]
+    },
+    {
+        "id":  "pdx-048",
+        "title":  "When Work Feels Like Home and Home Like Work",
+        "body":  "Sociologist Arlie Hochschild spent three years studying a large American company with generous family-friendly policies: part-time work, flexible hours, job sharing. Few employees used them. Why? She found that for many, work had become the more pleasant place. At the office they felt competent, appreciated and among friends. At home, they faced chaos, chores, tired children and arguments, with no one handing out praise. So people stayed late, not only because they had to, but because they wanted to. Home began to feel like a second job, and work like a refuge. Hochschild called it the time bind. It is an uncomfortable mirror. Is the place where you spend extra hours the place you are most needed, or simply the place you feel most rewarded?",
+        "thinker":  "Arlie Russell Hochschild",
+        "source":  "The Time Bind: When Work Becomes Home and Home Becomes Work",
+        "sourceDetail":  "Arlie Russell Hochschild, 1997, Metropolitan Books",
+        "tags":  [
+                     "paradox",
+                     "work",
+                     "family",
+                     "society"
+                 ]
+    },
+    {
+        "id":  "pdx-049",
+        "title":  "Tourists Hunt for What Their Visit Destroys",
+        "body":  "In 1976 sociologist Dean MacCannell argued that modern tourists are on a quest for authenticity. They want to see how real people really live, away from the tourist traps. But wherever tourists arrive, locals begin to stage the \u0027real\u0027 life for them: traditional dances performed on schedule, rustic restaurants built for visitors, \u0027hidden\u0027 streets mapped in guidebooks. MacCannell called it staged authenticity. The more people search for the untouched, the more it gets touched and turned into a performance. Venice and Kyoto now struggle with exactly this. The paradox reaches into everyday life as well. The moment you seek out an \u0027authentic\u0027 experience, is it still authentic? Can anything remain genuine once enough people go looking for it?",
+        "thinker":  "Dean MacCannell",
+        "source":  "The Tourist: A New Theory of the Leisure Class",
+        "sourceDetail":  "Dean MacCannell, 1976, Schocken Books",
+        "tags":  [
+                     "paradox",
+                     "travel",
+                     "culture",
+                     "identity"
+                 ]
+    },
+    {
+        "id":  "pdx-050",
+        "title":  "Trying to Hide It Made Millions Look",
+        "body":  "In 2003 a photographer posted aerial photos of the California coastline to document erosion. One image happened to show Barbra Streisand\u0027s Malibu home. She sued to have it removed. Before the lawsuit, the image had been downloaded only a handful of times. After news of the suit spread, hundreds of thousands of people went to look. The term \u0027Streisand effect\u0027 was born. Researchers Sue Curry Jansen and Brian Martin studied it as an example of censorship backfire: attempts to suppress information can draw far more attention to it. Not all suppression fails, of course, much of it works quietly. But the effect raises questions for anyone tempted to hide a mistake. When does covering something up guarantee that more people will see it?",
+        "thinker":  "Sue Curry Jansen and Brian Martin",
+        "source":  "The Streisand Effect and Censorship Backfire",
+        "sourceDetail":  "Sue Curry Jansen and Brian Martin, 2015, International Journal of Communication",
+        "tags":  [
+                     "paradox",
+                     "internet",
+                     "influence",
+                     "communication"
+                 ]
+    },
+    {
+        "id":  "pdx-051",
+        "title":  "The Anti-Drug Ads That Backfired",
+        "body":  "Between 1998 and 2004 the US government spent around a billion dollars on a national anti-drug media campaign aimed at teenagers. Robert Hornik and colleagues evaluated it with large surveys. They found no evidence it reduced drug use. Worse, there were signs that teens who saw more of the ads became slightly more likely to start using marijuana. One explanation: the ads repeatedly suggested that drug use was common among young people. The message \u0027don\u0027t do drugs\u0027 was carrying a hidden second message, \u0027everyone else is\u0027. Teenagers are sensitive to what their peers are doing, so the warning may have normalised the very thing it opposed. How often do warnings against a behaviour secretly advertise how popular it is, and what would a message look like that avoided that trap?",
+        "thinker":  "Robert Hornik",
+        "source":  "Effects of the National Youth Anti-Drug Media Campaign on Youths",
+        "sourceDetail":  "Robert Hornik, Lela Jacobsohn, Robert Orwin, Andrea Piesse and Graham Kalton, 2008, American Journal of Public Health",
+        "tags":  [
+                     "paradox",
+                     "persuasion",
+                     "teenagers",
+                     "social-psychology"
+                 ]
+    },
+    {
+        "id":  "pdx-052",
+        "title":  "Scaring Kids Straight Made Them Worse",
+        "body":  "In 1978 a documentary called Scared Straight! showed teenagers being screamed at by inmates at Rahway State Prison in New Jersey. The idea was simple: let young offenders glimpse prison, and they will never want to go. The film won an Oscar and the programmes spread. Then researchers ran proper trials. A systematic review led by Anthony Petrosino pooled the evidence and found that teens who went through such programmes were more likely to offend afterwards than similar teens who got nothing at all. Possible reasons include making prison seem less mysterious, or glamourising tough inmates. The programmes still run in places because they feel right. That is the uncomfortable lesson. How many of our most intuitive fixes have never been tested, and what if some do quiet harm?",
+        "thinker":  "Anthony Petrosino",
+        "source":  "\u0027Scared Straight\u0027 and Other Juvenile Awareness Programs for Preventing Juvenile Delinquency",
+        "sourceDetail":  "Anthony Petrosino, Carolyn Turpin-Petrosino, Meghan Hollis-Peel and Julia Lavenberg, 2013, Campbell Systematic Reviews",
+        "tags":  [
+                     "paradox",
+                     "teenagers",
+                     "justice",
+                     "science"
+                 ]
+    },
+    {
+        "id":  "pdx-053",
+        "title":  "The Kindness That Shortened Lives",
+        "body":  "In 1939 physician Richard Cabot launched the Cambridge-Somerville Youth Study near Boston. About 500 boys, many seen as at risk, were split into matched pairs. One boy in each pair got years of help: counselling, tutoring, medical care, summer camps. The other got nothing extra. Decades later, sociologist Joan McCord tracked them down. The boys who received help did not do better. On several measures, including later crimes, alcoholism, illness and early death, they did worse. Later analysis suggested that sending troubled boys to camps together may have let them reinforce each other\u0027s bad habits. The staff had been warm and dedicated. That is what makes it haunting. If loving, well-funded help can backfire, how should we judge any programme by its intentions?",
+        "thinker":  "Joan McCord",
+        "source":  "A Thirty-Year Follow-Up of Treatment Effects",
+        "sourceDetail":  "Joan McCord, 1978, American Psychologist",
+        "tags":  [
+                     "paradox",
+                     "ethics",
+                     "teenagers",
+                     "science"
+                 ]
+    },
+    {
+        "id":  "pdx-054",
+        "title":  "Moore\u0027s Law Running Backwards",
+        "body":  "Computer chips have doubled in power roughly every two years for decades, a trend called Moore\u0027s law. In drug discovery, Jack Scannell and colleagues found the reverse. Since 1950, the number of new drugs approved per billion dollars of research spending, adjusted for inflation, has halved roughly every nine years. They named it Eroom\u0027s law, Moore spelled backwards. This happened despite huge advances in chemistry, genetics, robotics and computing. Their explanations include \u0027the better than the Beatles problem\u0027: new drugs must beat excellent cheap old ones, which gets harder each time. Regulators also became more cautious, and easy targets were used up. Recent years may show some improvement. But it is a deep puzzle. Why would far better tools produce fewer results?",
+        "thinker":  "Jack W. Scannell",
+        "source":  "Diagnosing the Decline in Pharmaceutical R\u0026D Efficiency",
+        "sourceDetail":  "Jack W. Scannell, Alex Blanckley, Helen Boldon and Brian Warrington, 2012, Nature Reviews Drug Discovery",
+        "tags":  [
+                     "paradox",
+                     "medicine",
+                     "science",
+                     "technology"
+                 ]
+    },
+    {
+        "id":  "pdx-055",
+        "title":  "More Scientists, Slower Science",
+        "body":  "You might think that the more researchers working in a field, the faster new ideas would emerge. Johan Chu and James Evans analysed around 90 million papers across 241 scientific subjects and found something troubling. In fields where many papers are published each year, attention piles up on the same handful of already famous papers. New papers are less likely to break through and become highly cited, and the canon barely changes. Flooded with work, scientists stick to what everyone already knows. The researchers suggest that sheer volume makes it hard for novel ideas to be noticed or to slowly gain followers. Their findings are about citation patterns, not truth itself, but they raise a worry. Can a field grow so busy that it stops being able to change its mind?",
+        "thinker":  "Johan S. G. Chu and James A. Evans",
+        "source":  "Slowed Canonical Progress in Large Fields of Science",
+        "sourceDetail":  "Johan S. G. Chu and James A. Evans, 2021, Proceedings of the National Academy of Sciences",
+        "tags":  [
+                     "paradox",
+                     "science",
+                     "knowledge",
+                     "creativity"
+                 ]
+    },
+    {
+        "id":  "pdx-056",
+        "title":  "Ideas Are Getting Harder to Find",
+        "body":  "Economists Nicholas Bloom, Charles Jones, John Van Reenen and Michael Webb asked a simple question. Are we getting the same bang for our research buck as we used to? For computer chips, they found that keeping Moore\u0027s law going now takes more than 18 times as many researchers as it did in the early 1970s. Crop yields and medical research showed similar trends. Overall output keeps rising only because we throw ever more people at the problem. Each researcher produces less new progress than before. Perhaps the easiest discoveries come first, the low-hanging fruit, and then everything gets harder. Others argue we measure progress badly. Either way, it raises a question about the future. What happens to growth if the number of researchers stops rising?",
+        "thinker":  "Nicholas Bloom and Charles I. Jones",
+        "source":  "Are Ideas Getting Harder to Find?",
+        "sourceDetail":  "Nicholas Bloom, Charles I. Jones, John Van Reenen and Michael Webb, 2020, American Economic Review",
+        "tags":  [
+                     "paradox",
+                     "economics",
+                     "science",
+                     "future"
+                 ]
+    },
+    {
+        "id":  "pdx-057",
+        "title":  "Better Players Make Luck Matter More",
+        "body":  "No major league baseball player has hit .400 for a season since Ted Williams in 1941. Stephen Jay Gould argued this was not because batters got worse, but because everyone got better. As pitchers, fielders and hitters all improved, the gap between the best and the average shrank, so extreme results became rarer. Investor Michael Mauboussin extended this into the paradox of skill. When everyone in a field is highly skilled and similarly trained, skill differences cancel out, and luck increasingly decides who wins. That is arguably true in stock-picking, elite sport and some competitive careers. It flips a common intuition. The more skilled a competition becomes, the more random its results can look. If you compete in such a field, how should you judge your wins and losses?",
+        "thinker":  "Michael J. Mauboussin",
+        "source":  "The Success Equation: Untangling Skill and Luck in Business, Sports, and Investing",
+        "sourceDetail":  "Michael J. Mauboussin, 2012, Harvard Business Review Press; drawing on Stephen Jay Gould, Full House, 1996",
+        "tags":  [
+                     "paradox",
+                     "sport",
+                     "mastery",
+                     "risk"
+                 ]
+    },
+    {
+        "id":  "pdx-058",
+        "title":  "America Exported the Wrong Things",
+        "body":  "Trade theory predicted that a country rich in machines and factories would export goods made with lots of capital, and import goods made with lots of labour. The United States after the Second World War was the most capital-rich country on Earth. In 1953 economist Wassily Leontief actually checked, using detailed input-output tables of the US economy. He found the opposite: American exports were more labour-intensive than its imports. The Leontief paradox shook economics. Explanations followed: perhaps American workers were so skilled that they counted as a kind of capital, or natural resources distorted the picture. The debate helped launch the idea of human capital. It shows how a single careful measurement can overturn an elegant theory. Which tidy theories in your own beliefs have never been checked?",
+        "thinker":  "Wassily Leontief",
+        "source":  "Domestic Production and Foreign Trade: The American Capital Position Re-Examined",
+        "sourceDetail":  "Wassily Leontief, 1953, Proceedings of the American Philosophical Society",
+        "tags":  [
+                     "paradox",
+                     "economics",
+                     "science",
+                     "history"
+                 ]
+    },
+    {
+        "id":  "pdx-059",
+        "title":  "Everyone You Know Seems to Agree",
+        "body":  "Kristina Lerman, Xiaoran Yan and Xin-Zeng Wu showed with network maps how a small minority can look like a majority. If the people holding a view happen to be the most connected, the ones with the most friends, then many people will look around their own circle and see that view everywhere. A behaviour practised by, say, 20 percent of people can appear to be held by most of the friends of a large share of the network. They called it the majority illusion. It may help explain how fringe opinions or trends can suddenly seem universal online, especially when popular accounts push them. It also suggests our sense of \u0027what everyone thinks\u0027 is built from a biased sample. How much of what you assume is normal simply reflects who is loudest around you?",
+        "thinker":  "Kristina Lerman",
+        "source":  "The \u0027Majority Illusion\u0027 in Social Networks",
+        "sourceDetail":  "Kristina Lerman, Xiaoran Yan and Xin-Zeng Wu, 2016, PLoS ONE",
+        "tags":  [
+                     "paradox",
+                     "internet",
+                     "social-psychology",
+                     "perception"
+                 ]
+    },
+    {
+        "id":  "pdx-060",
+        "title":  "Your Friends Catch the Flu First",
+        "body":  "Mathematically, your friends tend to have more friends than you, because popular people show up in more friend lists. Nicholas Christakis and James Fowler turned this odd fact into a tool. During the 2009 H1N1 flu outbreak, they tracked about 750 Harvard students. One group was chosen at random. A second group was made up of people named as friends by the first. The friends group got sick around two weeks earlier, on average, because their central position in the network exposed them sooner. Watching the friends of random people could give early warning of epidemics, and perhaps of fashions, rumours and ideas. It is a clever trick, but also a reminder that your position in a network shapes what reaches you first. Who are the hubs in your life?",
+        "thinker":  "Nicholas A. Christakis and James H. Fowler",
+        "source":  "Social Network Sensors for Early Detection of Contagious Outbreaks",
+        "sourceDetail":  "Nicholas A. Christakis and James H. Fowler, 2010, PLoS ONE",
+        "tags":  [
+                     "paradox",
+                     "health",
+                     "social-psychology",
+                     "mathematics"
+                 ]
+    },
+    {
+        "id":  "pdx-061",
+        "title":  "Why Your Classes Always Feel Crowded",
+        "body":  "A university proudly reports that its average class size is 19. Yet students complain classes are huge. Both are right. Imagine one lecture of 100 students and nine seminars of 10. The average class has 19 students. But 100 of the 190 students sit in the big lecture, so the average student experiences a class of around 57. Sociologists Scott Feld and Bernard Grofman called this the class size paradox. Big classes contain more people, so more people experience them. The same quirk explains why gyms always seem busy when you go and why restaurants feel crowded: you are more likely to be there at busy times, because that is when most people are there. How many statistics you read are averages from the institution\u0027s eye, not yours?",
+        "thinker":  "Scott L. Feld and Bernard Grofman",
+        "source":  "Variation in Class Size, the Class Size Paradox, and Some Consequences for Students",
+        "sourceDetail":  "Scott L. Feld and Bernard Grofman, 1977, Research in Higher Education",
+        "tags":  [
+                     "paradox",
+                     "mathematics",
+                     "education",
+                     "perception"
+                 ]
+    },
+    {
+        "id":  "pdx-062",
+        "title":  "Why You Always Just Missed the Bus",
+        "body":  "Buses come every ten minutes on average, so you might expect to wait five. Yet you seem to wait longer. Data scientist Allen Downey explains this as the inspection paradox. Buses do not arrive perfectly evenly. Some gaps are short, some long. If you turn up at a random time, you are more likely to land in a long gap, simply because long gaps take up more time. So the gap you experience is longer than the average gap. The same bias appears when you ask prisoners about their sentences (long-stayers are overrepresented) or measure family sizes by asking children (big families have more children to ask). Once you notice it, it is everywhere. How often is the sample you see shaped by the very thing you are trying to measure?",
+        "thinker":  "Allen B. Downey",
+        "source":  "Probably Overthinking It: How to Use Data to Answer Questions, Avoid Statistical Traps, and Make Better Decisions",
+        "sourceDetail":  "Allen B. Downey, 2023, University of Chicago Press",
+        "tags":  [
+                     "paradox",
+                     "mathematics",
+                     "everyday-life",
+                     "perception"
+                 ]
+    },
+    {
+        "id":  "pdx-063",
+        "title":  "Hospitals Can Invent Links Between Diseases",
+        "body":  "In 1946 statistician Joseph Berkson pointed out a trap in medical research. If you only study patients in a hospital, you can find connections between diseases that do not exist in the general population. People get admitted to hospital if they have disease A or disease B. Among those admitted, someone who does not have A almost certainly has B, and vice versa. So within the hospital, the two diseases can look negatively linked, as if one protects against the other. Outside, they may be unrelated. This is Berkson\u0027s paradox: filtering a group by an outcome creates false patterns inside it. It lurks in studies of job applicants, celebrities and successful companies too. Whenever you study only the people who \u0027made it\u0027 through some gate, what patterns might the gate itself be painting?",
+        "thinker":  "Joseph Berkson",
+        "source":  "Limitations of the Application of Fourfold Table Analysis to Hospital Data",
+        "sourceDetail":  "Joseph Berkson, 1946, Biometrics Bulletin",
+        "tags":  [
+                     "paradox",
+                     "medicine",
+                     "mathematics",
+                     "cognitive-bias"
+                 ]
+    },
+    {
+        "id":  "pdx-064",
+        "title":  "Why Attractive People Seem Meaner",
+        "body":  "Mathematician Jordan Ellenberg tackled a common complaint: why do so many good-looking people seem to be jerks? Imagine, he says, that looks and kindness are completely unrelated in the population. But you would not date someone who was both unkind and unattractive, and very attractive, very kind people are often already taken. Among the people left in your dating pool, the more attractive ones will tend to be less kind, purely because of how you filtered. The pattern is real in your experience but created by the selection. It is Berkson\u0027s paradox in romance. It may also explain why brilliant artists seem tortured or why great restaurants seem to be in bad locations. How many of your \u0027life lessons\u0027 about types of people are really just artefacts of who you happened to meet?",
+        "thinker":  "Jordan Ellenberg",
+        "source":  "How Not to Be Wrong: The Power of Mathematical Thinking",
+        "sourceDetail":  "Jordan Ellenberg, 2014, Penguin Press",
+        "tags":  [
+                     "paradox",
+                     "love",
+                     "cognitive-bias",
+                     "mathematics"
+                 ]
+    },
+    {
+        "id":  "pdx-065",
+        "title":  "Moving Patients Improved Every Group",
+        "body":  "Comedian Will Rogers joked that when people left Oklahoma for California during the Depression, they raised the average intelligence of both states. In 1985 Alvan Feinstein and colleagues showed this happens in medicine. They compared lung cancer patients from the 1950s with those from the 1970s. Newer scans found tiny spreads of cancer that older methods missed, so some patients were reclassified from early to later stage. These reclassified patients were the healthiest in the late stage group, but sicker than the rest of the early stage. Survival improved in every stage, yet overall survival had not changed at all. The \u0027Will Rogers phenomenon\u0027 shows how relabelling can create the look of progress. Where else might better measurement make everything look better while nothing has actually improved?",
+        "thinker":  "Alvan R. Feinstein",
+        "source":  "The Will Rogers Phenomenon: Stage Migration and New Diagnostic Techniques as a Source of Misleading Statistics for Survival in Cancer",
+        "sourceDetail":  "Alvan R. Feinstein, Daniel M. Sosin and Carolyn K. Wells, 1985, New England Journal of Medicine",
+        "tags":  [
+                     "paradox",
+                     "medicine",
+                     "mathematics",
+                     "truth"
+                 ]
+    },
+    {
+        "id":  "pdx-066",
+        "title":  "Better Survival Rates, Same Deaths",
+        "body":  "In 2007 Rudy Giuliani claimed that his chance of surviving prostate cancer was 82 percent in the United States but only 44 percent in England. The numbers were roughly real, but deaths from prostate cancer were similar in both countries. How? The US screened far more, so cancers were found years earlier. Starting the clock earlier makes people \u0027survive five years\u0027 longer even if they die at the same age. Screening also finds slow cancers that would never have killed anyone, inflating survival further. Odette Wegwarth, Gerd Gigerenzer and colleagues surveyed hundreds of American doctors and found most believed that higher survival rates proved screening saves lives. It doesn\u0027t, necessarily. How many health claims you hear measure something that sounds like living longer but isn\u0027t?",
+        "thinker":  "Odette Wegwarth and Gerd Gigerenzer",
+        "source":  "Do Physicians Understand Cancer Screening Statistics? A National Survey of Primary Care Physicians in the United States",
+        "sourceDetail":  "Odette Wegwarth, Lisa Schwartz, Steven Woloshin, Wolfgang Gaissmaier and Gerd Gigerenzer, 2012, Annals of Internal Medicine",
+        "tags":  [
+                     "paradox",
+                     "medicine",
+                     "mathematics",
+                     "risk"
+                 ]
+    },
+    {
+        "id":  "pdx-067",
+        "title":  "Patients Did Better When Cardiologists Left",
+        "body":  "Each year, thousands of American heart specialists travel to big national conferences. Anupam Jena and colleagues looked at what happened to high-risk heart patients admitted to teaching hospitals during those meeting dates. Mortality went down. For patients with severe heart failure, 30-day death rates were around 17 percent during meetings versus about 25 percent at other times. Fewer aggressive procedures were performed while the senior doctors were away. One possibility is that some intense treatments, given to the sickest patients, do more harm than good. The study is observational, so other explanations are possible. But it is a startling hint. Sometimes less intervention is better, and the urge to do something can be dangerous. In what areas of life does \u0027doing everything possible\u0027 quietly make things worse?",
+        "thinker":  "Anupam B. Jena",
+        "source":  "Mortality and Treatment Patterns Among Patients Hospitalized With Acute Cardiovascular Conditions During Dates of National Cardiology Meetings",
+        "sourceDetail":  "Anupam B. Jena, Vinay Prasad, Dana P. Goldman and John Romley, 2015, JAMA Internal Medicine",
+        "tags":  [
+                     "paradox",
+                     "medicine",
+                     "health",
+                     "decision-making"
+                 ]
+    },
+    {
+        "id":  "pdx-068",
+        "title":  "Heavier Patients Sometimes Live Longer",
+        "body":  "Obesity raises the risk of developing heart disease, diabetes and many other illnesses. Yet cardiologist Carl Lavie and others found that once people already have heart failure or certain other conditions, those who are overweight or mildly obese often live longer than thin patients. This is the obesity paradox. Explanations fight it out. Serious illness can cause weight loss, so thin patients may already be sicker. Smokers tend to be thinner and die sooner. Body mass index is a crude measure that ignores muscle and fitness. Some argue extra reserves genuinely help survive wasting illness. Others say it is largely a statistical illusion caused by who ends up in the study. The debate is unresolved. What does it mean for a measure of health when its meaning flips depending on when you look?",
+        "thinker":  "Carl J. Lavie",
+        "source":  "The Obesity Paradox: When Thinner Means Sicker and Heavier Means Healthier",
+        "sourceDetail":  "Carl J. Lavie with Kristin Loberg, 2014, Hudson Street Press",
+        "tags":  [
+                     "paradox",
+                     "health",
+                     "medicine",
+                     "nutrition"
+                 ]
+    },
+    {
+        "id":  "pdx-069",
+        "title":  "Poorer, Yet Living Longer",
+        "body":  "In 1986 Kyriakos Markides and Jeannine Coreil reviewed health data on Hispanic people in the American Southwest. Given lower average incomes and less access to healthcare, they expected worse health than non-Hispanic white Americans. Instead, on key measures like infant mortality and life expectancy, Hispanic populations did about as well or better. They called it an epidemiologic paradox. Proposed explanations include the \u0027healthy migrant\u0027 effect, since people who migrate tend to be healthier; \u0027salmon bias\u0027, where some return home when seriously ill and drop out of the data; and strong family and community ties. The advantage seems to shrink over generations in the US. That last point is the most unsettling. What is it about settling in a wealthy country that slowly erodes health?",
+        "thinker":  "Kyriakos S. Markides and Jeannine Coreil",
+        "source":  "The Health of Hispanics in the Southwestern United States: An Epidemiologic Paradox",
+        "sourceDetail":  "Kyriakos S. Markides and Jeannine Coreil, 1986, Public Health Reports",
+        "tags":  [
+                     "paradox",
+                     "health",
+                     "culture",
+                     "society"
+                 ]
+    },
+    {
+        "id":  "pdx-070",
+        "title":  "When Smoking Seemed to Protect Babies",
+        "body":  "Smoking in pregnancy causes lower birth weight, and low birth weight babies are more likely to die. Yet data showed that among low birth weight babies, those born to smoking mothers had lower death rates than those born to non-smokers. Did smoking protect them? No. Sonia Hernández-Díaz, Enrique Schisterman and Miguel Hernán explained the trap. A baby can be small for different reasons. Smoking is one fairly mild cause. Others, like serious birth defects, are far deadlier. Among small babies of non-smokers, more had these severe causes. Comparing only within the small-baby group created a false protective effect. This \u0027birth weight paradox\u0027 is now a textbook example of selection bias. Whenever you compare people within a category, ask: how did they get into it?",
+        "thinker":  "Sonia Hernández-Díaz, Enrique Schisterman and Miguel Hernán",
+        "source":  "The Birth Weight \u0027Paradox\u0027 Uncovered?",
+        "sourceDetail":  "Sonia Hernández-Díaz, Enrique F. Schisterman and Miguel A. Hernán, 2006, American Journal of Epidemiology",
+        "tags":  [
+                     "paradox",
+                     "medicine",
+                     "health",
+                     "reason"
+                 ]
+    },
+    {
+        "id":  "pdx-071",
+        "title":  "Painkillers That Increase Pain",
+        "body":  "Opioids like morphine are among the strongest painkillers known. Yet doctors have documented a strange side effect: for some patients, long-term or high-dose use makes them more sensitive to pain, not less. It is called opioid-induced hyperalgesia. A 2011 review by Marion Lee and colleagues described how the nervous system seems to adapt to the drug by turning up its own pain signals. Patients may then take more of the drug, which can worsen the problem. It is tricky to tell apart from simple tolerance or worsening disease, and how common it is remains debated. But it captures a broader pattern. Overusing headache pills can cause headaches too. When a body learns to rely on relief, does it start manufacturing the very thing it needs relief from?",
+        "thinker":  "Marion Lee",
+        "source":  "A Comprehensive Review of Opioid-Induced Hyperalgesia",
+        "sourceDetail":  "Marion Lee, Sanford M. Silverman, Hans Hansen, Vikram B. Patel and Laxmaiah Manchikanti, 2011, Pain Physician",
+        "tags":  [
+                     "paradox",
+                     "medicine",
+                     "health",
+                     "neuroscience"
+                 ]
+    },
+    {
+        "id":  "pdx-072",
+        "title":  "Vitamins That Cancelled the Workout",
+        "body":  "Exercise produces reactive oxygen species, molecules often blamed for ageing and cell damage. Antioxidant vitamins mop them up, so taking them alongside exercise should be doubly healthy. In 2009 Michael Ristow and colleagues tested this with about 40 young men on a four-week training programme. Half took vitamin C and vitamin E. The ones taking antioxidants missed out on key benefits, including improved insulin sensitivity. The \u0027harmful\u0027 molecules turned out to be signals that told the body to adapt and grow stronger. Remove the stress signal, and you remove the response. It was a small study, but it fits a broader idea called hormesis: small doses of stress can make living things more robust. What discomforts in your life might be the very messages that make you stronger?",
+        "thinker":  "Michael Ristow",
+        "source":  "Antioxidants Prevent Health-Promoting Effects of Physical Exercise in Humans",
+        "sourceDetail":  "Michael Ristow and colleagues, 2009, Proceedings of the National Academy of Sciences",
+        "tags":  [
+                     "paradox",
+                     "health",
+                     "biology",
+                     "nutrition"
+                 ]
+    },
+    {
+        "id":  "pdx-073",
+        "title":  "The Sleep That Looks Awake",
+        "body":  "In 1959 French neuroscientist Michel Jouvet was recording brain activity in sleeping cats. He found a stage where the brain buzzed with activity just like waking, the eyes darted about, yet the body\u0027s muscles were completely limp. The cat was deeply asleep and intensely active at the same time. Jouvet called it paradoxical sleep. Today we know it as REM sleep, when most vivid dreams happen. Why should the brain light up while the body is paralysed? One idea is that the paralysis stops us acting out dreams. Others think REM helps process emotions or rehearse survival skills. Jouvet himself suggested it might help maintain individual personality. Nobody has a full answer. What is your brain practising every night while you lie perfectly still?",
+        "thinker":  "Michel Jouvet",
+        "source":  "The Paradox of Sleep: The Story of Dreaming",
+        "sourceDetail":  "Michel Jouvet, 1999, MIT Press (English translation)",
+        "tags":  [
+                     "paradox",
+                     "sleep",
+                     "neuroscience",
+                     "mystery"
+                 ]
+    },
+    {
+        "id":  "pdx-074",
+        "title":  "A Sleepless Night That Lifts Depression",
+        "body":  "Sleep problems and depression go hand in hand, and good sleep is usually part of recovery. So it is startling that one night of complete sleep deprivation can quickly lift mood in many people with depression. Joseph Wu and William Bunney reviewed the evidence and found that roughly half or more of depressed patients improved, sometimes dramatically, the morning after staying awake all night. The catch: most relapsed after their next sleep, sometimes even after a short nap. Researchers believe the effect may involve the brain\u0027s mood chemistry and its daily clock, and some clinics use carefully managed \u0027wake therapy\u0027 together with light therapy. Nobody fully understands why. Sleep is supposed to heal. How can the very thing we need also seem, in some brains, to hold the low mood in place?",
+        "thinker":  "Joseph C. Wu and William E. Bunney",
+        "source":  "The Biological Basis of an Antidepressant Response to Sleep Deprivation and Relapse: Review and Hypothesis",
+        "sourceDetail":  "Joseph C. Wu and William E. Bunney, 1990, American Journal of Psychiatry",
+        "tags":  [
+                     "paradox",
+                     "sleep",
+                     "neuroscience",
+                     "medicine"
+                 ]
+    },
+    {
+        "id":  "pdx-075",
+        "title":  "An Eye Wired Back to Front",
+        "body":  "Your retina is built backwards. Light must pass through layers of nerve cells and blood vessels before it reaches the light-sensing cells at the back. The nerve fibres then exit through a hole, creating a blind spot in each eye. Octopus eyes, which evolved separately, are wired the \u0027sensible\u0027 way round. For years this looked like clumsy design left over from evolutionary history. Then in 2007 Kristian Franze and colleagues showed that special cells in the retina, called Müller cells, act like living optical fibres, guiding light through the tangle to the receptors with little loss. So is the backwards retina a flaw, a clever fix of a flaw, or something with hidden advantages? The debate continues. How many \u0027mistakes\u0027 in nature, or in ourselves, are actually workarounds we have not understood?",
+        "thinker":  "Kristian Franze",
+        "source":  "Müller Cells Are Living Optical Fibers in the Vertebrate Retina",
+        "sourceDetail":  "Kristian Franze, Jens Grosche and colleagues, 2007, Proceedings of the National Academy of Sciences",
+        "tags":  [
+                     "paradox",
+                     "evolution",
+                     "biology",
+                     "perception"
+                 ]
+    },
+    {
+        "id":  "pdx-076",
+        "title":  "Why Do Females Keep Choosing?",
+        "body":  "In many bird species, males gather in display arenas called leks, strutting and dancing while females pick a mate. The males offer nothing but genes: no food, no territory, no help raising chicks. If females consistently choose the males with the best genes, those genes should spread until every male has them. Then choosing should become pointless, because all males would be equally good. Yet females keep being extremely choosy. Mark Kirkpatrick and Michael Ryan reviewed this \u0027paradox of the lek\u0027. Proposed answers include constant new mutations, changing environments and parasites that keep shifting what counts as \u0027good\u0027. None is fully settled. The puzzle has a human echo. If everyone selects for the same traits, why do our standards never stop moving?",
+        "thinker":  "Mark Kirkpatrick and Michael J. Ryan",
+        "source":  "The Evolution of Mating Preferences and the Paradox of the Lek",
+        "sourceDetail":  "Mark Kirkpatrick and Michael J. Ryan, 1991, Nature",
+        "tags":  [
+                     "paradox",
+                     "evolution",
+                     "animals",
+                     "biology"
+                 ]
+    },
+    {
+        "id":  "pdx-077",
+        "title":  "Islands Shrink Elephants and Grow Rats",
+        "body":  "In 1964 biologist J. Bristol Foster compared mammals living on islands with their mainland relatives. He found a strange pattern. Large animals, like deer and elephants, often became smaller on islands. Small animals, like rodents, often grew larger. Fossils show dwarf elephants on Mediterranean islands such as Sicily, and giant rats on islands like Flores. The idea, now called the island rule, is that limited food favours smaller big animals, while the absence of predators lets small ones grow. Islands push everything toward the middle. Later research suggests the rule is weaker and messier than it first looked, with many exceptions. But the image lingers. If your surroundings can reshape a whole species, how much of what you think of as your natural size, in ambition or confidence, was set by the island you grew up on?",
+        "thinker":  "J. Bristol Foster",
+        "source":  "Evolution of Mammals on Islands",
+        "sourceDetail":  "J. Bristol Foster, 1964, Nature",
+        "tags":  [
+                     "paradox",
+                     "evolution",
+                     "animals",
+                     "ecology"
+                 ]
+    },
+    {
+        "id":  "pdx-078",
+        "title":  "The Blush That Wins Forgiveness",
+        "body":  "Charles Darwin called blushing \u0027the most peculiar and the most human of all expressions\u0027. It is odd: an involuntary signal that broadcasts embarrassment at exactly the moment you want to hide it. Why would evolution give us a tell? Psychologist Corine Dijk and colleagues showed people pictures of someone who had made a social mistake or broken a rule. When the person was shown blushing, observers judged them more positively and trusted them more than when they did not blush. The blush seems to work as an honest apology you cannot fake, showing you care what others think. So the very thing we find humiliating may be protecting us. It raises a question. Are the vulnerabilities we try hardest to hide sometimes the things that make others trust us?",
+        "thinker":  "Corine Dijk",
+        "source":  "The Remedial Value of Blushing in the Context of Transgressions and Mishaps",
+        "sourceDetail":  "Corine Dijk, Peter J. de Jong and Madelon L. Peters, 2009, Emotion",
+        "tags":  [
+                     "paradox",
+                     "emotions",
+                     "evolution",
+                     "relationships"
+                 ]
+    },
+    {
+        "id":  "pdx-079",
+        "title":  "So Cute You Want to Squeeze It",
+        "body":  "Why do people see a chubby baby and say \u0027I could eat you up\u0027 or feel the urge to pinch its cheeks? Psychologists Oriana Aragón, Margaret Clark, Rebecca Dyer and John Bargh studied these \u0027dimorphous expressions\u0027: showing an emotion through its apparent opposite. People who felt overwhelmed by cuteness often expressed mild aggression. Others cry at weddings or laugh when terrified. The researchers suggest that these opposite expressions may help us come down from an overwhelming feeling faster, keeping emotions in balance. Those who showed cute aggression seemed to recover from intense positive emotion more quickly. It is an early line of research. But it suggests our feelings are not simple switches. Have you ever felt something so strongly that you had to show its opposite?",
+        "thinker":  "Oriana R. Aragón",
+        "source":  "Dimorphous Expressions of Positive Emotion: Displays of Both Care and Aggression in Response to Cute Stimuli",
+        "sourceDetail":  "Oriana R. Aragón, Margaret S. Clark, Rebecca L. Dyer and John A. Bargh, 2015, Psychological Science",
+        "tags":  [
+                     "paradox",
+                     "emotions",
+                     "psychology",
+                     "mind"
+                 ]
+    },
+    {
+        "id":  "pdx-080",
+        "title":  "Living Well Against All Odds",
+        "body":  "Many people with serious, lasting disabilities report a good or excellent quality of life, even though outsiders, including doctors, often assume their lives must be miserable. Gary Albrecht and Patrick Devlieger interviewed people with disabilities and found more than half described their quality of life as good or excellent. They called it the disability paradox. Those who did well often spoke of balance between body, mind and spirit, and of relationships and purpose. Some research shows people do not adapt to every disability equally, and that genuine hardships persist. But the gap between outsiders\u0027 assumptions and insiders\u0027 reports is huge. It raises unsettling questions about how we judge others\u0027 lives, and about decisions made on their behalf. How well can anyone predict what a life feels like from outside?",
+        "thinker":  "Gary L. Albrecht and Patrick J. Devlieger",
+        "source":  "The Disability Paradox: High Quality of Life Against All Odds",
+        "sourceDetail":  "Gary L. Albrecht and Patrick J. Devlieger, 1999, Social Science and Medicine",
+        "tags":  [
+                     "paradox",
+                     "happiness",
+                     "resilience",
+                     "health"
+                 ]
+    },
+    {
+        "id":  "pdx-081",
+        "title":  "Hunger and Obesity in the Same Home",
+        "body":  "It sounds contradictory: households that struggle to get enough food are, in wealthy countries, often more likely to have members with obesity. In 1995 paediatrician William Dietz raised the question in a short article asking whether hunger could actually cause obesity. Suggested mechanisms include cycles of feast and famine, where families overeat when money arrives after going without; the low price of calorie-dense processed foods compared to fresh produce; and the stress of insecurity itself, which affects appetite and metabolism. The link varies by age, sex and country, and it is still being studied. But the paradox shatters a simple picture of hunger as only thinness. What does it say about a food system when not having enough can show up as having too much?",
+        "thinker":  "William H. Dietz",
+        "source":  "Does Hunger Cause Obesity?",
+        "sourceDetail":  "William H. Dietz, 1995, Pediatrics",
+        "tags":  [
+                     "paradox",
+                     "nutrition",
+                     "health",
+                     "society"
+                 ]
+    },
+    {
+        "id":  "pdx-082",
+        "title":  "Lonely People Reach for the Past",
+        "body":  "Nostalgia was once seen as a disease, a sickness of homesick soldiers. Researchers Xinyue Zhou, Constantine Sedikides, Tim Wildschut and Ding-Guo Gao found something more interesting. In studies with Chinese participants, including children and factory workers, people who felt lonely saw less social support around them. But loneliness also made them more nostalgic, and nostalgia in turn boosted their sense of being supported and connected. The longing for the past seemed to act as a natural repair kit, reminding people they had been loved. Nostalgia is bittersweet: it highlights what is gone while comforting you that it happened. Does reaching back help us move forward, or keep us from building the connections we need now? When did you last get nostalgic, and what were you missing at the time?",
+        "thinker":  "Xinyue Zhou and Constantine Sedikides",
+        "source":  "Counteracting Loneliness: On the Restorative Function of Nostalgia",
+        "sourceDetail":  "Xinyue Zhou, Constantine Sedikides, Tim Wildschut and Ding-Guo Gao, 2008, Psychological Science",
+        "tags":  [
+                     "paradox",
+                     "memory",
+                     "emotions",
+                     "friendship"
+                 ]
+    },
+    {
+        "id":  "pdx-083",
+        "title":  "Memories That Make You Feel Warmer",
+        "body":  "Do you feel more nostalgic on cold days? Researchers Xinyue Zhou, Tim Wildschut, Constantine Sedikides and colleagues found that people reported more nostalgia on colder days and when sitting in a chilly room. More strikingly, people who were prompted to feel nostalgic then rated the room as warmer and held their hands in icy water a little longer. Nostalgia seemed to work as a kind of psychological heater. The researchers suggest that memories of being cared for are tied in the brain to bodily comfort. The effects were modest and from a limited set of studies. But they hint that the past is not only a story we tell; it can change how the present feels in our bodies. What memory do you return to when the world turns cold?",
+        "thinker":  "Xinyue Zhou and Tim Wildschut",
+        "source":  "Heartwarming Memories: Nostalgia Maintains Physiological Comfort",
+        "sourceDetail":  "Xinyue Zhou, Tim Wildschut, Constantine Sedikides, Xiaoxi Chen and Ad J. J. M. Vingerhoets, 2012, Emotion",
+        "tags":  [
+                     "paradox",
+                     "memory",
+                     "emotions",
+                     "mind"
+                 ]
+    },
+    {
+        "id":  "pdx-084",
+        "title":  "Two Ways to Long for Home",
+        "body":  "Svetlana Boym grew up in the Soviet Union and emigrated to the United States. In The Future of Nostalgia she drew a sharp line between two kinds. Restorative nostalgia wants to rebuild the lost home exactly as it was. It treats the past as truth and tradition, and it often fuels nationalist movements promising to make things great again. Reflective nostalgia lingers on the longing itself. It knows the past cannot be recovered and is often ironic, playful and full of doubt. Boym\u0027s warning was that restorative nostalgia can be dangerous because it does not recognise itself as nostalgia at all. It thinks it is simply remembering. Which kind of nostalgia do you feel about your childhood, or your country, and how would you tell?",
+        "thinker":  "Svetlana Boym",
+        "source":  "The Future of Nostalgia",
+        "sourceDetail":  "Svetlana Boym, 2001, Basic Books",
+        "tags":  [
+                     "paradox",
+                     "memory",
+                     "politics",
+                     "identity"
+                 ]
+    },
+    {
+        "id":  "pdx-085",
+        "title":  "Banning Bags Boosted Bin Liner Sales",
+        "body":  "When towns in California banned thin plastic shopping bags, plastic waste from carrier bags fell sharply. Economist Rebecca Taylor looked closer. Many people had been reusing shopping bags to line rubbish bins and pick up after dogs. Once those bags disappeared, sales of small and medium plastic bin bags shot up. By her estimate, roughly 30 percent of the plastic saved by the bans was offset by the extra bin bags bought, and those bin bags are thicker. The ban still reduced plastic overall, but by much less than headlines suggested. She called it leakage: when you regulate one thing, people switch to an unregulated substitute. It is a lesson that applies to taxes, diets and school rules too. When you ban something, what quietly takes its place?",
+        "thinker":  "Rebecca L. C. Taylor",
+        "source":  "Bag Leakage: The Effect of Disposable Carryout Bag Regulations on Unregulated Bags",
+        "sourceDetail":  "Rebecca L. C. Taylor, 2019, Journal of Environmental Economics and Management",
+        "tags":  [
+                     "paradox",
+                     "ecology",
+                     "economics",
+                     "everyday-life"
+                 ]
+    },
+    {
+        "id":  "pdx-086",
+        "title":  "Accept Yourself to Change Yourself",
+        "body":  "Psychologist Carl Rogers spent decades listening to clients who desperately wanted to be different: calmer, braver, less anxious. He noticed that fighting oneself rarely worked. In On Becoming a Person he wrote: \u0027The curious paradox is that when I accept myself just as I am, then I can change.\u0027 His idea was that self-rejection keeps people stuck, because energy goes into defending against painful truths. When people feel fully accepted, by a therapist or by themselves, they can finally look at those truths and grow. It sounds like a contradiction: if you accept yourself, why change? Rogers\u0027 answer was that acceptance is the ground change grows from, not the end of it. Is your harsh inner critic actually helping you improve, or keeping you exactly where you are?",
+        "thinker":  "Carl Rogers",
+        "source":  "On Becoming a Person: A Therapist\u0027s View of Psychotherapy",
+        "sourceDetail":  "Carl R. Rogers, 1961, Houghton Mifflin",
+        "tags":  [
+                     "paradox",
+                     "self-knowledge",
+                     "psychology",
+                     "resilience"
+                 ]
+    },
+    {
+        "id":  "pdx-087",
+        "title":  "Valuing Happiness Made People Sadder",
+        "body":  "Psychologist Iris Mauss and colleagues gave some participants a fake newspaper article praising the importance of happiness. Others read an article that did not. Then everyone watched a happy film clip. You would think those primed to value happiness would enjoy the film more. Instead they ended up feeling less happy. The researchers suggest that when you place a high value on happiness, you constantly measure yourself against it, and every gap feels like failure. People who strongly valued happiness in everyday life also reported more loneliness and depressive symptoms in related work. This is not proof that wanting to be happy is bad. But it suggests chasing happiness directly may set a trap. If happiness slips away when watched, what should you aim at instead?",
+        "thinker":  "Iris B. Mauss",
+        "source":  "Can Seeking Happiness Make People Unhappy? Paradoxical Effects of Valuing Happiness",
+        "sourceDetail":  "Iris B. Mauss, Maya Tamir, Craig L. Anderson and Nicole S. Savino, 2011, Emotion",
+        "tags":  [
+                     "paradox",
+                     "happiness-science",
+                     "emotions",
+                     "psychology"
+                 ]
+    },
+    {
+        "id":  "pdx-088",
+        "title":  "Being Yourself Can Hold You Back",
+        "body":  "\u0027Just be authentic\u0027 is common leadership advice. Herminia Ibarra of London Business School studied managers moving into bigger roles and found it could backfire. Someone promoted into a senior job who insisted on staying true to their old style, whether that was openly sharing every doubt or doing all the detailed work themselves, often struggled. Growth, Ibarra argued, requires trying on behaviours that feel fake at first, borrowing from role models, and experimenting with versions of yourself you are not sure are \u0027you\u0027. She called it the authenticity paradox. If authenticity means staying who you were, it can become an excuse not to grow. Yet faking it forever is empty too. So which self is the real one: the one you\u0027ve been, or the one you are trying to become?",
+        "thinker":  "Herminia Ibarra",
+        "source":  "The Authenticity Paradox",
+        "sourceDetail":  "Herminia Ibarra, 2015, Harvard Business Review",
+        "tags":  [
+                     "paradox",
+                     "identity",
+                     "leadership",
+                     "work"
+                 ]
+    },
+    {
+        "id":  "pdx-089",
+        "title":  "Wings That Carry You Too Close",
+        "body":  "In Greek myth, Icarus flew with wings of feathers and wax. His great power, flight, made him bold enough to soar close to the sun, which melted the wax. Management scholar Danny Miller saw the same story in companies. He studied firms that had been spectacularly successful and then collapsed, and found that the very strengths that made them great were pushed to excess. A company famous for engineering became obsessed with technical perfection customers did not want. A brilliant marketer became all image and no substance. Success reinforced the winning formula until it became a trap. Miller called it the Icarus paradox. It applies to people too. What is your greatest strength, and what would it look like if you kept doing more of it until it hurt you?",
+        "thinker":  "Danny Miller",
+        "source":  "The Icarus Paradox: How Exceptional Companies Bring About Their Own Downfall",
+        "sourceDetail":  "Danny Miller, 1990, HarperBusiness",
+        "tags":  [
+                     "paradox",
+                     "leadership",
+                     "ambition",
+                     "work"
+                 ]
+    },
+    {
+        "id":  "pdx-090",
+        "title":  "Fame Promises to Show the Real You",
+        "body":  "Cultural historian Leo Braudy traced the hunger for fame from Alexander the Great to modern celebrities. He found an odd twist at its heart. People often seek fame hoping to be truly seen and valued for who they are. Yet fame replaces the person with an image, a story others tell, which the famous person cannot control. The more widely known you become, the less people may actually know you, and the more you may feel trapped inside a public character. Braudy suggests the modern media world has made this desire, and its disappointments, widespread. Today, with social media follower counts, it is no longer only for kings and movie stars. If being known by millions might mean being understood by no one, why do so many of us still want it?",
+        "thinker":  "Leo Braudy",
+        "source":  "The Frenzy of Renown: Fame and Its History",
+        "sourceDetail":  "Leo Braudy, 1986, Oxford University Press",
+        "tags":  [
+                     "paradox",
+                     "identity",
+                     "ambition",
+                     "culture"
+                 ]
+    },
+    {
+        "id":  "pdx-091",
+        "title":  "Why We Pay to Be Disgusted",
+        "body":  "Horror films should be unpleasant. They frighten and disgust us, emotions we normally avoid. Yet audiences line up for them. Philosopher Noël Carroll called this the paradox of horror. His answer focused on curiosity. The monsters of horror violate our categories: dead yet alive, human yet not, inside yet outside. Such creatures are fascinating precisely because they should not exist, and the plots are built around discovering and explaining them. The disgust, he argued, is the price we pay for the pleasure of that discovery. Others think we enjoy controlled fear, or the relief when it ends, or the chance to practise dread safely. No single answer fits everyone. Why does the thing that repels us also refuse to let us look away?",
+        "thinker":  "Noël Carroll",
+        "source":  "The Philosophy of Horror, or Paradoxes of the Heart",
+        "sourceDetail":  "Noël Carroll, 1990, Routledge",
+        "tags":  [
+                     "paradox",
+                     "emotions",
+                     "storytelling",
+                     "art"
+                 ]
+    },
+    {
+        "id":  "pdx-092",
+        "title":  "Horror Fans Handled the Pandemic Better",
+        "body":  "When COVID-19 swept the world in 2020, psychologist Coltan Scrivner and colleagues surveyed a few hundred people about their film tastes and how they were coping. Horror fans reported somewhat less psychological distress during the pandemic. Fans of \u0027prepper\u0027 genres, like zombie and apocalypse films, said they felt more prepared. The researchers suggest that frightening fiction may work like a simulation, letting people practise handling fear and imagine disaster in a safe setting. It was a correlational survey, so people who like horror may simply be different to begin with. But it reframes a guilty pleasure as possible training. Could stories that make us uncomfortable be preparing us for real life in ways happy stories cannot?",
+        "thinker":  "Coltan Scrivner",
+        "source":  "Pandemic Practice: Horror Fans and Morbidly Curious Individuals Are More Psychologically Resilient During the COVID-19 Pandemic",
+        "sourceDetail":  "Coltan Scrivner, John A. Johnson, Jens Kjeldgaard-Christiansen and Mathias Clasen, 2021, Personality and Individual Differences",
+        "tags":  [
+                     "paradox",
+                     "resilience",
+                     "storytelling",
+                     "emotions"
+                 ]
+    },
+    {
+        "id":  "pdx-093",
+        "title":  "Hume and the Pleasure of Tears",
+        "body":  "In 1757 Scottish philosopher David Hume asked why audiences at a tragedy enjoy feelings that would be miserable in life: sorrow, terror, anxiety. The more the play moves them to tears, the more they praise it. Hume rejected the idea that we simply like any excitement. His answer was that the beauty and eloquence of the art transform the painful emotion. The skill of the writing, the music of the language, the pleasure of imitation, take over the sad feeling and convert it into something enjoyable. Remove the art and leave only the suffering, and it becomes unbearable, as with a real tragedy in the news. Philosophers still argue over his answer. What is it about shape and form that can make grief feel almost beautiful?",
+        "thinker":  "David Hume",
+        "source":  "Of Tragedy",
+        "sourceDetail":  "David Hume, 1757, in Four Dissertations",
+        "tags":  [
+                     "paradox",
+                     "art",
+                     "emotions",
+                     "storytelling"
+                 ]
+    },
+    {
+        "id":  "pdx-094",
+        "title":  "Affirmations Can Make You Feel Worse",
+        "body":  "Self-help books often advise repeating positive statements like \u0027I am a lovable person\u0027. Psychologist Joanne Wood and colleagues tested this. People with high self-esteem who repeated the phrase felt slightly better. But people with low self-esteem, the very ones such advice targets, ended up feeling worse than those who did not repeat it. The researchers suggest that when a statement clashes too much with what you believe, it reminds you of the gap and triggers counter-thoughts: \u0027No, I\u0027m not\u0027. Saying it louder only makes the inner argument louder. This was a small set of experiments, but it fits wider evidence about the limits of forced positivity. So the advice that helps the people who need it least might harm the people who need it most. What would a more believable message to yourself sound like?",
+        "thinker":  "Joanne V. Wood",
+        "source":  "Positive Self-Statements: Power for Some, Peril for Others",
+        "sourceDetail":  "Joanne V. Wood, W. Q. Elaine Perunovic and John W. Lee, 2009, Psychological Science",
+        "tags":  [
+                     "paradox",
+                     "self-knowledge",
+                     "psychology",
+                     "emotions"
+                 ]
+    },
+    {
+        "id":  "pdx-095",
+        "title":  "The Richest Nations Started Having More Babies",
+        "body":  "As countries develop, birth rates fall. Richer, healthier, more educated societies tend to have fewer children, a pattern seen around the world. But in 2009 Mikko Myrskylä, Hans-Peter Kohler and Francesco Billari reported a twist in Nature. Among the most highly developed countries, further development seemed linked to rising fertility again. The relationship looked like a reverse J: down, down, down, then back up at the very top. Possible explanations include better support for working parents and more gender equality at home. Later analyses argued the upturn is fragile and depends on gender equality and policy, and several rich countries have since seen births fall again. The puzzle remains. If wealth first discourages children and then possibly encourages them, what are people really responding to when they decide to have a family?",
+        "thinker":  "Mikko Myrskylä, Hans-Peter Kohler and Francesco C. Billari",
+        "source":  "Advances in Development Reverse Fertility Declines",
+        "sourceDetail":  "Mikko Myrskylä, Hans-Peter Kohler and Francesco C. Billari, 2009, Nature",
+        "tags":  [
+                     "paradox",
+                     "family",
+                     "society",
+                     "economics"
+                 ]
+    },
+    {
+        "id":  "pdx-096",
+        "title":  "Teaching That Helps Beginners Hurts Experts",
+        "body":  "Step-by-step worked examples are excellent for beginners learning maths or science. Educational psychologists Slava Kalyuga, Paul Ayres, Paul Chandler and John Sweller found that the same methods can actually harm people who already know the material. For more advanced learners, detailed guidance becomes redundant clutter they have to process and check against what they already know, which uses up mental effort and slows learning. They called this the expertise reversal effect. What helps at one stage becomes a burden at the next. It suggests there is no single best way to teach, only a best way for a particular person at a particular moment. It also raises a question about the advice you receive and give. When did the help you rely on start holding you back?",
+        "thinker":  "Slava Kalyuga and John Sweller",
+        "source":  "The Expertise Reversal Effect",
+        "sourceDetail":  "Slava Kalyuga, Paul Ayres, Paul Chandler and John Sweller, 2003, Educational Psychologist",
+        "tags":  [
+                     "paradox",
+                     "education",
+                     "mastery",
+                     "mind"
+                 ]
+    },
+    {
+        "id":  "pdx-097",
+        "title":  "More Information, Same Accuracy, More Confidence",
+        "body":  "In 1965 psychologist Stuart Oskamp gave clinical psychologists, trainees and students a real case study of a young man, released in four stages. After each stage, they answered questions about his personality and behaviour and said how confident they were. As they read more, their confidence rose sharply, from about a third to over half. Their accuracy barely changed and stayed low. More information made them feel they understood the man, without helping them understand him. The study was small but has been echoed in many fields since, from horse racing to medicine. It is an unsettling lesson for anyone who believes in doing more research before deciding. When does gathering information stop making you wiser and start only making you surer?",
+        "thinker":  "Stuart Oskamp",
+        "source":  "Overconfidence in Case-Study Judgments",
+        "sourceDetail":  "Stuart Oskamp, 1965, Journal of Consulting Psychology",
+        "tags":  [
+                     "paradox",
+                     "decision-making",
+                     "knowledge",
+                     "cognitive-bias"
+                 ]
+    },
+    {
+        "id":  "pdx-098",
+        "title":  "Listing More Examples Made People Doubt Themselves",
+        "body":  "Norbert Schwarz and colleagues asked people to recall times they had acted assertively. Some had to list six examples. Others had to list twelve. You might expect people who listed twelve to see themselves as more assertive, having just produced twice the evidence. The reverse happened. Coming up with twelve was hard, and people took that difficulty as a sign: if I struggle to think of examples, I must not be very assertive. The ease of remembering mattered more than the number remembered. The effect has been found in many forms since, though not always reliably. It suggests that our self-image rests partly on how easily memories come to mind. Try it on yourself. Which trait feels true about you only because you have never been asked for twelve examples?",
+        "thinker":  "Norbert Schwarz",
+        "source":  "Ease of Retrieval as Information: Another Look at the Availability Heuristic",
+        "sourceDetail":  "Norbert Schwarz, Herbert Bless, Fritz Strack and colleagues, 1991, Journal of Personality and Social Psychology",
+        "tags":  [
+                     "paradox",
+                     "memory",
+                     "self-knowledge",
+                     "cognitive-bias"
+                 ]
+    },
+    {
+        "id":  "pdx-099",
+        "title":  "When Crowds Talk, They Get Dumber",
+        "body":  "The wisdom of crowds says that if many people guess independently, the average is often remarkably accurate. Jan Lorenz and colleagues tested what happens when people can see each other\u0027s guesses. Swiss students answered questions about things like crime statistics and population density, and some were shown what others had guessed. Social information made the guesses cluster together. The crowd became less diverse, the average did not become more accurate, and yet people became more confident. The crowd\u0027s wisdom came from independence, and influence destroyed it while making everyone feel surer. It is a sobering thought in an age of likes, shares and trending opinions. Does seeing what everyone else thinks help you think better, or just help you agree faster?",
+        "thinker":  "Jan Lorenz",
+        "source":  "How Social Influence Can Undermine the Wisdom of Crowd Effect",
+        "sourceDetail":  "Jan Lorenz, Heiko Rauhut, Frank Schweitzer and Dirk Helbing, 2011, Proceedings of the National Academy of Sciences",
+        "tags":  [
+                     "paradox",
+                     "social-psychology",
+                     "decision-making",
+                     "internet"
+                 ]
+    },
+    {
+        "id":  "pdx-100",
+        "title":  "Ugly Fonts, Better Memory?",
+        "body":  "In 2011 Connor Diemand-Yauman, Daniel Oppenheimer and Erikka Vaughan reported something odd. When people studied material printed in harder-to-read fonts, they remembered it better. They even tried it in real high school classrooms, with some success. The idea was that a little difficulty forces the brain to slow down and process more deeply. It became a popular example of \u0027desirable difficulty\u0027. But later, larger studies mostly failed to find the effect, and many researchers now doubt it holds up. The story is a paradox twice over. The claim itself was counterintuitive, and its rise and fall shows how exciting findings can spread faster than the checks on them. The deeper idea, that effort can aid learning, still has support elsewhere. How do you tell a profound truth from a fashionable one?",
+        "thinker":  "Connor Diemand-Yauman and Daniel M. Oppenheimer",
+        "source":  "Fortune Favors the Bold (and the Italicized): Effects of Disfluency on Educational Outcomes",
+        "sourceDetail":  "Connor Diemand-Yauman, Daniel M. Oppenheimer and Erikka B. Vaughan, 2011, Cognition",
+        "tags":  [
+                     "paradox",
+                     "education",
+                     "science",
+                     "memory"
+                 ]
+    },
+    {
+        "id":  "pdx-101",
+        "title":  "Nobody Chose to Lose the Train",
+        "body":  "In 1966 economist Alfred Kahn described what happened to the passenger railway serving Ithaca, New York. Each traveller decided, trip by trip, whether to take the train, drive or fly. Each decision was sensible on its own. But as fewer people took the train, service was cut, and eventually passenger trains stopped running altogether. Many of the same people who had skipped the train would have voted to keep it, if anyone had asked them that bigger question. Kahn called this the tyranny of small decisions: a series of small choices adds up to a big outcome that nobody wanted and nobody chose. The same pattern can empty high streets, erode local newspapers and wear down friendships. Which big outcome in your life is being decided right now, one small convenience at a time?",
+        "thinker":  "Alfred E. Kahn",
+        "source":  "The Tyranny of Small Decisions: Market Failures, Imperfections, and the Limits of Economics",
+        "sourceDetail":  "Alfred E. Kahn, 1966, Kyklos",
+        "tags":  [
+                     "paradox",
+                     "economics",
+                     "systems-thinking",
+                     "decision-making"
+                 ]
+    },
+    {
+        "id":  "pdx-102",
+        "title":  "The Closest Calls Matter Least",
+        "body":  "Computer scientist Ed Fredkin noticed something absurd about decisions, and Marvin Minsky recorded it. When two options are very different in value, choosing is easy. When they are almost exactly equally good, choosing becomes agonising. Yet in that case it hardly matters which you pick, because either will be fine. We spend the most time and anguish on the decisions that make the least difference. People spend weeks choosing between two nearly identical phones, flats or holiday spots, while some truly big choices get made in an afternoon. Recognising Fredkin\u0027s paradox can free you to flip a coin when options are close. But it also raises a question. If a choice keeps you awake despite seeming even, is it really even, or is something else you care about hidden in it?",
+        "thinker":  "Edward Fredkin and Marvin Minsky",
+        "source":  "The Society of Mind",
+        "sourceDetail":  "Marvin Minsky, 1986, Simon and Schuster",
+        "tags":  [
+                     "paradox",
+                     "decision-making",
+                     "everyday-life",
+                     "mind"
+                 ]
+    },
+    {
+        "id":  "pdx-103",
+        "title":  "Wanting Only What You Can Get",
+        "body":  "In Aesop\u0027s fable, a fox fails to reach some grapes and decides they were probably sour anyway. Philosopher Jon Elster used this story to explore adaptive preferences: we often shape our desires to fit what is available. That can look like wisdom, the calm acceptance of limits. But Elster pointed out a troubling problem. If people learn not to want what they cannot have, then their contentment tells you nothing about whether their situation is fair. A person denied education may say they never wanted it. A society can look satisfied because it has trained itself to expect little. So when we judge whether a life or a system is good by asking whether people are happy with it, we may be measuring the sourness of grapes. Which of your own wants were quietly trimmed to fit your circumstances?",
+        "thinker":  "Jon Elster",
+        "source":  "Sour Grapes: Studies in the Subversion of Rationality",
+        "sourceDetail":  "Jon Elster, 1983, Cambridge University Press",
+        "tags":  [
+                     "paradox",
+                     "freedom",
+                     "justice",
+                     "self-knowledge"
+                 ]
+    },
+    {
+        "id":  "pdx-104",
+        "title":  "Things You Can Only Get by Not Trying",
+        "body":  "Try to fall asleep and you lie awake. Try to look natural in a photo and you look stiff. Try to be spontaneous and you are not. Try to impress someone with how relaxed you are and you look anxious. Jon Elster called these \u0027states that are essentially by-products\u0027. They can only arise as side effects of doing something else, and aiming at them directly destroys them. Elster thought this applied to some big things too, like dignity, faith and even respect. You cannot get them by pursuing them, only by doing things that produce them indirectly. The insight is easy to state and maddening to apply. If you cannot aim at these states, how do you ever reach them? What in your life are you chasing that might only come when you stop looking?",
+        "thinker":  "Jon Elster",
+        "source":  "Sour Grapes: Studies in the Subversion of Rationality",
+        "sourceDetail":  "Jon Elster, 1983, Cambridge University Press (chapter \u0027States that are essentially by-products\u0027)",
+        "tags":  [
+                     "paradox",
+                     "mind",
+                     "motivation",
+                     "self-knowledge"
+                 ]
+    },
+    {
+        "id":  "pdx-105",
+        "title":  "I\u0027m Fine, but the Country Is Doomed",
+        "body":  "Journalist David Whitman noticed a strange split in American opinion polls in the 1990s. Asked about their own lives, their own schools, their own neighbourhoods, most people said things were going reasonably well. Asked about the nation\u0027s lives, schools and neighbourhoods, they said things were falling apart. He called it the optimism gap, or the \u0027I\u0027m OK, they\u0027re not\u0027 syndrome. The pattern shows up in many countries: people trust their own doctor but not the health system, like their local MP but despise Parliament. Explanations include news that shows the worst of distant places, and the comfort of feeling personally special. Sometimes the national gloom is right and the personal optimism wrong. But both can\u0027t be judged from the same evidence. Which of your beliefs about \u0027the world\u0027 come from your own eyes, and which from headlines?",
+        "thinker":  "David Whitman",
+        "source":  "The Optimism Gap: The I\u0027m OK, They\u0027re Not Syndrome and the Myth of American Decline",
+        "sourceDetail":  "David Whitman, 1998, Walker and Company",
+        "tags":  [
+                     "paradox",
+                     "perception",
+                     "society",
+                     "cognitive-bias"
+                 ]
+    },
+    {
+        "id":  "pdx-106",
+        "title":  "Investors Stop Looking When Things Go Bad",
+        "body":  "Economists Niklas Karlsson, George Loewenstein and Duane Seppi looked at how often investors in Sweden and the United States logged in to check their accounts. When markets were rising, people looked more often. When markets were falling, they looked less. They called it the ostrich effect, after the myth that ostriches bury their heads in sand. Real ostriches do not, but people seem to. The more important the bad news, the more we avoid it, even though acting early might help. The same thing happens with medical symptoms, bank statements, unread emails and hard conversations. Not knowing protects our mood for now. It can cost us much more later. What is the envelope in your life you have been carefully not opening, and what do you think it says?",
+        "thinker":  "Niklas Karlsson, George Loewenstein and Duane Seppi",
+        "source":  "The Ostrich Effect: Selective Attention to Information",
+        "sourceDetail":  "Niklas Karlsson, George Loewenstein and Duane Seppi, 2009, Journal of Risk and Uncertainty",
+        "tags":  [
+                     "paradox",
+                     "finance",
+                     "emotions",
+                     "decision-making"
+                 ]
+    },
+    {
+        "id":  "pdx-107",
+        "title":  "Choosing Not to Know Your Fate",
+        "body":  "Huntington\u0027s disease is a devastating genetic condition with no cure. If one of your parents has it, you have a 50 percent chance of carrying the gene, and a simple test can tell you for certain. Economist Emily Oster and colleagues found that very few at-risk people take the test. More striking, untested people often made life choices, about education, retirement and having children, as if they did not have the disease, while people who tested positive adjusted their plans. Oster suggested that people choose optimistic beliefs because hope itself has value, even if it leads to worse planning. Is that irrational, or a reasonable trade between living well now and preparing for later? If you could learn exactly how and when your life would decline, would you want to know?",
+        "thinker":  "Emily Oster",
+        "source":  "Optimal Expectations and Limited Medical Testing: Evidence from Huntington Disease",
+        "sourceDetail":  "Emily Oster, Ira Shoulson and E. Ray Dorsey, 2013, American Economic Review",
+        "tags":  [
+                     "paradox",
+                     "health",
+                     "mortality",
+                     "decision-making"
+                 ]
+    },
+    {
+        "id":  "pdx-108",
+        "title":  "A Certain Shock Hurts Less Than a Maybe",
+        "body":  "Archy de Berker and colleagues at University College London had volunteers play a game where they turned over rocks, some of which hid snakes. A snake meant a painful electric shock. The chance of a snake shifted during the game, and the researchers measured stress through sweat and pupil size. Stress was highest not when a shock was certain, but when it was most uncertain, around a 50-50 chance. Knowing you will definitely get hurt was less stressful than not knowing. Their computational models suggested the brain responds strongly to uncertainty itself. It helps explain why waiting for test results can feel worse than bad news. It also hints at a strange truth: we may sometimes prefer a certain pain to a hopeful doubt. Where does not knowing hurt you more than knowing would?",
+        "thinker":  "Archy O. de Berker",
+        "source":  "Computations of Uncertainty Mediate Acute Stress Responses in Humans",
+        "sourceDetail":  "Archy O. de Berker, Robb B. Rutledge and colleagues, 2016, Nature Communications",
+        "tags":  [
+                     "paradox",
+                     "emotions",
+                     "neuroscience",
+                     "risk"
+                 ]
+    },
+    {
+        "id":  "pdx-109",
+        "title":  "Two Readers and One Scandalous Book",
+        "body":  "In 1970 economist Amartya Sen told a story about a single copy of the scandalous novel Lady Chatterley\u0027s Lover. Prude would rather nobody read it, but if someone must, he would rather it be him than the impressionable Lewd. Lewd would love both to read it, but would rather Prude read it than himself, to shock him. Liberal rights say each person decides about their own reading: Prude declines, Lewd reads. Yet both of them prefer an outcome where Prude reads it instead. Respecting personal freedom produced a result everyone agrees is worse. Sen proved that, under some basic assumptions, no social rule can always respect both individual rights and unanimous preferences. It is a tiny story with big implications for privacy, free speech and democracy. When freedom and consensus clash, which should win?",
+        "thinker":  "Amartya Sen",
+        "source":  "The Impossibility of a Paretian Liberal",
+        "sourceDetail":  "Amartya Sen, 1970, Journal of Political Economy",
+        "tags":  [
+                     "paradox",
+                     "freedom",
+                     "economics",
+                     "politics"
+                 ]
+    },
+    {
+        "id":  "pdx-110",
+        "title":  "Suffering Together Glues People",
+        "body":  "Psychologists Brock Bastian, Jolanda Jetten and Laura Ferris asked small groups of strangers to do something unpleasant together: hold their hands in ice water, do painful squats, or eat very hot chillies. Other groups did mild versions of the same tasks. The groups who shared pain reported feeling more bonded, and cooperated more in a later money game, than those who did not. Pain seemed to act as social glue. This may help explain why soldiers, firefighters, sports teams and even university hazing create such strong loyalties, and why people bond during disasters. It also raises uncomfortable questions. If shared suffering bonds us so effectively, are some groups using pain on purpose to bind members? And does a comfortable life make deep bonds harder to form?",
+        "thinker":  "Brock Bastian",
+        "source":  "Pain as Social Glue: Shared Pain Increases Cooperation",
+        "sourceDetail":  "Brock Bastian, Jolanda Jetten and Laura J. Ferris, 2014, Psychological Science",
+        "tags":  [
+                     "paradox",
+                     "suffering",
+                     "friendship",
+                     "social-psychology"
+                 ]
+    },
+    {
+        "id":  "pdx-111",
+        "title":  "Warning Labels That Attract Viewers",
+        "body":  "In the 1990s, US television debated warning labels for violent shows. Psychologists Brad Bushman and Angela Stack tested their effect. When a show carried a warning that it contained violence and viewer discretion was advised, people became more interested in watching it, not less. Labels that simply gave information without sounding like a prohibition did not have the same effect. The researchers called this the forbidden fruit effect, which ties into the idea of psychological reactance: when we feel our freedom is threatened, we want the forbidden thing more. The effect seems strongest in people who dislike being told what to do. It is a puzzle for parents, regulators and anyone trying to protect others. How do you warn people about something without making it irresistible?",
+        "thinker":  "Brad J. Bushman and Angela D. Stack",
+        "source":  "Forbidden Fruit Versus Tainted Fruit: Effects of Warning Labels on Attraction to Television Violence",
+        "sourceDetail":  "Brad J. Bushman and Angela D. Stack, 1996, Journal of Experimental Psychology: Applied",
+        "tags":  [
+                     "paradox",
+                     "persuasion",
+                     "freedom",
+                     "influence"
+                 ]
+    },
+    {
+        "id":  "pdx-112",
+        "title":  "Why Eight Victims Move Us Less Than One",
+        "body":  "You might expect compassion to grow with the size of a tragedy. Psychologists Daryl Cameron and Keith Payne found that people often feel less for eight suffering children than for one. Crucially, this only happened when people expected they might be asked to donate. When they did not expect to be asked, the drop in feeling disappeared. The researchers argue that large-scale suffering feels overwhelming and costly, so people turn down their emotions to protect themselves. It is not that we cannot feel for many; it is that we choose not to, often without knowing it. They called it the collapse of compassion. It may explain why mass disasters can produce numbness. When the news shows you a huge tragedy, are you failing to feel, or quietly protecting yourself from feeling?",
+        "thinker":  "C. Daryl Cameron and B. Keith Payne",
+        "source":  "Escaping Affect: How Motivated Emotion Regulation Creates Insensitivity to Mass Suffering",
+        "sourceDetail":  "C. Daryl Cameron and B. Keith Payne, 2011, Journal of Personality and Social Psychology",
+        "tags":  [
+                     "paradox",
+                     "emotions",
+                     "morality",
+                     "society"
+                 ]
+    },
+    {
+        "id":  "pdx-113",
+        "title":  "Knowing Too Much to Teach Well",
+        "body":  "Mitchell Nathan and Anthony Petrosino asked trainee teachers to rank maths problems by how hard they would be for students. Those with stronger maths backgrounds tended to assume that abstract equations were easiest and word problems hardest, because that is how the subject is logically built. But real students often find word problems easier, because they can reason through the story. The more expertise the teachers had, the more likely they were to get students\u0027 difficulties backwards. Nathan and Petrosino called it the expert blind spot. When you know something deeply, it is hard to remember what it was like not to know it. That affects parents, managers and coaches as much as teachers. What do you understand so well that you have forgotten how hard it was to learn?",
+        "thinker":  "Mitchell J. Nathan and Anthony Petrosino",
+        "source":  "Expert Blind Spot Among Preservice Teachers",
+        "sourceDetail":  "Mitchell J. Nathan and Anthony Petrosino, 2003, American Educational Research Journal",
+        "tags":  [
+                     "paradox",
+                     "education",
+                     "mastery",
+                     "knowledge"
+                 ]
+    },
+    {
+        "id":  "pdx-114",
+        "title":  "Sleeping, But Sure You Were Awake",
+        "body":  "Many people with insomnia report lying awake for hours. Yet when they sleep in a laboratory, brain recordings often show they slept considerably more than they believe. Some say they barely slept at all while the machines show several hours. Psychologists Allison Harvey and Nicole Tang reviewed this puzzle, sometimes called sleep state misperception or paradoxical insomnia. Their explanations include worry and alertness that continue into light sleep, making it feel like waking, and paying close attention to the clock. The suffering is real even if the hours are not exactly as reported. Learning about the gap can itself help some patients. It is a strange window into consciousness. If you can be asleep and feel awake, how much do you really know about your own nights, or your own mind?",
+        "thinker":  "Allison G. Harvey and Nicole K. Y. Tang",
+        "source":  "(Mis)perception of Sleep in Insomnia: A Puzzle and a Resolution",
+        "sourceDetail":  "Allison G. Harvey and Nicole K. Y. Tang, 2012, Psychological Bulletin",
+        "tags":  [
+                     "paradox",
+                     "sleep",
+                     "perception",
+                     "mind"
+                 ]
+    },
+    {
+        "id":  "pdx-115",
+        "title":  "A Second Good Option Stopped the Purchase",
+        "body":  "Amos Tversky and Eldar Shafir asked students to imagine passing a shop selling a popular CD player at a bargain price. Most said they would buy it. Others were told the shop also had a top-of-the-range model at a good price. Now far more people chose to buy neither and wait to learn more. Adding a second attractive option made the decision harder, so people avoided it altogether. Rational choice theory says an extra option should never make you less likely to choose. But conflict between good options creates a reason to defer. It helps explain why people stall on picking a pension, a school, or a partner when several look appealing. Is the problem with many options really overload, or the pain of giving up the ones you do not choose?",
+        "thinker":  "Amos Tversky and Eldar Shafir",
+        "source":  "Choice Under Conflict: The Dynamics of Deferred Decision",
+        "sourceDetail":  "Amos Tversky and Eldar Shafir, 1992, Psychological Science",
+        "tags":  [
+                     "paradox",
+                     "decision-making",
+                     "cognitive-bias",
+                     "economics"
+                 ]
+    },
+    {
+        "id":  "pdx-116",
+        "title":  "Booking the Holiday Either Way, Except Now",
+        "body":  "Tversky and Shafir asked students to imagine they had just taken a hard exam. If told they had passed, most would buy a cheap holiday to Hawaii to celebrate. If told they had failed, most would still buy it, to console themselves. But when they did not yet know the result, most chose to pay a fee to delay the decision until they found out. Logically, if you would book whether you passed or failed, the result should not matter. Yet uncertainty made people freeze. The researchers called this the disjunction effect. People seem to need a reason for a choice, and without knowing which reason applies, they feel stuck. Have you ever delayed something you would do anyway, just because you didn\u0027t yet know why you would be doing it?",
+        "thinker":  "Amos Tversky and Eldar Shafir",
+        "source":  "The Disjunction Effect in Choice Under Uncertainty",
+        "sourceDetail":  "Amos Tversky and Eldar Shafir, 1992, Psychological Science",
+        "tags":  [
+                     "paradox",
+                     "decision-making",
+                     "reason",
+                     "cognitive-bias"
+                 ]
+    },
+    {
+        "id":  "pdx-117",
+        "title":  "Getting Richer May Clean the Air",
+        "body":  "Economists Gene Grossman and Alan Krueger looked at air and water pollution in cities around the world. As countries became richer, pollution first got worse, with factories and coal smoke. But past a certain income level, it started to get better. Their data suggested an inverted U shape, later called the environmental Kuznets curve. Wealthier citizens demand cleaner air, can afford regulation, and shift toward services. London\u0027s killer smogs gave way to cleaner skies, and some fast-growing countries may follow. But the pattern is hotly contested. It seems to fit some local pollutants far better than carbon dioxide, and rich countries may simply export dirty industry elsewhere. So is growth the cause of pollution, or eventually its cure? And what happens to the people living through the upward slope?",
+        "thinker":  "Gene M. Grossman and Alan B. Krueger",
+        "source":  "Economic Growth and the Environment",
+        "sourceDetail":  "Gene M. Grossman and Alan B. Krueger, 1995, Quarterly Journal of Economics",
+        "tags":  [
+                     "paradox",
+                     "economics",
+                     "ecology",
+                     "future"
+                 ]
+    },
+    {
+        "id":  "pdx-118",
+        "title":  "Outrage as a Way to Feel Innocent",
+        "body":  "Psychologists Zachary Rothschild and Lucas Keefer explored why moral outrage feels so satisfying. In their studies, people who were reminded that their own consumption contributed to harms, such as exploitative labour, became more outraged at a third party, like a corporation. And expressing that outrage reduced their own guilt and boosted their sense of being a good person. The anger seemed partly to serve the angry person. That does not mean outrage is always fake; it can drive real change. But it raises an uncomfortable possibility. Sometimes the loudest condemnation may come from people who feel guilty themselves, and condemning others can replace changing our own behaviour. The next time you feel a surge of outrage, ask: is part of this about cleaning my own conscience?",
+        "thinker":  "Zachary K. Rothschild and Lucas A. Keefer",
+        "source":  "A Cleansing Fire: Moral Outrage Alleviates Guilt and Buffers Threats to One\u0027s Moral Identity",
+        "sourceDetail":  "Zachary K. Rothschild and Lucas A. Keefer, 2017, Motivation and Emotion",
+        "tags":  [
+                     "paradox",
+                     "morality",
+                     "emotions",
+                     "social-psychology"
+                 ]
+    },
+    {
+        "id":  "pdx-119",
+        "title":  "A Recycling Bin Made People Waste More",
+        "body":  "Marketing researchers Jesse Catlin and Yitong Wang gave participants a pair of scissors and paper and asked them to test the scissors. When a recycling bin was in the room, people used noticeably more paper than when there was only a rubbish bin. In a field study in a university bathroom, they found people used more paper towels when a recycling option was available. The researchers suggest recycling relieves the guilt of waste, so people feel free to consume more. A green option can act like a permission slip. This does not mean recycling is bad, only that its psychological side effects deserve attention. It echoes other cases where safety nets change behaviour. Are any of your \u0027good\u0027 habits quietly licensing you to do more of the thing they were meant to reduce?",
+        "thinker":  "Jesse R. Catlin and Yitong Wang",
+        "source":  "Recycling Gone Bad: When the Option to Recycle Increases Resource Consumption",
+        "sourceDetail":  "Jesse R. Catlin and Yitong Wang, 2013, Journal of Consumer Psychology",
+        "tags":  [
+                     "paradox",
+                     "ecology",
+                     "habits",
+                     "psychology"
+                 ]
+    },
+    {
+        "id":  "pdx-120",
+        "title":  "Losing to Chance Hurts Less Than Betrayal",
+        "body":  "Economists Iris Bohnet and Richard Zeckhauser gave people a choice. They could take a safe payment, or gamble on a better outcome. In one version the gamble was decided by chance. In another, it was decided by another person who could choose to return money or keep it. Even with equivalent odds, people demanded a higher chance of a good outcome before trusting a person than before trusting a coin. They called it betrayal aversion. Being let down by a human carries an extra sting beyond the money lost. It may explain why people fear crime more than accidents, or are slower to trust a business partner than a risky investment. But it also costs us. How many good relationships and deals do we skip because we fear being made a fool of more than being unlucky?",
+        "thinker":  "Iris Bohnet and Richard Zeckhauser",
+        "source":  "Trust, Risk and Betrayal",
+        "sourceDetail":  "Iris Bohnet and Richard Zeckhauser, 2004, Journal of Economic Behavior and Organization",
+        "tags":  [
+                     "paradox",
+                     "relationships",
+                     "risk",
+                     "economics"
+                 ]
+    },
+    {
+        "id":  "pdx-121",
+        "title":  "Happy and Sad at Exactly Once",
+        "body":  "Psychologists long debated whether happiness and sadness are opposite ends of one scale, so that feeling more of one means feeling less of the other. Jeff Larsen, Peter McGraw and John Cacioppo tested this in moments that seemed made for mixed emotions. They surveyed people leaving the bittersweet film Life Is Beautiful, and university students on graduation day. Many reported feeling happy and sad at the same time, something rarely seen in ordinary situations. The findings suggested that our emotional system can hold opposites together, especially at endings and transitions. That might sound obvious to anyone who has cried at a wedding. Yet it challenges a tidy model of the mind. If joy and sorrow can coexist, what does it mean to ask simply whether someone is happy?",
+        "thinker":  "Jeff T. Larsen, A. Peter McGraw and John T. Cacioppo",
+        "source":  "Can People Feel Happy and Sad at the Same Time?",
+        "sourceDetail":  "Jeff T. Larsen, A. Peter McGraw and John T. Cacioppo, 2001, Journal of Personality and Social Psychology",
+        "tags":  [
+                     "paradox",
+                     "emotions",
+                     "psychology",
+                     "happiness"
+                 ]
+    },
+    {
+        "id":  "pdx-122",
+        "title":  "Last Times Feel Sweetest and Saddest",
+        "body":  "Hal Ersner-Hershfield, Laura Carstensen and colleagues studied university seniors near graduation. Some were asked to think about how this was one of their last chances to experience campus life. Those students reported more mixed feelings, happiness and sadness intertwined, than those who were not reminded of the ending. The researchers called this blend poignancy. It may help explain why older adults, who are more aware of time running out, often report richer and more mixed emotional lives. Endings sharpen the sweetness of what we have precisely by threatening it. This raises a practical thought. If awareness of an ending makes moments richer, could you deliberately treat ordinary moments as possible last times? Or would that make life too heavy to enjoy?",
+        "thinker":  "Hal Ersner-Hershfield and Laura L. Carstensen",
+        "source":  "Poignancy: Mixed Emotional Experience in the Face of Meaningful Endings",
+        "sourceDetail":  "Hal Ersner-Hershfield, Joseph A. Mikels, Sarah J. Sullivan and Laura L. Carstensen, 2008, Journal of Personality and Social Psychology",
+        "tags":  [
+                     "paradox",
+                     "emotions",
+                     "mortality",
+                     "aging"
+                 ]
+    },
+    {
+        "id":  "pdx-123",
+        "title":  "Too Much of Every Good Thing",
+        "body":  "Psychologists Adam Grant and Barry Schwartz reviewed research on traits and choices usually seen as purely positive: generosity, conscientiousness, optimism, having choices, even happiness. Again and again they found an inverted U. A moderate amount helps, but beyond a point, more hurts. Very generous people can burn out and get exploited. Extreme conscientiousness can become rigidity. Excess optimism leads to risky behaviour. This idea goes back to Aristotle\u0027s \u0027golden mean\u0027, but Grant and Schwartz argued that psychology often ignores it, assuming more of a good thing is always better. The challenge is that the peak is in a different place for each person and situation. How would you know if you have gone past the top of your own curve, and who would tell you?",
+        "thinker":  "Adam Grant and Barry Schwartz",
+        "source":  "Too Much of a Good Thing: The Challenge and Opportunity of the Inverted U",
+        "sourceDetail":  "Adam M. Grant and Barry Schwartz, 2011, Perspectives on Psychological Science",
+        "tags":  [
+                     "paradox",
+                     "virtue",
+                     "psychology",
+                     "happiness"
+                 ]
+    },
+    {
+        "id":  "pdx-124",
+        "title":  "Breaking the Dress Code Raises Status",
+        "body":  "Silvia Bellezza, Francesca Gino and Anat Keinan asked shop assistants in luxury boutiques in Milan to judge customers. Many rated a woman in gym clothes as more likely to be a wealthy big spender than one in a fur coat. Students rated a professor with a beard and red trainers as higher status than a clean-shaven one in a tie. The researchers called it the red sneakers effect. Breaking norms can signal that you have so much status you can afford to ignore the rules. But it only works when observers believe the rule-breaking is deliberate, and in some settings it backfires completely. That makes conformity and rebellion strangely tied together. When you break a dress code, are you being free, or just playing a higher-level status game?",
+        "thinker":  "Silvia Bellezza, Francesca Gino and Anat Keinan",
+        "source":  "The Red Sneakers Effect: Inferring Status and Competence from Signals of Nonconformity",
+        "sourceDetail":  "Silvia Bellezza, Francesca Gino and Anat Keinan, 2014, Journal of Consumer Research",
+        "tags":  [
+                     "paradox",
+                     "culture",
+                     "influence",
+                     "identity"
+                 ]
+    },
+    {
+        "id":  "pdx-125",
+        "title":  "Overconfidence Earns Respect, Until It Doesn\u0027t",
+        "body":  "Psychologist Cameron Anderson and colleagues studied groups working together. People who overestimated their own abilities, believing they were better than they actually were, tended to be seen by others as more competent and gained more status and influence. Their confidence was mistaken for skill. That might explain why overconfidence persists despite its risks. Yet in other work, Anderson found that people who overestimated their status, believing others respected them more than they did, were disliked and punished. So the line is strange: believing you are skilled can lift you, but believing you are admired can sink you. It raises awkward questions about leadership and how we choose people to follow. How much of the confidence you admire in others is actually accurate?",
+        "thinker":  "Cameron Anderson",
+        "source":  "A Status-Enhancement Account of Overconfidence",
+        "sourceDetail":  "Cameron Anderson, Sebastien Brion, Don A. Moore and Jessica A. Kennedy, 2012, Journal of Personality and Social Psychology",
+        "tags":  [
+                     "paradox",
+                     "leadership",
+                     "power",
+                     "social-psychology"
+                 ]
+    },
+    {
+        "id":  "pdx-126",
+        "title":  "The One Who Talks Most Becomes Leader",
+        "body":  "In the 1940s, researchers proposed a cheeky idea called the babble hypothesis: in groups, whoever talks most tends to emerge as leader, regardless of what they say. In 2020 Neil MacLaren and colleagues put it to a careful test. They had small groups of strangers work on tasks, measured how long each person spoke, and asked members who had acted as leader. Speaking time was a strong predictor of being seen as the leader, stronger than measures of intelligence or personality. The quality of contributions seemed to matter less than sheer quantity. It is unsettling for anyone who believes good ideas rise to the top. It may explain why quiet experts get overlooked in meetings. In the groups you belong to, are leaders chosen for what they know, or how much airtime they take?",
+        "thinker":  "Neil G. MacLaren",
+        "source":  "Testing the Babble Hypothesis: Speaking Time Predicts Leader Emergence in Small Groups",
+        "sourceDetail":  "Neil G. MacLaren, Francis J. Yammarino, Shelley D. Dionne and colleagues, 2020, The Leadership Quarterly",
+        "tags":  [
+                     "paradox",
+                     "leadership",
+                     "communication",
+                     "social-psychology"
+                 ]
+    },
+    {
+        "id":  "pdx-127",
+        "title":  "Narcissists Get Picked, Then Disappoint",
+        "body":  "Emily Grijalva and colleagues pooled dozens of studies on narcissism and leadership. Narcissists, people with inflated self-views and a hunger for admiration, were more likely to emerge as leaders. They come across as confident, charismatic and decisive at first meeting. But narcissism did not predict being an effective leader. In fact the pattern looked curved: a moderate amount of self-confidence seemed best, while very high narcissism tended to hurt. So the trait that helps someone get the job may undermine them in it. This raises a sharp question about how we select leaders, in companies, schools and politics. Interviews, debates and first impressions reward exactly the traits that look good briefly. If the qualities that win selection are not the ones that serve the group, how should we choose?",
+        "thinker":  "Emily Grijalva",
+        "source":  "Narcissism and Leadership: A Meta-Analytic Review of Linear and Nonlinear Relationships",
+        "sourceDetail":  "Emily Grijalva, Peter D. Harms, Daniel A. Newman, Blaine H. Gaddis and R. Chris Fraley, 2015, Personnel Psychology",
+        "tags":  [
+                     "paradox",
+                     "leadership",
+                     "power",
+                     "psychology"
+                 ]
+    },
+    {
+        "id":  "pdx-128",
+        "title":  "Should You Sleep on Complex Choices?",
+        "body":  "In 2006 Ap Dijksterhuis and colleagues published a startling claim in the journal Science. When people chose between cars described by many features, those who were distracted for a few minutes before choosing picked the best car more often than those who thought carefully. For complex decisions, they argued, conscious thinking gets overwhelmed, while unconscious processing weighs everything better. They called it deliberation without attention. It sounded like scientific permission to trust your gut. But the story did not end there. Many replication attempts failed, and a later meta-analysis found little reliable support. The idea now sits in a grey zone, still debated. Yet most people have had the experience of an answer arriving in the shower. What is your mind doing when you stop thinking about a problem?",
+        "thinker":  "Ap Dijksterhuis",
+        "source":  "On Making the Right Choice: The Deliberation-Without-Attention Effect",
+        "sourceDetail":  "Ap Dijksterhuis, Maarten W. Bos, Loran F. Nordgren and Rick B. van Baaren, 2006, Science",
+        "tags":  [
+                     "paradox",
+                     "decision-making",
+                     "mind",
+                     "science"
+                 ]
+    },
+    {
+        "id":  "pdx-129",
+        "title":  "Healthy Minds Are Slightly Deluded",
+        "body":  "For a long time psychologists assumed that mental health meant seeing reality accurately. In 1988 Shelley Taylor and Jonathon Brown reviewed the evidence and argued the opposite. Most healthy, well-functioning people hold positive illusions: they see themselves as better than average, believe they have more control over events than they do, and are unrealistically optimistic about the future. These mild distortions, they argued, help people stay motivated, care for others and cope with setbacks. Critics replied that big self-deceptions cause real problems, and that it matters how illusions are measured. The debate continues. But the idea is jarring. If a little self-deception keeps us going, should we try to see ourselves clearly at all? And where is the line between helpful hope and harmful delusion?",
+        "thinker":  "Shelley E. Taylor and Jonathon D. Brown",
+        "source":  "Illusion and Well-Being: A Social Psychological Perspective on Mental Health",
+        "sourceDetail":  "Shelley E. Taylor and Jonathon D. Brown, 1988, Psychological Bulletin",
+        "tags":  [
+                     "paradox",
+                     "self-knowledge",
+                     "truth",
+                     "psychology"
+                 ]
+    },
+    {
+        "id":  "pdx-130",
+        "title":  "Too Much Free Time Can Feel Bad",
+        "body":  "Most of us wish we had more free time. Marissa Sharif, Cassie Mogilner and Hal Hershfield analysed surveys of tens of thousands of Americans and ran experiments to see how free time relates to wellbeing. Having too little, under about two hours a day, was linked to lower wellbeing, as you would expect. But beyond around five hours, wellbeing started to dip again. Too much open time could leave people feeling unproductive and adrift. The dip shrank when the extra time was spent on something purposeful, like a hobby or seeing friends, rather than idly. So the dream of endless leisure may disappoint. It is a question for anyone imagining retirement or a long holiday. Is what you want really more free time, or more time that feels worth something?",
+        "thinker":  "Marissa A. Sharif, Cassie Mogilner and Hal E. Hershfield",
+        "source":  "Having Too Little or Too Much Time Is Linked to Lower Subjective Well-Being",
+        "sourceDetail":  "Marissa A. Sharif, Cassie Mogilner and Hal E. Hershfield, 2021, Journal of Personality and Social Psychology",
+        "tags":  [
+                     "paradox",
+                     "happiness-science",
+                     "work",
+                     "meaning"
+                 ]
+    },
+    {
+        "id":  "pdx-131",
+        "title":  "Your Friends Know Parts of You Better",
+        "body":  "Who knows you best? Surely you do. Psychologist Simine Vazire compared self-ratings with ratings by friends and strangers, then checked them against objective measures. People were the best judges of their own inner states, like anxiety, which others cannot easily see. But for traits loaded with value, like intelligence and creativity, friends were often more accurate, because our own ego gets in the way. Even strangers did fairly well at judging how talkative someone is. Vazire called it the self-other knowledge asymmetry. Knowing yourself is not one skill; you have blind spots exactly where you care most about the answer. It is a humbling thought. What might your close friends know about your talents and flaws that you would struggle to believe, and have you ever asked them?",
+        "thinker":  "Simine Vazire",
+        "source":  "Who Knows What About a Person? The Self-Other Knowledge Asymmetry (SOKA) Model",
+        "sourceDetail":  "Simine Vazire, 2010, Journal of Personality and Social Psychology",
+        "tags":  [
+                     "paradox",
+                     "self-knowledge",
+                     "friendship",
+                     "psychology"
+                 ]
+    },
+    {
+        "id":  "pdx-132",
+        "title":  "The Lift Always Seems to Go the Wrong Way",
+        "body":  "Physicist George Gamow had an office on the second floor of a seven-storey building. His colleague Marvin Stern worked near the top. Gamow noticed that when he waited for a lift, the first one to arrive was usually going down. Stern noticed the first one he saw was usually going up. Were the lifts conspiring? No. On a low floor, most of the lift\u0027s journey happens above you, so it is more likely to be up there and coming down when you arrive. On a high floor, the reverse is true. Their book of puzzles made this \u0027elevator paradox\u0027 famous, though later mathematicians showed the effect weakens with many lifts. It shows how your position quietly biases what you observe. Where you stand shapes what you think is normal. What is your floor in life, and what does it make you see?",
+        "thinker":  "George Gamow and Marvin Stern",
+        "source":  "Puzzle-Math",
+        "sourceDetail":  "George Gamow and Marvin Stern, 1958, Viking Press",
+        "tags":  [
+                     "paradox",
+                     "mathematics",
+                     "everyday-life",
+                     "perception"
+                 ]
+    },
+    {
+        "id":  "pdx-133",
+        "title":  "Messy Rooms, New Ideas",
+        "body":  "Psychologist Kathleen Vohs and colleagues put people in either a tidy room or a messy one, with papers and clutter scattered around. Then they gave them tasks. People in the tidy room were more likely to choose a healthy snack, donate to charity and pick the familiar, classic option. People in the messy room came up with more creative ideas for new uses of ping-pong balls, and were more drawn to things labelled \u0027new\u0027. Order seemed to nudge people toward convention, disorder toward novelty. The studies were modest in size, and not every finding of this kind has replicated. But the idea is intriguing. Neither tidiness nor mess is simply better; each may cultivate a different mind. Which kind of space do you need for the work you are trying to do?",
+        "thinker":  "Kathleen D. Vohs",
+        "source":  "Physical Order Produces Healthy Choices, Generosity, and Conventionality, Whereas Disorder Produces Creativity",
+        "sourceDetail":  "Kathleen D. Vohs, Joseph P. Redden and Ryan Rahinel, 2013, Psychological Science",
+        "tags":  [
+                     "paradox",
+                     "creativity",
+                     "everyday-life",
+                     "design"
+                 ]
+    },
+    {
+        "id":  "pdx-134",
+        "title":  "We Say We Want Creativity, Then Reject It",
+        "body":  "Organisations, schools and teams constantly say they want creative ideas. Psychologists Jennifer Mueller, Shimul Melwani and Jack Goncalo found a hidden resistance. When people felt uncertain, they showed an unconscious negative bias toward creativity, associating it with words like \u0027agony\u0027 and \u0027poison\u0027. They also rated a genuinely novel product idea, a running shoe that used nanotechnology to adjust its fabric and reduce blisters, as less creative. Creative ideas are by definition untested, so they feel risky. Under uncertainty, people want safety, and novelty threatens it. The irony is that the moments when we most need new ideas, crises and change, are exactly when we are least able to recognise them. How many good ideas have you dismissed because they made you uncomfortable?",
+        "thinker":  "Jennifer S. Mueller",
+        "source":  "The Bias Against Creativity: Why People Desire but Reject Creative Ideas",
+        "sourceDetail":  "Jennifer S. Mueller, Shimul Melwani and Jack A. Goncalo, 2012, Psychological Science",
+        "tags":  [
+                     "paradox",
+                     "creativity",
+                     "work",
+                     "cognitive-bias"
+                 ]
+    },
+    {
+        "id":  "pdx-135",
+        "title":  "Each Step Is Fine, the Total Is Torture",
+        "body":  "Philosopher Warren Quinn imagined a man wearing a device that delivers a tiny electric current. It has a thousand settings. Each week he can turn it up one notch, and each time he does, he gets ten thousand dollars. One notch more is never noticeable. So at every step it seems rational to take the money. But after enough steps, he is in agony, and would give everything to go back. Quinn called it the puzzle of the self-torturer. Each choice is reasonable, yet the sequence is a disaster. Real life is full of this: one more biscuit, one more late night, one more hour on the phone, one more small compromise at work. None makes a difference alone. Where does a sensible person draw the line when no single step crosses it?",
+        "thinker":  "Warren Quinn",
+        "source":  "The Puzzle of the Self-Torturer",
+        "sourceDetail":  "Warren S. Quinn, 1990, Philosophical Studies",
+        "tags":  [
+                     "paradox",
+                     "habits",
+                     "decision-making",
+                     "thought-experiments"
+                 ]
+    },
+    {
+        "id":  "pdx-136",
+        "title":  "Does Your Single Act Ever Matter?",
+        "body":  "One vote rarely decides an election. One chicken bought does not change how many a farm raises. One car journey does not alter the climate. So why bother? Philosopher Shelly Kagan argued the \u0027it makes no difference\u0027 reasoning is often wrong. Shops order chickens in batches. Most purchases change nothing, but one in a batch might tip the order over a threshold and trigger a whole new batch. You cannot know which purchase is the one, so each carries a small chance of a large effect, and the expected impact is real. Other philosophers dispute whether all collective harms work this way, especially gradual ones like pollution. The debate is very much alive. When you shrug and say one person can\u0027t change anything, are you sure that is true?",
+        "thinker":  "Shelly Kagan",
+        "source":  "Do I Make a Difference?",
+        "sourceDetail":  "Shelly Kagan, 2011, Philosophy and Public Affairs",
+        "tags":  [
+                     "paradox",
+                     "ethics",
+                     "society",
+                     "decision-making"
+                 ]
+    },
+    {
+        "id":  "pdx-137",
+        "title":  "Forgiveness Only for the Unforgivable",
+        "body":  "Philosopher Jacques Derrida posed a puzzle about forgiveness. If we only forgive what is forgivable, minor slights and understandable mistakes, then forgiveness is easy and almost meaningless. It is just excusing. True forgiveness, he argued, must forgive what seems unforgivable. But then it seems to break all rules of justice, and to be almost impossible. Derrida wrote this amid public debates about truth commissions and national apologies after atrocities, where forgiveness was often expected as part of a political deal. He worried that forgiveness offered on a schedule, in exchange for something, is not forgiveness at all. The paradox does not tell you what to do. It asks what you mean by the word. Is there anything you consider unforgivable, and what would it mean to forgive it anyway?",
+        "thinker":  "Jacques Derrida",
+        "source":  "On Cosmopolitanism and Forgiveness",
+        "sourceDetail":  "Jacques Derrida, 2001, Routledge",
+        "tags":  [
+                     "paradox",
+                     "ethics",
+                     "relationships",
+                     "suffering"
+                 ]
+    },
+    {
+        "id":  "pdx-138",
+        "title":  "No One Believes in Their Own Death",
+        "body":  "In 1915, as the First World War killed millions, Sigmund Freud wrote that our own death is unimaginable. Whenever we try to picture it, we are still there as spectators. So, he argued, at bottom no one believes in their own death; in the unconscious, each of us is convinced of our own immortality. We know intellectually that everyone dies, yet we live as if we are the exception, postponing what matters. War, he suggested, stripped away this illusion and showed how much modern life depended on denying death. Later psychologists built a whole field, terror management theory, on similar ideas. You know you will die. Do you believe it? If you truly did, what would you stop putting off?",
+        "thinker":  "Sigmund Freud",
+        "source":  "Thoughts for the Times on War and Death",
+        "sourceDetail":  "Sigmund Freud, 1915",
+        "tags":  [
+                     "paradox",
+                     "mortality",
+                     "mind",
+                     "existentialism"
+                 ]
+    },
+    {
+        "id":  "pdx-139",
+        "title":  "Ban a Drug, Get a Stronger One",
+        "body":  "During American alcohol Prohibition in the 1920s, beer and wine became rarer while hard liquor flourished. Smuggling a barrel of beer earned far less per risk than a barrel of whisky. Economist Mark Thornton explained the pattern, which activist Richard Cowan named the \u0027iron law of prohibition\u0027: the harder a substance is policed, the more concentrated and potent it tends to become, because smugglers want to pack the most value into the smallest package. Critics point to cases like opium becoming heroin, and in recent years the shift toward fentanyl, though many factors drive drug markets. The idea does not settle whether prohibition is right or wrong. It shows how enforcement can change the very thing it targets. When you clamp down on a behaviour, what stronger form might you be creating?",
+        "thinker":  "Mark Thornton",
+        "source":  "The Economics of Prohibition",
+        "sourceDetail":  "Mark Thornton, 1991, University of Utah Press",
+        "tags":  [
+                     "paradox",
+                     "economics",
+                     "health",
+                     "history"
+                 ]
+    },
+    {
+        "id":  "pdx-140",
+        "title":  "Why Tea Leaves Gather in the Middle",
+        "body":  "Stir a cup of loose-leaf tea and watch. You might expect spinning to fling the leaves outward to the edges. Instead they gather in a little pile at the centre of the bottom. In 1926 Albert Einstein wrote a short paper explaining why. Friction with the bottom of the cup slows the water there, creating a hidden circulation: water flows inward along the bottom, up the middle, and outward at the top. The leaves, too heavy to rise, are swept to the centre. Einstein used the same reasoning to explain why rivers carve meandering curves, eroding their outer banks. It is a lovely reminder that everyday puzzles can hold deep physics. What ordinary thing in your kitchen right now might be doing something you\u0027ve never questioned?",
+        "thinker":  "Albert Einstein",
+        "source":  "The Cause of the Formation of Meanders in the Courses of Rivers and of the So-Called Baer\u0027s Law",
+        "sourceDetail":  "Albert Einstein, 1926, Die Naturwissenschaften",
+        "tags":  [
+                     "paradox",
+                     "physics",
+                     "everyday-life",
+                     "nature"
+                 ]
+    },
+    {
+        "id":  "pdx-141",
+        "title":  "Ants That March Until They Die",
+        "body":  "In 1944 biologist T. C. Schneirla described a group of army ants marching in a circle on a pavement. Army ants are almost blind and follow the scent trails of the ants in front. If the lead ants lose the trail and loop back on the column, the whole group can end up following itself in an endless circle, sometimes for hours or days, until many die of exhaustion. Naturalist William Beebe had earlier described an enormous mill in Guyana. The same simple rule that usually lets millions of ants work brilliantly together can, in the wrong conditions, become a death trap. It is a vivid image for human systems too: markets, bureaucracies, online trends. When everyone follows the person in front, who checks whether the line is going anywhere?",
+        "thinker":  "T. C. Schneirla",
+        "source":  "A Unique Case of Circular Milling in Ants, Considered in Relation to Trail Following and the General Problem of Orientation",
+        "sourceDetail":  "T. C. Schneirla, 1944, American Museum Novitates",
+        "tags":  [
+                     "paradox",
+                     "animals",
+                     "systems-thinking",
+                     "nature"
+                 ]
+    },
+    {
+        "id":  "pdx-142",
+        "title":  "Lazy Ants Keep the Colony Alive",
+        "body":  "Ant colonies seem the very picture of industry. Yet biologists have found that, at any moment, a large share of workers are doing little or nothing. Japanese researcher Eisuke Hasegawa and colleagues studied this in real colonies and computer simulations. When the busy workers became tired, the idle ones stepped in. Some tasks, like caring for eggs, must never stop, so a colony where everyone works flat out collapses sooner when they all tire at once. Colonies with lazy workers survived longer. The \u0027lazy\u0027 ants are a reserve, a buffer against exhaustion. It is a tempting lesson for human organisations that prize efficiency and full utilisation. What looks like waste might be resilience. Is your life or workplace so efficient that there is no one left to step in?",
+        "thinker":  "Eisuke Hasegawa",
+        "source":  "Lazy Workers Are Necessary for Long-Term Sustainability in Insect Societies",
+        "sourceDetail":  "Eisuke Hasegawa, Yasunori Ishii, Koichiro Tada, Kazuki Kobayashi and Nobuaki Yoshimura, 2016, Scientific Reports",
+        "tags":  [
+                     "paradox",
+                     "animals",
+                     "work",
+                     "systems-thinking"
+                 ]
+    },
+    {
+        "id":  "pdx-143",
+        "title":  "What Wins Power Is What It Destroys",
+        "body":  "Psychologist Dacher Keltner spent decades studying power in dormitories, workplaces and labs. He found that people usually gain power not through ruthlessness but through empathy, generosity, collaboration and fairness, qualities that make groups want to raise them up. But once people have power, those very qualities tend to fade. In one famous study, a group member randomly given a leader role was more likely to grab the last cookie and eat it messily. Powerful people became more impulsive, less attentive to others and more likely to break rules. Keltner called this the power paradox. The skills that lift us up erode once we arrive. It raises a question about anyone who gains influence, including you. What would protect you from becoming the person you once would not have followed?",
+        "thinker":  "Dacher Keltner",
+        "source":  "The Power Paradox: How We Gain and Lose Influence",
+        "sourceDetail":  "Dacher Keltner, 2016, Penguin Press",
+        "tags":  [
+                     "paradox",
+                     "power",
+                     "leadership",
+                     "morality"
+                 ]
+    },
+    {
+        "id":  "pdx-144",
+        "title":  "Groups Talk About What They Already Know",
+        "body":  "Garold Stasser and William Titus gave groups the task of picking the best candidate for student body president. Information about the candidates was split up. Some facts were given to everyone; others only to one person each. If members had pooled all their unique facts, the best candidate would have been obvious. Instead, discussion mostly circled around the information everyone already shared, and groups often picked a worse candidate. Unique knowledge stayed hidden, even though bringing it out was the whole point of having a group. The finding has been repeated many times in labs and real organisations, including medical teams. It suggests groups are good at confirming what they already believe, not at discovering what one member alone knows. What do you know that your group has never heard?",
+        "thinker":  "Garold Stasser and William Titus",
+        "source":  "Pooling of Unshared Information in Group Decision Making: Biased Information Sampling During Discussion",
+        "sourceDetail":  "Garold Stasser and William Titus, 1985, Journal of Personality and Social Psychology",
+        "tags":  [
+                     "paradox",
+                     "decision-making",
+                     "social-psychology",
+                     "communication"
+                 ]
+    },
+    {
+        "id":  "pdx-145",
+        "title":  "Brainstorming Produces Fewer Ideas",
+        "body":  "Brainstorming was popularised in the 1950s as a way for groups to generate more ideas than individuals. Then researchers kept testing it, and the results were humbling. Michael Diehl and Wolfgang Stroebe compared real brainstorming groups with the same number of people working alone, whose ideas were then combined. The individuals, working separately, came up with more ideas, and often better ones. Diehl and Stroebe traced much of the problem to \u0027production blocking\u0027: in a group, only one person can speak at a time, so others forget ideas or stop generating them while waiting. Fear of judgment and coasting also play a part. Yet people in groups often feel more creative. So why does the group feel so productive, and how much of your own work happens best alone?",
+        "thinker":  "Michael Diehl and Wolfgang Stroebe",
+        "source":  "Productivity Loss in Brainstorming Groups: Toward the Solution of a Riddle",
+        "sourceDetail":  "Michael Diehl and Wolfgang Stroebe, 1987, Journal of Personality and Social Psychology",
+        "tags":  [
+                     "paradox",
+                     "creativity",
+                     "work",
+                     "social-psychology"
+                 ]
+    },
+    {
+        "id":  "pdx-146",
+        "title":  "When Doctors Strike, Deaths Don\u0027t Rise",
+        "body":  "You would expect deaths to soar when doctors walk off the job. In 2008 Solomon Cunningham and colleagues reviewed studies of doctors\u0027 strikes in places including Los Angeles, Israel, Croatia and Canada. In none of them did mortality clearly rise. In several, death rates stayed the same or even fell. Emergency care usually continued during strikes, while planned operations and procedures were postponed. One uncomfortable reading is that some routine interventions carry risks that offset their benefits, at least in the short term. Another is that delayed harm shows up later and is missed. The evidence is limited and these strikes were very different from each other. But the pattern raises a hard question. How much of what medicine does is necessary, and how would we ever find out?",
+        "thinker":  "Solomon A. Cunningham",
+        "source":  "Doctors\u0027 Strikes and Mortality: A Review",
+        "sourceDetail":  "Solomon A. Cunningham, Kristina Mitchell, K. M. Venkat Narayan and Salim Yusuf, 2008, Social Science and Medicine",
+        "tags":  [
+                     "paradox",
+                     "medicine",
+                     "health",
+                     "work"
+                 ]
+    },
+    {
+        "id":  "pdx-147",
+        "title":  "Information Wants to Be Free, and Expensive",
+        "body":  "At a 1984 hackers\u0027 conference, writer Stewart Brand said something that became a slogan of the internet age: \u0027Information wants to be free.\u0027 Few people quote the rest. Brand added that information also wants to be expensive, because it is so valuable; the right information at the right time can change your life. And it wants to be free because the cost of copying and sharing it keeps falling. That tension, he said, will not go away. Decades later it shapes everything from music piracy to newspaper paywalls and AI training data. Journalists struggle to be paid, while useful knowledge spreads faster than ever. Brand did not resolve the tension; he named it. When you consume information for free, who is paying for it, and what does that do to what gets made?",
+        "thinker":  "Stewart Brand",
+        "source":  "The Media Lab: Inventing the Future at MIT",
+        "sourceDetail":  "Stewart Brand, 1987, Viking",
+        "tags":  [
+                     "paradox",
+                     "internet",
+                     "economics",
+                     "technology"
+                 ]
+    },
+    {
+        "id":  "pdx-148",
+        "title":  "More Medical Spending, No Better Health",
+        "body":  "Researchers at Dartmouth led by Elliott Fisher compared regions of the United States where Medicare spent very different amounts per patient. In high-spending regions, patients received more tests, more specialist visits and more time in hospital. Yet they did not have better survival, better functioning or greater satisfaction with their care. If anything, some outcomes were slightly worse. The extra spending was concentrated in discretionary care, where doctors\u0027 judgment varies most. The Dartmouth work sparked huge debate, with critics arguing about how well it adjusted for differences between patients. But it challenged a deep assumption: that more healthcare means more health. If more of a good thing does not help, how do we decide when enough is enough, and who should make that call?",
+        "thinker":  "Elliott S. Fisher",
+        "source":  "The Implications of Regional Variations in Medicare Spending. Part 2: Health Outcomes and Satisfaction with Care",
+        "sourceDetail":  "Elliott S. Fisher, David E. Wennberg, Thérèse A. Stukel and colleagues, 2003, Annals of Internal Medicine",
+        "tags":  [
+                     "paradox",
+                     "medicine",
+                     "economics",
+                     "health"
+                 ]
+    },
+    {
+        "id":  "pdx-149",
+        "title":  "Asking Someone to Predict Changes the Future",
+        "body":  "In 1980 psychologist Steven J. Sherman phoned people in Indiana and asked them to predict whether they would volunteer three hours to collect money for the American Cancer Society if asked. Many said yes. A few days later, a different caller made the actual request. Among people who had been asked to predict first, around 31 percent agreed to volunteer. Among people who had not been asked to predict, only about 4 percent did. The prediction itself had changed the behaviour, making it come true. Researchers now call this the question-behaviour effect. Surveys and polls may be quietly shaping what they measure. It also suggests a trick you could play on yourself. What would happen if you asked yourself today whether you will do the thing you keep avoiding?",
+        "thinker":  "Steven J. Sherman",
+        "source":  "On the Self-Erasing Nature of Errors of Prediction",
+        "sourceDetail":  "Steven J. Sherman, 1980, Journal of Personality and Social Psychology",
+        "tags":  [
+                     "paradox",
+                     "motivation",
+                     "social-psychology",
+                     "influence"
+                 ]
+    },
+    {
+        "id":  "pdx-150",
+        "title":  "Smart People Are Bad at Learning",
+        "body":  "Management thinker Chris Argyris spent years working with highly educated professionals, such as management consultants. They were brilliant at solving clients\u0027 problems. Yet when a project went wrong and they were asked to examine their own role, many became defensive, blaming clients, managers or circumstances. Argyris\u0027s explanation was that such people had rarely failed. Having always succeeded, they never learned how to learn from failure, and when it came, they felt threatened and shut down. He argued that the people who most need to learn, because they hold the most responsibility, can be the worst at it. It is a troubling idea for anyone who has been called smart. When did you last examine one of your failures without reaching for a reason it wasn\u0027t really your fault?",
+        "thinker":  "Chris Argyris",
+        "source":  "Teaching Smart People How to Learn",
+        "sourceDetail":  "Chris Argyris, 1991, Harvard Business Review",
+        "tags":  [
+                     "paradox",
+                     "education",
+                     "humility",
+                     "work"
+                 ]
+    }
+]

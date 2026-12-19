@@ -52,3 +52,21 @@ thx-074
 thx-080
 thx-092
 lov-109
+# round-6 cross-set duplicates
+pbl-140
+pbl-134
+lit-041
+lmo-067
+pbl-141
+ppl-127
+ppl-142
+pbl-137
+ppl-128
+opn-003
+opn-093
+opn-100
+opn-106
+opn-132
+ppl-074
+ppl-028
+ppl-057
