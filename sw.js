@@ -1,5 +1,5 @@
 // Offline support. Bump VERSION on each deploy so old caches are cleared.
-const VERSION = "thinkreel-v5";
+const VERSION = "thinkreel-v6";
 const SHELL = [
   "./",
   "index.html",
